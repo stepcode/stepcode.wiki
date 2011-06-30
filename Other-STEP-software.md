@@ -1,4 +1,7 @@
-# A list of other software that works with STEP EXPRESS schemas
+# Other software that works with STEP EXPRESS schemas and Part 21 files
+
+### [Express Archive](http://www.steptools.com/sc4/archive/)
+
 ## Free
 [STEP-toybox](http://sourceforge.net/projects/step-toybox/)
 
@@ -12,5 +15,12 @@
 
 [OntoSTEP Protégé plugin](http://www.nist.gov/el/msid/ontostep.cfm)
 
+[SEBNF2Pars](http://code.google.com/p/sebnf2pars/) - Creates Part 21 parsers from an EBNF representation
+
+[lgtstep](http://code.google.com/p/lgtstep/) - a Logtalk STEP implementation
+
+[Scripting Applications for STEP Part 21 files](http://www.kshell.com/pages/scripting/index.html) - uses Prolog
+
 ## Commercial
-StepTools' ST-Developer
+
+[ST-Developer](http://www.steptools.com/products/stdev/)
