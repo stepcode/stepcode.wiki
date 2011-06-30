@@ -1,4 +1,10 @@
 ## 1 - Build SCL
+### Required packages
+csh
+autotools
+bison
+flex
+### How to build
 <pre>cd scl
 ./configure --with-arch=arch</pre>
 Note - this configures, builds, and installs SCL. All files are installed in *arch*.
