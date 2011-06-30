@@ -7,7 +7,8 @@ flex
 ### How to build
 <pre>cd scl
 ./configure --with-arch=arch</pre>
-Note - this configures, builds, and installs SCL. All files are installed in *arch*.
+Note - this configures, builds, and installs SCL. Most, but not all, files are installed in *arch*.
+Unfortunately, some files that exist in the repo are modified, making git unhappy.
 
 ## 2 - Then, you can
 ### Create a schema library:
