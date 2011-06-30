@@ -1,3 +1,3 @@
 Welcome to the StepClassLibrary wiki!
 
-## [Compiling SCL](Compiling-SCL)
+## [Compiling SCL](wiki/Compiling-SCL)
