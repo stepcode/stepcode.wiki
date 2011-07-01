@@ -1,6 +1,5 @@
 Welcome to the StepClassLibrary wiki!
-
-## [Mailing list: scl-dev](http://groups.google.com/group/scl-dev)
+### The developers mailing list is [scl-dev](http://groups.google.com/group/scl-dev)
 
 ## [Compiling SCL](wiki/Compiling-SCL)
 
