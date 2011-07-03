@@ -1,4 +1,4 @@
-Terminology related to the STEP standard. See also [Wikipedia](http://en.wikipedia.org/wiki/ISO_10303)
+Terminology related to the STEP standard. See also [page on Wikipedia](http://en.wikipedia.org/wiki/ISO_10303)
 
 - AP - Application Protocol
 - AIM - Application Integrated Model
