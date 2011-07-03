@@ -1,12 +1,12 @@
-CONTENTS
-========
+Extracted from README.scl
 
-The SCL directory contains the following files and subdirectories.  
+The SCL directory contains the following files and subdirectories.
 
 This software release includes all the NIST software needed for
 creating new versions of the Data Probe program.  Two example schemas
 are included in the data directory.
 
+## Documentation
 - INSTALL
  - File discussing installation of SCL.
 
@@ -28,6 +28,11 @@ are included in the data directory.
 - whatsnew.2-1.txt
  - This was the `whatsnew' file released with SCL 2.1. Most of the information is still relevant.
 
+- man/
+ - Directory containing man pages for the software in the release.  You may look at the man page by issuing the command: nroff -man <manpagefile> or by adding this directory to your MANPATH.
+
+
+## Configure scripts, Makefiles, etc
 - configure
  - Script used to install the SCL.
 
@@ -40,9 +45,6 @@ are included in the data directory.
 - Makefile        
  - Contains a default rule to build SCL using the configure installation script.
 
-- ARCH_DIR/bin/mkProbe 
- - Script used to generate a new Schema Class Library and/or Data Probe executable. (see CREATING A NEW SCHEMA CLASS LIBRARY AND/OR DATA PROBE in README.scl)
-
 - config/
  - Directory containing various templates needed by the configure installation script.
 
@@ -51,7 +53,7 @@ are included in the data directory.
 
 - arch_template/
  - Directory containing templates used by configure to create an architecture specific SCL installation.
-
+## Source
 - src/
  - Source code files for the C++ libraries included in this release.
 
@@ -84,24 +86,26 @@ are included in the data directory.
 - src/fedex_plus	
  - Directory containing source code and makefile for fedex_plus, fedex_idl, fedex_os
 
+## Installed dirs and files
 - ARCH_DIR
  - ARCH_DIR is the installer-supplied name of the directory which is created when you run configure to install SCL. (See the file INSTALL for more information.)  This directory contains computer architecture-specific files. Additional arch dirs may be created to support multiple platforms or C++ compilers which all refer to the same source code under src/. The arch dir contains the subdirectories ofiles, bin, lib, and Probes.
  - ARCH_DIR/ofiles/
-   -  Directory containing object (.o) files for SCL.
+     -  Directory containing object (.o) files for SCL.
  - ARCH_DIR/ofiles/sdaiOrbix
-   -  Directory containing IDL files and Makefile needed to build and use SCL with Orbix.
+     -  Directory containing IDL files and Makefile needed to build and use SCL with Orbix.
  - ARCH_DIR/lib/
-   -  Directory containing library (.a) files for SCL.
+     -  Directory containing library (.a) files for SCL.
  - ARCH_DIR/Probes/  
-   -  The ARCH_DIR/Probes directory will contain directories for versions of the Schema Class Library and Data Probe generated using the mkProbe script with the -i option. 
+     -  The ARCH_DIR/Probes directory will contain directories for versions of the Schema Class Library and Data Probe generated using the mkProbe script with the -i option. 
  - ARCH_DIR/bin/
-   -  The fedex, fedex_plus, fedex_idl, and fedex_os, exppp, and symlink executables and mkProbe, sclbuild, and setup-arch scripts are placed in this directory during installation.
+     -  The fedex, fedex_plus, fedex_idl, and fedex_os, exppp, and symlink executables and mkProbe, sclbuild, and setup-arch scripts are placed in this directory during installation.
 
+ - ARCH_DIR/bin/mkProbe 
+     -  Script used to generate a new Schema Class Library and/or Data Probe executable. (see CREATING A NEW SCHEMA CLASS LIBRARY AND/OR DATA PROBE in README.scl)
+
+## Data
 - data/
  - Directory containing sample EXPRESS files to use to create SCL applications such as the Data Probe or Part 21 Reader.  Also contains data for some of the examples. 
 
 - bin/
- - Directory containing various scripts.
-
-- man/
- - Directory containing man pages for the software in the release.  You may look at the man page by issuing the command: nroff -man <manpagefile> or by adding this directory to your MANPATH.
+ - Directory containing various scripts, most of which were created for previous releases of SCL.
