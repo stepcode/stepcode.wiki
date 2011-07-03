@@ -58,7 +58,7 @@ are included in the data directory.
 - src/
  - Source code files for the C++ libraries included in this release.
 
-- src/cl*: Directories containing the source code for the C++ libraries in the STEP Class Library.  These libraries are documented in the VTS Design document (see DOCUMENTATION in README.scl). They are as follows:
+- src/cl*: Directories containing the source code for the C++ libraries in the STEP Class Library.  These libraries are documented in the [VTS Design document](https://github.com/mpictor/StepClassLibrary/blob/master/doc/Validation%20Testing%20System%20-%20Reusable%20Software%20Component%20Design%20-%20morris91.ps) (see DOCUMENTATION in README.scl). They are as follows:
   - src/clutils	
      -  utilities needed by the other libraries.
   - src/clstepcore	
@@ -87,7 +87,7 @@ are included in the data directory.
  - Directory containing source code and makefile for fedex_plus, fedex_idl, fedex_os
 
 ## Installed dirs and files
-- *ARCH_DIR* is the installer-supplied name of the directory which is created when you run configure to install SCL. (See the file _INSTALL_ for more information.)  This directory contains computer architecture-specific files. Multiple *ARCH_DIR*s may coexist side-by-side.
+- *ARCH_DIR* is the installer-supplied name of the directory which is created when you run configure to install SCL. (See the file _INSTALL_ for more information.)  This directory contains computer architecture-specific files. More than one *ARCH_DIR* may coexist side-by-side.
  - ARCH_DIR/ofiles/
      -  Directory containing object (*.o) files for SCL.
  - ARCH_DIR/ofiles/sdaiOrbix
