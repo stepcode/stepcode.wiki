@@ -53,6 +53,7 @@ are included in the data directory.
 
 - arch_template/
  - Directory containing templates used by configure to create an architecture specific SCL installation.
+
 ## Source
 - src/
  - Source code files for the C++ libraries included in this release.
