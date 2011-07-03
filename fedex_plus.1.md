@@ -54,7 +54,7 @@ The fedex_plus compiler makes two passes through the EXPRESS file.  In the first
 - **-w{warning}** 
   - enable warning 
 - **-i{warning}** 
-  - disable warning, where <warning> may be, 
+  - disable warning, where {warning} may be, 
     - none 
     - all 
     - circular_subtype 
