@@ -1,5 +1,4 @@
 
-
 ## NAME
 Data Probe - STEP editing tool 
 
@@ -72,7 +71,9 @@ The Data Probe supports the editing of data in the format specified in Part 21 o
 <pre>
 
  
-     The Data Probe window is one of three windows appearing 	initially when the Data Probe is run.  It is composed of 	the following four sections: 
+     The Data Probe window is one of three windows appearing
+ 	initially when the Data Probe is run.  It is composed of
+ 	the following four sections: 
 
  
               1. title 
@@ -82,17 +83,17 @@ The Data Probe supports the editing of data in the format specified in Part 21 o
 
  	Each of these sections is described in detail below: 
 
- *Data Probe Window title section:*
  </pre>
+ *Data Probe Window title section:*
+ <pre>
 
 
-	The title section shows the name of the schema for which the Data 
-   Probe was created preceeded by the prefix 'DP-'. 
-<pre>
+     The title section shows the name of the schema for which the Data 
+        Probe was created preceeded by the prefix 'DP-'. 
+</pre>
 
  *Data Probe Window menu bar section:*
- 
-
+<pre>
  
      The menu bar consists of two pull-down menus labeled 
      Quit and File Management. 
@@ -194,9 +195,9 @@ The Data Probe supports the editing of data in the format specified in Part 21 o
                                edit state (see the ENTITY 
                                INSTANCE LIST section). 
 
+ </pre>
  *Data Probe Window quick reference section:*
- 
-
+ </pre>
  
     This section shows the key bindings and button codes 
     available in the Step Entity Editor windows to perform the 
@@ -210,10 +211,11 @@ The Data Probe supports the editing of data in the format specified in Part 21 o
 
  
          - get value from list 
+ </pre>
 
  *Data Probe Window message bar section:*
+ <pre>
  
-
  
     This section shows any resulting messages from actions 
     taken in any of the windows.  The Clear button on left 
@@ -224,12 +226,14 @@ The Data Probe supports the editing of data in the format specified in Part 21 o
 
 *ENTITY TYPE LIST WINDOW*
 
+ <pre>
 
 The Entity Type List is the second of the three windows appearing initially when the Data Probe is run.  The Entity Type List displays the list of schema-specific entity types. In addition to the operations outlined in 'Using Lists' below, the Entity Type List allows the user to create an instance as follows: 
-<pre>
+</pre>
 
  *Creating an Instance*
- 
+  <pre>
+
 
  
      1. Select an entity type from the type list. 
@@ -254,18 +258,32 @@ The Entity Type List is the second of the three windows appearing initially when
 
  </pre>
 *ENTITY INSTANCE LIST WINDOW*
+ <pre>
 
 
-The Entity Instance List is the third of three windows initially appearing when the Data Probe is run.  When an entity is selected from the Entity Type List or when instances are read in from a file, the instanced entities will appear on the Entity Instance List.  In addition to the operations outlined in 'Using Lists' below, the Entity Instance List allows the user to view, modify, and save instances of entities. 
+     The Entity Instance List is the third of three windows initially 
+        appearing when the Data Probe is run.  When an entity is selected 
+        from the Entity Type List or when instances are read in from a 
+        file, the instanced entities will appear on the Entity Instance 
+        List.  In addition to the operations outlined in 'Using Lists' 
+        below, the Entity Instance List allows the user to view, modify, 
+        and save instances of entities. 
 <pre>
 
  *Edit State Markers:*
  </pre>
 
 
-The selection of any of the preceeding options is represented by an edit state code.  An instance can be marked with an edit state option by typing the key which correlates to that option.  The marked option is shown in lower case on the left of the selected instance.  When the execute button is pressed, all marked options will be executed, reflected by an upper case letter edit state code which replaces the lower case marker to the left of the intance. 
+     The selection of any of the preceeding options is represented by an 
+        edit state code.  An instance can be marked with an edit state 
+        option by typing the key which correlates to that option.  The 
+        marked option is shown in lower case on the left of the selected
+        instance.  When the execute button is pressed, all marked options 
+        will be executed, reflected by an upper case letter edit state 
+        code which replaces the lower case marker to the left of the instance. 
 
-Below is a description of Entity List edit state codes and the keys that are used to select them: 
+     Below is a description of Entity List edit state codes and the keys 
+        that are used to select them: 
 
 KEY                 OPERATION                    EDIT STATE 
 
@@ -303,15 +321,15 @@ KEY                 OPERATION                    EDIT STATE
 
 
 
-
+</pre>
 *STEP ENTITY EDITOR (SEE) WINDOW*
-
+<pre>
 
 The edit state options described above can also be executed from the STEP Entity Editor Window (SEE).  The SEE Window is opened whenever the modify or view option is executed from the Entity Instance List or when an entity is created from the Entity Type List.  The following are the operations supported in the SEE window: 
 
 
-<pre>*Changing the Edit State of an Entity*
- 
+</pre>*Changing the Edit State of an Entity*
+ <pre>
 
  
   save instance to a complete state       C-x C-s 
@@ -331,9 +349,9 @@ The edit state options described above can also be executed from the STEP Entity
   Each of the above options can also be selected by 
   clicking the corresponding button in the SEE win- 
   dow. 
-
+</pre>
  *Selecting an Attribute*
- 
+ <pre>
 
  
   Using mouse: 
@@ -351,9 +369,9 @@ The edit state options described above can also be executed from the STEP Entity
 
  
    select previous attribute              C-p 
-
+</pre>
  *Editing an Attribute*
- 
+ <pre>
 
  
   Using mouse: 
