@@ -1,4 +1,3 @@
-
 ## NAME
 fedex_plus - EXPRESS compiler and translater 
 
@@ -42,8 +41,8 @@ The fedex_plus compiler makes two passes through the EXPRESS file.  In the first
   - Produces a version description. 
 - **-d** 
   - Turns on debugging ("-d 0" describes this further). 
-- **-p<object>** 
-  - Turns on printing when processing certain objects, where <object> may be, 
+- **-p{object}** 
+  - Turns on printing when processing certain objects, where {object} may be, 
     - e  entity 
     - p  procedure 
     - r  rule 
@@ -52,9 +51,9 @@ The fedex_plus compiler makes two passes through the EXPRESS file.  In the first
     - s  schema or file 
     - #  pass # 
     - E  everything (all of the above) 
-- **-w<warning>** 
+- **-w{warning}** 
   - enable warning 
-- **-i<warning>** 
+- **-i{warning}** 
   - disable warning, where <warning> may be, 
     - none 
     - all 
