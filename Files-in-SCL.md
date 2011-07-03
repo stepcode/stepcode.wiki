@@ -87,13 +87,13 @@ are included in the data directory.
  - Directory containing source code and makefile for fedex_plus, fedex_idl, fedex_os
 
 ## Installed dirs and files
-- *ARCH_DIR* is the installer-supplied name of the directory which is created when you run configure to install SCL. (See the file _INSTALL_ for more information.)  This directory contains computer architecture-specific files. Additional arch dirs may be created to support multiple platforms or C++ compilers which all refer to the same source code under src/. The arch dir contains the subdirectories ofiles, bin, lib, and Probes.
+- *ARCH_DIR* is the installer-supplied name of the directory which is created when you run configure to install SCL. (See the file _INSTALL_ for more information.)  This directory contains computer architecture-specific files. Multiple *ARCH_DIR*s may coexist side-by-side.
  - ARCH_DIR/ofiles/
-     -  Directory containing object (.o) files for SCL.
+     -  Directory containing object (*.o) files for SCL.
  - ARCH_DIR/ofiles/sdaiOrbix
      -  Directory containing IDL files and Makefile needed to build and use SCL with Orbix.
  - ARCH_DIR/lib/
-     -  Directory containing library (.a) files for SCL.
+     -  Directory containing statically-linked library (*.a) files for SCL.
  - ARCH_DIR/Probes/  
      -  The ARCH_DIR/Probes directory will contain directories for versions of the Schema Class Library and Data Probe generated using the mkProbe script with the -i option. 
  - ARCH_DIR/bin/
