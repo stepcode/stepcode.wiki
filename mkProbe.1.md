@@ -1,17 +1,10 @@
-" 
-
 ## NAME
 mkProbe - script file used to generate a Data Probe or Part 21 file reader executable for an EXPRESS schema. 
-
-
 
 ## SYNOPSIS
 **mkProbe ** [ **-ilsSpP** ] [  **-R** *pdes-root* ] [ **-E** *express-path* ] *express-file schema-name * 
 
-
-
 ## DESCRIPTION
-
 
 mkProbe enables you to create a C++ library based on an EXPRESS file and an executable Data Probe or Part 21 file reader application. The Data Probe allows you to examine, input, and modify a data file corresponding to an EXPRESS schema.  The Data Probe generated is specific to the express-file given as the first argument in the mkProbe command.  The Part 21 file reader simply reads and writes a Part 21 file and outputs any errors encountered in the file. 
 
