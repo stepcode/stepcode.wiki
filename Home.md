@@ -10,3 +10,13 @@ Welcome to the StepClassLibrary wiki!
 
 
 * [Other STEP software](wiki/Other-STEP-software)
+
+## Documentation
+
+[dataprobe.1](wiki/dataprobe.1)
+
+[fedex.1](wiki/fedex.1)
+
+[fedex_plus.1](wiki/fedex_plus.1)
+
+[mkProbe.1](wiki/mkProbe.1)
