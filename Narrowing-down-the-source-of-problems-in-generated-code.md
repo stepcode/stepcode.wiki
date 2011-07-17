@@ -28,7 +28,8 @@ grep -q "representation_relationship_with_transformation_      transformation_op
 * Run delta from that directory: `delta -test=test1.sh -suffix=.exp AP214E3_2010.exp`. This will take a long while.
 
 ### problem is found in errors from fedex_plus
-* Similar, but pipe fedex_plus output to grep
+* Similar, but pipe fedex_plus output to grep instead of grepping files
+* Note - delta's changes will probably cause other errors; this script does not check for that
 ```bash
 
 #!/bin/sh
