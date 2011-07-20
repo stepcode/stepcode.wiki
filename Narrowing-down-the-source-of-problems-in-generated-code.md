@@ -1,5 +1,4 @@
-# delta
-### available at http://delta.tigris.org/using_delta.html
+### delta - available at http://delta.tigris.org/using_delta.html
 
 `delta` finds the smallest file that still produces _interesting_ output, so that the code path can be found more easily
 
