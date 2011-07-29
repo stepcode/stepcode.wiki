@@ -12,7 +12,10 @@ Welcome to the StepClassLibrary wiki!
 * [Other STEP software](wiki/Other-STEP-software)
 
 ## Documentation
+[Empty web page](http://mpictor.github.com/StepClassLibrary/)
+### [Doxygen code documentation](http://mpictor.github.com/StepClassLibrary/doxygen-html/index.html) (follows branch gh-pages)
 
+### original man pages, reformatted for the wiki
 [dataprobe.1](wiki/dataprobe.1)
 
 [fedex.1](wiki/fedex.1)
