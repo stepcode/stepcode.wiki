@@ -13,7 +13,7 @@ Welcome to the StepClassLibrary wiki!
 
 ## Documentation
 [Empty web page](http://mpictor.github.com/StepClassLibrary/)
-### [Doxygen code documentation](http://mpictor.github.com/StepClassLibrary/doxygen-html/index.html) (follows branch gh-pages)
+### [Doxygen code documentation](http://mpictor.github.com/StepClassLibrary/doxygen-html/index.html) (follows branch [gh-pages](https://github.com/mpictor/StepClassLibrary/tree/gh-pages))
 
 ### original man pages, reformatted for the wiki
 [dataprobe.1](wiki/dataprobe.1)
