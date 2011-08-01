@@ -1,8 +1,10 @@
 ## 1 - Build SCL
 ### Required packages
-```cmake
+```
+cmake
 bison
-flex```
+flex
+```
 ### How to build
 <pre>cd scl
 mkdir build
@@ -15,6 +17,7 @@ make </pre>
 ```
 mkdir schema_name
 cd schema_name
-../bin/fedex_plus path/to/schema.exp```
+../bin/fedex_plus path/to/schema.exp
+```
 
 More options are available - see the man pages, and read comments in the various CMakeLists.txt files.
