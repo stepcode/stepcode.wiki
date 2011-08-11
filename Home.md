@@ -13,6 +13,8 @@ Welcome to the StepClassLibrary wiki!
 
 * [SCL updates in BRL-CAD](http://brlcad.svn.sourceforge.net/viewvc/brlcad/brlcad/trunk/src/other/step/?view=log)
 
+* [List of things to do](wiki/ToDo)
+
 ## Documentation
 [Empty web page](http://mpictor.github.com/StepClassLibrary/)
 ### [Doxygen code documentation](http://mpictor.github.com/StepClassLibrary/doxygen-html/index.html) (follows branch [gh-pages](https://github.com/mpictor/StepClassLibrary/tree/gh-pages))
