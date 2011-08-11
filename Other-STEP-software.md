@@ -21,6 +21,8 @@
 
 [Scripting Applications for STEP Part 21 files](http://www.kshell.com/pages/scripting/index.html) - uses Prolog
 
+https://github.com/mvaerle/python-ifc
+
 ## Commercial
 
 [ST-Developer](http://www.steptools.com/products/stdev/)
