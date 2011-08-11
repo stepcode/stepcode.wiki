@@ -23,6 +23,8 @@
 
 https://github.com/mvaerle/python-ifc
 
+http://www.ifcgears.com/extender.php
+
 ## Commercial
 
 [ST-Developer](http://www.steptools.com/products/stdev/)
