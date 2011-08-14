@@ -7,6 +7,7 @@
 ### problem is found in the generated source code
 * Copy the schema into an empty dir
 * Edit and save the script `test1.sh`:
+
 ```bash
 #!/bin/sh
 
@@ -29,6 +30,7 @@ grep -q "representation_relationship_with_transformation_      transformation_op
 ### problem is found in errors from fedex_plus
 * Similar, but pipe fedex_plus output to grep instead of grepping files
 * Note - delta's changes will probably cause other errors; this script does not check for that
+
 ```bash
 
 #!/bin/sh
