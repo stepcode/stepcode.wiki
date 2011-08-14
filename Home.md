@@ -7,7 +7,7 @@ Welcome to the StepClassLibrary wiki!
 
 * What are the various [files and directories](wiki/Files-in-SCL) in SCL?
 
-* [Narrowing down the source of problems in generated code](wiki/Narrowing-down-the-source-of-problems-in-generated-code)
+* [Narrowing down the source of problems using delta](wiki/Narrowing-down-the-source-of-problems-in-generated-code)
 
 * [Other STEP software](wiki/Other-STEP-software)
 
