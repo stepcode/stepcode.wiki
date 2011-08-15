@@ -7,5 +7,6 @@ Roadmap for SCL
  - port to Win/Lin/OSX
  - unittests
 * v0.2: 
- - new developments
- - midterm projects
+ - finish cleaning up code
+ - fix problems with ap203e2 schema, at least
+ - script to aid exploration of entity dependencies in schemas
