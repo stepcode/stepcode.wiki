@@ -5,7 +5,7 @@
 * remove macros when it makes sense to do so
 * remove unused code - O3DB, IDL, etc
 * tools/scripts to aid in examining express schemas
-* update data probe:
- *  replace interviews with Qt
+* update data probe - either
+ *  replace interviews with Qt, or
  *  rewrite in python
 
