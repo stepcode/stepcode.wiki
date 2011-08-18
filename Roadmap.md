@@ -8,5 +8,5 @@ Roadmap for SCL
  - unittests
 * v0.2: 
  - finish cleaning up code
- - fix problems with ap203e2 schema, at least
- - script to aid exploration of entity dependencies in schemas
+ - fix problems with ap203e2 schema, perhaps others
+ - script to aid exploration of entity dependencies in schemas?
