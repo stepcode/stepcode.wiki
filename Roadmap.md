@@ -15,4 +15,4 @@ Roadmap for SCL
 * v0.2: 
  - finish cleaning up code
  - fix problems with ap203e2 schema, perhaps others
- - script to aid exploration of entity dependencies in schemas?
+ - create tool to aid exploration of entity dependencies in schemas?
