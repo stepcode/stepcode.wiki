@@ -3,16 +3,17 @@ Roadmap for SCL
 
 * v0.1:  Get familiar with the technology, improve code portability and quality, and bring new people to the project.
  - update SCL to latest compilers
-     -  done on linux, osx, mingw
+     -  **done** on linux, osx, mingw
      -  msvc will have to wait - will probably require extensive changes
- - fix compiler warnings
+ - fix compiler/flex/bison warnings
+     -  only **one left** - issue #48
  - port to Win/Lin/OSX
-     -  linux, osx: done
+     -  linux, osx: **done**
      -  windows: works with mingw
  - tests
-     -  cmake can run `fedex_plus` on a schema and compile the resulting source code
+     -  **done**: cmake can run `fedex_plus` on a schema and compile the resulting source code
      -  it also builds a `p21read_schema-name` executable which reads, parses, and writes a p21 file
 * v0.2: 
  - finish cleaning up code
  - fix problems with ap203e2 schema, perhaps others
- - create tool to aid exploration of entity dependencies in schemas?
+ - create tool to aid in debugging of schema problems
