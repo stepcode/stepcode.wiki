@@ -5,10 +5,11 @@ Roadmap for SCL
  - update SCL to latest compilers on linux
  - fix compiler warnings
  - port to Win/Lin/OSX
-  -  linux, osx: done
-  -  windows: works with mingw
+     -  linux, osx: done
+     -  windows: works with mingw
  - tests
-  -  cmake can automatically generate and compile schema source
+     -  cmake can run `fedex_plus` on a schema and compile the resulting source code
+     -  it also builds a `p21read_schema-name` executable which reads, parses, and writes a p21 file
 * v0.2: 
  - finish cleaning up code
  - fix problems with ap203e2 schema, perhaps others
