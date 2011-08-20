@@ -2,7 +2,9 @@ Roadmap for SCL
 
 
 * v0.1:  Get familiar with the technology, improve code portability and quality, and bring new people to the project.
- - update SCL to latest compilers on linux
+ - update SCL to latest compilers
+     -  done on linux, osx, mingw
+     -  msvc will have to wait - will probably require extensive changes
  - fix compiler warnings
  - port to Win/Lin/OSX
      -  linux, osx: done
