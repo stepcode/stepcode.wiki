@@ -7,7 +7,7 @@ Roadmap for SCL
      -  MSVC will have to wait - will probably require extensive changes
  - fix compiler/flex/bison warnings
      -  pull request [#49](https://github.com/mpictor/StepClassLibrary/pull/49) fixes all but one of the remaining warnings
-     -  only **one left** - issue [#48](https://github.com/mpictor/StepClassLibrary/pull/48)
+     -  only **one left** - issue [#48](https://github.com/mpictor/StepClassLibrary/issues/48)
  - port to Win/Lin/OSX
      -  linux, osx: **done**
      -  windows: works with mingw
