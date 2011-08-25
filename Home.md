@@ -9,7 +9,7 @@ Welcome to the StepClassLibrary wiki!
 
 * [Narrowing down the source of problems using delta](wiki/Narrowing-down-the-source-of-problems-using-delta)
 
-* [Other STEP software](wiki/Other-STEP-software)
+* [EXPRESS schemas and other STEP software](wiki/Other-STEP-software)
 
 * [SCL updates in BRL-CAD](http://brlcad.svn.sourceforge.net/viewvc/brlcad/brlcad/trunk/src/other/step/?view=log)
 
