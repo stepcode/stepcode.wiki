@@ -8,53 +8,28 @@ are included in the data directory.
 
 ## Documentation
 - INSTALL
- - File discussing installation of SCL.
+ - **Outdated** file discussing installation of SCL.
 
-- README.scl
+- README
  - The file this was extracted from.
 
 - src/test/README
  - README discussing SCL coding examples under src/test/
 
-- disclaim.txt
- - NIST disclaimer for this distribution.
-
-- build-apps.txt
- - Discusses how to build applications using the STEP Class Library.
-
-- whatsnew.3-1.txt
- - Discusses new features in the STEP Class Library and Data Probe 3.1 release.
-
-- whatsnew.2-1.txt
- - This was the `whatsnew' file released with SCL 2.1. Most of the information is still relevant.
-
-- man/
- - Directory containing man pages for the software in the release.  You may look at the man page by issuing the command: nroff -man <manpagefile> or by adding this directory to your MANPATH.
+- doc/man/
+ - Directory containing man pages for the software in the release.  These man pages have been copied to the wiki, though the formatting is not perfect.
 
 
-## Configure scripts, Makefiles, etc
-- configure
- - Script used to install the SCL.
+## CMake build system files
+- cmake/*
+  - Files used for configuration tests, and files that define macros used by */CMakeLists.txt
 
-- configure.in
- - File used to create the configure script using gnu's autoconf software.
-
-- configure.files_notes.txt 
- - Discusses various files used by the configure script.
-
-- Makefile        
- - Contains a default rule to build SCL using the configure installation script.
-
-- config/
- - Directory containing various templates needed by the configure installation script.
-
-- config/examples/ 
- - Directory containing examples of using configure to install SCL.
-
-- arch_template/
- - Directory containing templates used by configure to create an architecture specific SCL installation.
+- */CMakeLists.txt
+  - These files tell CMake what to build, and how.
 
 ## Source
+- include/
+  - shared headers
 - src/
  - Source code files for the C++ libraries included in this release.
 
@@ -87,24 +62,18 @@ are included in the data directory.
  - Directory containing source code and makefile for fedex_plus, fedex_idl, fedex_os
 
 ## Installed dirs and files
-- *ARCH_DIR* is the installer-supplied name of the directory which is created when you run configure to install SCL. (See the file _INSTALL_ for more information.)  This directory contains computer architecture-specific files. More than one *ARCH_DIR* may coexist side-by-side.
- - ARCH_DIR/ofiles/
-     -  Directory containing object (*.o) files for SCL.
- - ARCH_DIR/ofiles/sdaiOrbix
-     -  Directory containing IDL files and Makefile needed to build and use SCL with Orbix.
- - ARCH_DIR/lib/
-     -  Directory containing statically-linked library (*.a) files for SCL.
- - ARCH_DIR/Probes/  
-     -  The ARCH_DIR/Probes directory will contain directories for versions of the Schema Class Library and Data Probe generated using the mkProbe script with the -i option. 
- - ARCH_DIR/bin/
-     -  The fedex, fedex_plus, fedex_idl, and fedex_os, exppp, and symlink executables and mkProbe, sclbuild, and setup-arch scripts are placed in this directory during installation.
-
- - ARCH_DIR/bin/mkProbe 
-     -  Script used to generate a new Schema Class Library and/or Data Probe executable. (see CREATING A NEW SCHEMA CLASS LIBRARY AND/OR DATA PROBE in README.scl)
+- _build/_ this is the dir that cmake is ran from, e.g. 
+     -  cd scl
+     -  mkdir build
+     -  cd build
+     -  cmake [-DVARIABLE=VALUE ...] ..
+     -  make
+- _build/bin_ - compiled binaries
+- _build/lib_ - compiled libraries
+- _build/src_ - contains .o files, bison/flex output
+- _build/CMakeCache.txt_ - stores configuration data for CMake. Make changes with `cmake-gui` or `cmake -DVARIABLE=VALUE`. Hand editing not recommended.
+- _build/Makefile_ - the main Makefile. Always use this one.
 
 ## Data
 - data/
- - Directory containing sample EXPRESS files to use to create SCL applications such as the Data Probe or Part 21 Reader.  Also contains data for some of the examples. 
-
-- bin/
- - Directory containing various scripts, most of which were created for previous releases of SCL.
+ - Directory containing various EXPRESS schemas.  Also contains data for some of the examples. 
