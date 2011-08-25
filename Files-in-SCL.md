@@ -62,17 +62,24 @@ are included in the data directory.
  - Directory containing source code and makefile for fedex_plus, fedex_idl, fedex_os
 
 ## Installed dirs and files
-- _build/_ this is the dir that cmake is ran from, e.g. 
-     -  cd scl
-     -  mkdir build
-     -  cd build
-     -  cmake [-DVARIABLE=VALUE ...] ..
-     -  make
-- _build/bin_ - compiled binaries
-- _build/lib_ - compiled libraries
-- _build/src_ - contains .o files, bison/flex output
-- _build/CMakeCache.txt_ - stores configuration data for CMake. Make changes with `cmake-gui` or `cmake -DVARIABLE=VALUE`. Hand editing not recommended.
-- _build/Makefile_ - the main Makefile. Always use this one.
+- _build/_ 
+  - this is the dir that cmake was ran from, e.g. 
+<pre>
+       cd scl
+       mkdir build
+       cd build
+       cmake [-DVARIABLE=VALUE ...] ..
+       make </pre>
+- _build/bin_
+  - compiled binaries
+- _build/lib_
+  - compiled libraries
+- _build/src_
+  - contains .o files, bison/flex output
+- _build/CMakeCache.txt_
+  - stores configuration data for CMake. Make changes with `cmake-gui` or `cmake -DVARIABLE=VALUE`. Hand editing not recommended.
+- _build/Makefile_
+  - the main Makefile. Always use this one.
 
 ## Data
 - data/
