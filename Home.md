@@ -3,6 +3,8 @@ Welcome to the StepClassLibrary wiki!
 
 * How to [compile SCL](wiki/Compiling-SCL)
 
+* [Schema build status](wiki/Schema-build-matrix)
+
 * Goals are listed in the [roadmap](wiki/Roadmap)
 
 * What are the various [files and directories](wiki/Files-in-SCL) in SCL?
