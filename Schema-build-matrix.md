@@ -1,4 +1,3 @@
-
 ## Sun Aug 28 14:19:16 EDT 2011
 ### git log:
 <pre>commit a60d94174935ad583cb62267c3ca4703e7c2b9ca (HEAD, origin/master, origin/HEAD, master)
@@ -11,6 +10,7 @@ Date:   Thu Aug 25 14:29:39 2011 -0700
     Refactor/rb/mingw - port to windows (mingw, not MSVC)
 </pre>
 ### Some fedex_plus warnings may not be listed, but they are counted.
+The files this data came from can be downloaded [here](https://github.com/downloads/mpictor/StepClassLibrary/schema_errors_and_warnings.zip)
 <table border=1>
 <tr><td><table width=100%><tr><th>Schema AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF</th></tr><tr><td>
 ap203e2_mim_lf.exp</td></tr><tr><td><table border=1>
