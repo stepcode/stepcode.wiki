@@ -11,7 +11,7 @@ flex
 cd scl
 mkdir build
 cd build
-cmake ..
+cmake ..    # '..' is the path to the directory containing the top-level CMakeLists.txt
 make
 ```
 
