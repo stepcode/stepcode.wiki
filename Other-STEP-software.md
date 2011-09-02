@@ -5,11 +5,18 @@
 ### [CAX-IF Schemas, Recommended Practices, and Test Rounds](http://www.cax-if.org/joint_testing_info.html#schemas) - for the modular AP203ed2, and monolithic AP214ed3
 
 ## Free
+
+[grabcad](http://grabcad.com/library) - library of free CAD files including p21 STEP
+
+[Jen-X p28 schema generator and p21-p28 mediators](http://www.isetools.org/eb-cgi-bin/yabb2_ISE/YaBB.pl?board=general_mediators) - for shipbuilding STEP AP's
+
+[STEP Tools](http://www.steptools.com/translate/expfront) - free on-line EXPRESS schema checker
+
 [STEP-toybox](http://sourceforge.net/projects/step-toybox/)
 
-[XF](http://www.exff.org/)
+[Express for Free](http://www.exff.org/)
 
-[Expresso](http://exp-engine.sourceforge.net/)
+[Express Engine](http://exp-engine.sourceforge.net/) 
 
 [JSDAI](http://www.jsdai.net/)
 
