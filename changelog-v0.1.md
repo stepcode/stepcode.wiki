@@ -1,5 +1,6 @@
 ## STEP Class Library Release 3.2 
  * February 1998
+
 ## Updates from http://www.statik.tu-cottbus.de/fileadmin/project_dth/scl/ 
  * Jan 2005 - Mar 2006
 
