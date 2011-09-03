@@ -4,7 +4,7 @@ Roadmap for SCL
 * v0.1:  Get familiar with the technology, improve code portability and quality, and bring new people to the project.
  - update SCL to latest compilers
      -  **done** on linux, osx, mingw (mingw - pull request [#46](https://github.com/mpictor/StepClassLibrary/pull/46) needs reviewed and merged)
-     -  MSVC will have to wait - will probably require extensive changes
+     -  MSVC will have to wait - will probably require extensive changes. BRL-CAD will *probably* take care of this once they have the lemon parser working.
  - fix compiler/flex/bison warnings
      -  pull request [#49](https://github.com/mpictor/StepClassLibrary/pull/49) fixes all but one of the remaining warnings
      -  issue [#48](https://github.com/mpictor/StepClassLibrary/issues/48) is the last warning (**done**)
