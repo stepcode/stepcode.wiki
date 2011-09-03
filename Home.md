@@ -5,7 +5,9 @@ Welcome to the StepClassLibrary wiki!
 
 * [Schema build status](wiki/Schema-build-matrix)
 
-* Goals are listed in the [roadmap](wiki/Roadmap)
+* Release objectives are listed in the [roadmap](wiki/Roadmap)
+
+* Things that could be done [someday or maybe] (wiki/someday)
 
 * What are the various [files and directories](wiki/Files-in-SCL) in SCL?
 
