@@ -18,8 +18,10 @@ Roadmap for SCL
  - fix problems with ap203e2 schema, perhaps others
  - create tool to aid in debugging of schema problems
  - demonstrate p21read on ap214ed3 and ap203ed2 for CAX-IF
- - port to windows
-      - try lemon parser
 * v0.3: target Oct. 19
- - port to MSVC?
+ - port to windows
+      - generate flex/bison sources and work other MSVC issues
+      - start re2c/lemon parser 
  - test on ap242 CD?
+* v0.4: 
+ - start generation for python
