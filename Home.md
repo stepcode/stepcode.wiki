@@ -19,6 +19,8 @@ Welcome to the StepClassLibrary wiki!
 
 * [List of things to do](wiki/ToDo)
 
+* [Sample files for testing](wiki/Sample-STEP-files)
+
 ## Documentation
 [Empty web page](http://mpictor.github.com/StepClassLibrary/)
 ### [Doxygen code documentation](http://mpictor.github.com/StepClassLibrary/doxygen-html/index.html) (follows branch [gh-pages](https://github.com/mpictor/StepClassLibrary/tree/gh-pages))
