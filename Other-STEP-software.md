@@ -20,7 +20,7 @@
 
 [JSDAI](http://www.jsdai.net/)
 
-[Reeper](http://sourceforge.net/apps/mediawiki/reeper/index.php?title=Main_Page)
+[Reeper](http://www.nist.gov/el/msid/reeper.cfm)
 
 [OntoSTEP Protégé plugin](http://www.nist.gov/el/msid/ontostep.cfm)
 
