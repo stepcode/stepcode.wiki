@@ -1,4 +1,7 @@
-## Sites with many files
+## Synthetic test files for new STEP capabilities
+[CAX-IF](http://www.cax-if.org/library/index.html) (files designed and tested specifically for translator testing)
+
+## Sites with many files, but often for older STEP schemas from SolidWorks export
 [GrabCAD](http://grabcad.com/library) (requires sign-in before downloading)
 
 ## Individual files for which the AP is known
