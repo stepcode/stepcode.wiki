@@ -1,3 +1,8 @@
+
+## update - delta is not very useful
+
+Its output files tend to contain large numbers of errors. It may be possible to write a script that limits the number of errors, but I haven't tried to do so.
+
 ### delta is available at http://delta.tigris.org/using_delta.html
 
 `delta` finds the smallest file that still produces _interesting_ output, so that the code path can be found more easily
