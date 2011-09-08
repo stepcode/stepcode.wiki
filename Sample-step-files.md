@@ -9,5 +9,7 @@
 ### AP203
 
 ### AP214
-* [RC Turbine Engine](http://grabcad.com/library/turbine-rc-engine-step-file-only)
+* [AS1-OC-214](https://github.com/mpictor/StepClassLibrary/blob/master/data/parts/as1-oc-214.stp) (CAX-IF)
+  *  As of 5 Sept 2011, p21read succeeds
+* [RC Turbine Engine](http://grabcad.com/library/turbine-rc-engine-step-file-only) (GrabCAD)
   *  As of 5 Sept 2011, p21read fails
