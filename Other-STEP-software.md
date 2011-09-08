@@ -6,8 +6,6 @@
 
 ## Free
 
-[grabcad](http://grabcad.com/library) - library of free CAD files including p21 STEP
-
 [Jen-X p28 schema generator and p21-p28 mediators](http://www.isetools.org/eb-cgi-bin/yabb2_ISE/YaBB.pl?board=general_mediators) - for shipbuilding STEP AP's
 
 [STEP Tools](http://www.steptools.com/translate/expfront) - free on-line EXPRESS schema checker
