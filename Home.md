@@ -7,6 +7,8 @@ Welcome to the StepClassLibrary wiki!
 
 * Release objectives are listed in the [roadmap](wiki/Roadmap)
 
+* [List of things to do](wiki/ToDo)
+
 * Things that could be done [someday or maybe] (wiki/someday)
 
 * What are the various [files and directories](wiki/Files-in-SCL) in SCL?
@@ -14,8 +16,6 @@ Welcome to the StepClassLibrary wiki!
 * [EXPRESS schemas and other STEP software](wiki/Other-STEP-software)
 
 * [SCL updates in BRL-CAD](http://brlcad.svn.sourceforge.net/viewvc/brlcad/brlcad/trunk/src/other/step/?view=log)
-
-* [List of things to do](wiki/ToDo)
 
 * [Sample files for testing](wiki/Sample-STEP-files)
 
