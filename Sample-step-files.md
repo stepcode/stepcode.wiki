@@ -18,7 +18,7 @@
 * S1-C5-214
   *  As of 8 Sept 2011, p21read succeeds with 0 errors, 0 warnings. When it writes the new file, it does not copy the referenced files. If the referenced files are not present, p21read complains - so it is looking for them.
 * IO1-CM-214
-  *  p21read succeeds with 0 errors, 0 warnings
+  *  As of 8 Sept 2011, p21read succeeds with 0 errors, 0 warnings
   *  For nine entities, `Entity #nnnn skipping redefined attribute styled_item.item` is printed
 
 **GrabCAD**
