@@ -9,7 +9,7 @@ Welcome to the StepClassLibrary wiki!
 
 * [List of things to do](wiki/ToDo)
 
-* Things that could be done [someday or maybe] (wiki/someday)
+* Things that could be done [someday] (wiki/someday) if there is interest from users of SCL
 
 * What are the various [files and directories](wiki/Files-in-SCL) in SCL?
 
