@@ -10,6 +10,12 @@
 
 ### AP214
 * [AS1-OC-214](https://github.com/mpictor/StepClassLibrary/blob/master/data/parts/as1-oc-214.stp) (CAX-IF)
-  *  As of 5 Sept 2011, p21read succeeds
+  *  As of 5 Sept 2011, p21read succeeds with 0 errors, 0 warnings
+* DM1-ID-214, SG1-C5-214
+  *  As of 8 Sept 2011, p21read succeeds with 0 errors, 0 warnings
+* S1-C5-214
+  *  As of 8 Sept 2011, p21read succeeds with 0 errors, 0 warnings. When it writes the new file, it does not copy the referenced files. If the referenced files are not present, p21read complains - so it is looking for them.
+* IO1-CM-214
+  *  p21read succeeds with 0 errors, 0 warnings - however for nine entities `Entity #nnnn skipping redefined attribute styled_item.item` is printed
 * [RC Turbine Engine](http://grabcad.com/library/turbine-rc-engine-step-file-only) (GrabCAD)
   *  As of 5 Sept 2011, p21read fails
