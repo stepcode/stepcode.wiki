@@ -3,7 +3,7 @@
   * Compile schema code
   * Test `p21read` 
      * `known good file` -> `output file 1` -> `output file 2`
-     * Will `p21read` write `output file 2` from `output file 1`? If so,
+     * Will `p21read` create `output file 2` from `output file 1`? If so,
      * Compare input with both outputs. Acceptable differences (how to filter?):
          *  add or remove newlines
          *  add or remove comments
