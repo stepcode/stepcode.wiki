@@ -1,6 +1,5 @@
-
 * Opportunities for testing
-  * Run `fedex_plus` on IS schemas
+  * Run `fedex_plus` on IS schemas and on specially-crafted test schemas
   * Compile schema code
   * Test `p21read` 
      * `known good file` -> `output file 1` -> `output file 2`
