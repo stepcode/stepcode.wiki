@@ -19,5 +19,5 @@
      * cmake  (cross-platform, requires no additional software)
          * ctest is included with cmake
   * Output
-    * Needs to be a markup file, and suitable for the github wiki
-    * Current output is a markup file created by the bash script
+     * Needs to be a markup file, and suitable for the github wiki
+     * Current output is a markup file created by the bash script
