@@ -19,4 +19,6 @@ Welcome to the StepClassLibrary wiki!
 
 * [Sample files for testing](wiki/Sample-STEP-files)
 
+* [Testing SCL](wiki/Testing-SCL)
+
 ## [Documentation](wiki/Documentation)
