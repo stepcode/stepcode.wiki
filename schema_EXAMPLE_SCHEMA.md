@@ -1,3 +1,16 @@
+## File example.exp
+### Schema EXAMPLE_SCHEMA
+<a name="fedex_plus_o">
+### Standard Output
+</a><pre>
+Creating /opt/step/scl/build_all/EXAMPLE_SCHEMA for schema EXAMPLE_SCHEMA
+Running fedex_plus for EXAMPLE_SCHEMA...
+Resolution successful.  Writing C++ output...
+Finished writing files.
+</pre>
+<a name="lib_e"></a><a name="lib_w"></a>
+### stderr from compiling lib
+<pre>
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/compstructs.cc:22:14: warning: unused variable ‘next5’ [-Wunused-variable]
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/compstructs.cc:22:22: warning: unused variable ‘next6’ [-Wunused-variable]
@@ -35,3 +48,7 @@
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/schema.cc: In function ‘SDAI_Model_contents* GetModelContents(char*)’:
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/schema.cc:29:1: warning: control reaches end of non-void function [-Wreturn-type]
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/SdaiEXAMPLE_SCHEMA.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
+</pre>
+<a name="p21read_e"></a><a name="p21read_w"></a>
+### stderr from compiling p21read
+### end

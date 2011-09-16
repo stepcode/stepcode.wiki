@@ -1,5 +1,8 @@
-<table width=100%><tr><td><font color=blue>fedex_plus warnings</font></td></tr><tr><td><table  width=100%>
-<tr><th>Line</th><th>Message</th><tr><td>14082</td><td>Possibly ambiguous implicit downcast (vector?).</td></tr>
+## File AP214E3_2010.exp
+### Schema AUTOMOTIVE_DESIGN
+<a name="fedex_plus_w">
+### fedex_plus warnings
+</a><table  width=100%><tr><th>Line</th><th>Message</th><tr><td>14082</td><td>Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>14084</td><td>Possibly ambiguous implicit downcast (direction?).</td></tr>
 <tr><td>13875</td><td>Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>13875</td><td>Possibly ambiguous implicit downcast (vector?).</td></tr>
@@ -20,8 +23,9 @@
 <tr><td>15395</td><td>Implicit downcast to externally_defined_item.</td></tr>
 <tr><td>14809</td><td>Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>14816</td><td>Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>8126</td><td>Implicit downcast to personal_address.</td></tr></table></td></tr></table>
-<br><h3>Other text in file</h3>
+<tr><td>8126</td><td>Implicit downcast to personal_address.</td></tr></table>
+
+### Other text from Standard Error
 <pre>
 WARNING: in SELECT TYPE date_and_time_item: 
     ambiguous attribute "frame_of_reference" from underlying type "product_definition".
@@ -498,3 +502,290 @@ WARNING: in SELECT TYPE effectivity_item:
 WARNING: in SELECT TYPE effectivity_item: 
     ambiguous attribute "definition" from underlying type "property_definition".
 </pre>
+
+<a name="fedex_plus_o">
+### Standard Output
+</a><pre>
+Creating /opt/step/scl/build_all/AUTOMOTIVE_DESIGN for schema AUTOMOTIVE_DESIGN
+Running fedex_plus for AUTOMOTIVE_DESIGN...
+Resolution successful.  Writing C++ output...
+
+MULTIPLE INHERITANCE for entity: product_identification
+	SUPERTYPE 1: configuration_item (principal supertype)
+	SUPERTYPE 2: characterized_object
+
+MULTIPLE INHERITANCE for entity: binary_numeric_expression
+	SUPERTYPE 1: numeric_expression (principal supertype)
+	SUPERTYPE 2: binary_generic_expression
+
+MULTIPLE INHERITANCE for entity: known_source
+	SUPERTYPE 1: external_source (principal supertype)
+	SUPERTYPE 2: pre_defined_item
+
+MULTIPLE INHERITANCE for entity: unary_numeric_expression
+	SUPERTYPE 1: numeric_expression (principal supertype)
+	SUPERTYPE 2: unary_generic_expression
+
+MULTIPLE INHERITANCE for entity: simple_boolean_expression
+	SUPERTYPE 1: boolean_expression (principal supertype)
+	SUPERTYPE 2: simple_generic_expression
+
+MULTIPLE INHERITANCE for entity: boolean_literal
+	SUPERTYPE 1: simple_boolean_expression (principal supertype)
+	SUPERTYPE 2: generic_literal
+
+MULTIPLE INHERITANCE for entity: vector_style
+	SUPERTYPE 1: pre_defined_terminator_symbol (principal supertype)
+	SUPERTYPE 2: curve_style
+
+MULTIPLE INHERITANCE for entity: simple_numeric_expression
+	SUPERTYPE 1: numeric_expression (principal supertype)
+	SUPERTYPE 2: simple_generic_expression
+
+MULTIPLE INHERITANCE for entity: literal_number
+	SUPERTYPE 1: simple_numeric_expression (principal supertype)
+	SUPERTYPE 2: generic_literal
+
+MULTIPLE INHERITANCE for entity: pre_defined_presentation_style
+	SUPERTYPE 1: founded_item (principal supertype)
+	SUPERTYPE 2: pre_defined_item
+
+MULTIPLE INHERITANCE for entity: face_surface
+	SUPERTYPE 1: face (principal supertype)
+	SUPERTYPE 2: geometric_representation_item
+
+MULTIPLE INHERITANCE for entity: rep_item_group
+	SUPERTYPE 1: group (principal supertype)
+	SUPERTYPE 2: representation_item
+
+MULTIPLE INHERITANCE for entity: kinematic_frame_based_transformation
+	SUPERTYPE 1: geometric_representation_item (principal supertype)
+	SUPERTYPE 2: functionally_defined_transformation
+
+MULTIPLE INHERITANCE for entity: cartesian_transformation_operator
+	SUPERTYPE 1: geometric_representation_item (principal supertype)
+	SUPERTYPE 2: functionally_defined_transformation
+
+MULTIPLE INHERITANCE for entity: unary_boolean_expression
+	SUPERTYPE 1: boolean_expression (principal supertype)
+	SUPERTYPE 2: unary_generic_expression
+
+MULTIPLE INHERITANCE for entity: value_function
+	SUPERTYPE 1: numeric_expression (principal supertype)
+	SUPERTYPE 2: unary_generic_expression
+
+MULTIPLE INHERITANCE for entity: interval_expression
+	SUPERTYPE 1: boolean_expression (principal supertype)
+	SUPERTYPE 2: multiple_arity_generic_expression
+
+MULTIPLE INHERITANCE for entity: concat_expression
+	SUPERTYPE 1: string_expression (principal supertype)
+	SUPERTYPE 2: multiple_arity_generic_expression
+
+MULTIPLE INHERITANCE for entity: bounded_surface_curve
+	SUPERTYPE 1: surface_curve (principal supertype)
+	SUPERTYPE 2: bounded_curve
+
+MULTIPLE INHERITANCE for entity: instanced_feature
+	SUPERTYPE 1: shape_aspect (principal supertype)
+	SUPERTYPE 2: feature_definition
+
+MULTIPLE INHERITANCE for entity: measure_representation_item
+	SUPERTYPE 1: representation_item (principal supertype)
+	SUPERTYPE 2: measure_with_unit
+
+MULTIPLE INHERITANCE for entity: poly_loop
+	SUPERTYPE 1: loop (principal supertype)
+	SUPERTYPE 2: geometric_representation_item
+
+MULTIPLE INHERITANCE for entity: numeric_defined_function
+	SUPERTYPE 1: numeric_expression (principal supertype)
+	SUPERTYPE 2: defined_function
+
+MULTIPLE INHERITANCE for entity: expression_conversion_based_unit
+	SUPERTYPE 1: context_dependent_unit (principal supertype)
+	SUPERTYPE 2: variable_semantics
+
+MULTIPLE INHERITANCE for entity: comparison_expression
+	SUPERTYPE 1: boolean_expression (principal supertype)
+	SUPERTYPE 2: binary_generic_expression
+
+MULTIPLE INHERITANCE for entity: product_definition_resource
+	SUPERTYPE 1: action_resource (principal supertype)
+	SUPERTYPE 2: product_definition
+
+MULTIPLE INHERITANCE for entity: multiple_arity_numeric_expression
+	SUPERTYPE 1: numeric_expression (principal supertype)
+	SUPERTYPE 2: multiple_arity_generic_expression
+
+MULTIPLE INHERITANCE for entity: pre_defined_colour
+	SUPERTYPE 1: pre_defined_item (principal supertype)
+	SUPERTYPE 2: colour
+
+MULTIPLE INHERITANCE for entity: externally_defined_tile_style
+	SUPERTYPE 1: externally_defined_item (principal supertype)
+	SUPERTYPE 2: geometric_representation_item
+
+MULTIPLE INHERITANCE for entity: numeric_variable
+	SUPERTYPE 1: simple_numeric_expression (principal supertype)
+	SUPERTYPE 2: variable
+
+MULTIPLE INHERITANCE for entity: length_function
+	SUPERTYPE 1: numeric_expression (principal supertype)
+	SUPERTYPE 2: unary_generic_expression
+
+MULTIPLE INHERITANCE for entity: characterized_class
+	SUPERTYPE 1: characterized_object (principal supertype)
+	SUPERTYPE 2: class
+
+MULTIPLE INHERITANCE for entity: product_specification
+	SUPERTYPE 1: product_identification (principal supertype)
+	SUPERTYPE 2: configurable_item
+
+MULTIPLE INHERITANCE for entity: externally_defined_style
+	SUPERTYPE 1: externally_defined_item (principal supertype)
+	SUPERTYPE 2: founded_item
+
+MULTIPLE INHERITANCE for entity: multiple_arity_boolean_expression
+	SUPERTYPE 1: boolean_expression (principal supertype)
+	SUPERTYPE 2: multiple_arity_generic_expression
+
+MULTIPLE INHERITANCE for entity: index_expression
+	SUPERTYPE 1: string_expression (principal supertype)
+	SUPERTYPE 2: binary_generic_expression
+
+MULTIPLE INHERITANCE for entity: boolean_variable
+	SUPERTYPE 1: simple_boolean_expression (principal supertype)
+	SUPERTYPE 2: variable
+
+MULTIPLE INHERITANCE for entity: edge_loop
+	SUPERTYPE 1: loop (principal supertype)
+	SUPERTYPE 2: path
+
+MULTIPLE INHERITANCE for entity: derived_unit_variable
+	SUPERTYPE 1: derived_unit (principal supertype)
+	SUPERTYPE 2: variable_semantics
+
+MULTIPLE INHERITANCE for entity: boolean_defined_function
+	SUPERTYPE 1: defined_function (principal supertype)
+	SUPERTYPE 2: boolean_expression
+
+MULTIPLE INHERITANCE for entity: binary_boolean_expression
+	SUPERTYPE 1: boolean_expression (principal supertype)
+	SUPERTYPE 2: binary_generic_expression
+
+MULTIPLE INHERITANCE for entity: bounded_pcurve
+	SUPERTYPE 1: pcurve (principal supertype)
+	SUPERTYPE 2: bounded_curve
+
+MULTIPLE INHERITANCE for entity: format_function
+	SUPERTYPE 1: string_expression (principal supertype)
+	SUPERTYPE 2: binary_generic_expression
+
+MULTIPLE INHERITANCE for entity: common_datum
+	SUPERTYPE 1: composite_shape_aspect (principal supertype)
+	SUPERTYPE 2: datum
+
+MULTIPLE INHERITANCE for entity: substring_expression
+	SUPERTYPE 1: string_expression (principal supertype)
+	SUPERTYPE 2: multiple_arity_generic_expression
+
+MULTIPLE INHERITANCE for entity: externally_defined_general_property
+	SUPERTYPE 1: general_property (principal supertype)
+	SUPERTYPE 2: externally_defined_item
+
+MULTIPLE INHERITANCE for entity: product_class
+	SUPERTYPE 1: product_concept (principal supertype)
+	SUPERTYPE 2: characterized_object
+
+MULTIPLE INHERITANCE for entity: vertex_point
+	SUPERTYPE 1: vertex (principal supertype)
+	SUPERTYPE 2: geometric_representation_item
+
+MULTIPLE INHERITANCE for entity: externally_defined_hatch_style
+	SUPERTYPE 1: externally_defined_item (principal supertype)
+	SUPERTYPE 2: geometric_representation_item
+
+MULTIPLE INHERITANCE for entity: annotation_plane
+	SUPERTYPE 1: annotation_occurrence (principal supertype)
+	SUPERTYPE 2: geometric_representation_item
+
+MULTIPLE INHERITANCE for entity: externally_defined_dimension_definition
+	SUPERTYPE 1: dimensional_size (principal supertype)
+	SUPERTYPE 2: externally_defined_item
+
+MULTIPLE INHERITANCE for entity: string_defined_function
+	SUPERTYPE 1: defined_function (principal supertype)
+	SUPERTYPE 2: string_expression
+
+MULTIPLE INHERITANCE for entity: externally_defined_class
+	SUPERTYPE 1: class (principal supertype)
+	SUPERTYPE 2: externally_defined_item
+
+MULTIPLE INHERITANCE for entity: document_file
+	SUPERTYPE 1: document (principal supertype)
+	SUPERTYPE 2: characterized_object
+
+MULTIPLE INHERITANCE for entity: dimension_text_associativity
+	SUPERTYPE 1: text_literal (principal supertype)
+	SUPERTYPE 2: mapped_item
+
+MULTIPLE INHERITANCE for entity: simple_string_expression
+	SUPERTYPE 1: string_expression (principal supertype)
+	SUPERTYPE 2: simple_generic_expression
+
+MULTIPLE INHERITANCE for entity: string_literal
+	SUPERTYPE 1: simple_string_expression (principal supertype)
+	SUPERTYPE 2: generic_literal
+
+MULTIPLE INHERITANCE for entity: pre_defined_point_marker_symbol
+	SUPERTYPE 1: pre_defined_marker (principal supertype)
+	SUPERTYPE 2: pre_defined_symbol
+
+MULTIPLE INHERITANCE for entity: person_and_organization_address
+	SUPERTYPE 1: organizational_address (principal supertype)
+	SUPERTYPE 2: personal_address
+
+MULTIPLE INHERITANCE for entity: edge_curve
+	SUPERTYPE 1: edge (principal supertype)
+	SUPERTYPE 2: geometric_representation_item
+
+MULTIPLE INHERITANCE for entity: externally_defined_feature_definition
+	SUPERTYPE 1: feature_definition (principal supertype)
+	SUPERTYPE 2: externally_defined_item
+
+MULTIPLE INHERITANCE for entity: string_variable
+	SUPERTYPE 1: simple_string_expression (principal supertype)
+	SUPERTYPE 2: variable
+
+MULTIPLE INHERITANCE for entity: named_unit_variable
+	SUPERTYPE 1: named_unit (principal supertype)
+	SUPERTYPE 2: variable_semantics
+Finished writing files.
+</pre>
+<a name="lib_e"></a><a name="lib_w"></a>
+### stderr from compiling lib
+<pre>
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:24:50: warning: unused variable ‘next20’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:14: warning: unused variable ‘next21’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:23: warning: unused variable ‘next22’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:32: warning: unused variable ‘next23’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:41: warning: unused variable ‘next24’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:50: warning: unused variable ‘next25’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:14: warning: unused variable ‘next26’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:23: warning: unused variable ‘next27’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/schema.cc: In function ‘SDAI_Model_contents* GetModelContents(char*)’:
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/schema.cc:29:1: warning: control reaches end of non-void function [-Wreturn-type]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
+/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/SdaiAUTOMOTIVE_DESIGN.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
+</pre>
+<a name="p21read_e"></a><a name="p21read_w"></a>
+### stderr from compiling p21read
+### end
