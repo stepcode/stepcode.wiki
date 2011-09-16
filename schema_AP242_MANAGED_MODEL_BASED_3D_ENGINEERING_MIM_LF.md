@@ -6,8 +6,8 @@
 <tr><td>4313</td><td>Redeclaration of plane.  Previous declaration was on line 1576.</td></tr>
 <tr><td>15504</td><td>Redeclaration of contacting_feature.  Previous declaration was on line 1563.</td></tr>
 <tr><td>17019</td><td>Redeclaration of point.  Previous declaration was on line 1577.</td></tr>
-<tr><td>35098</td><td>Return type or local variable requires type label in `validate_dependently_instantiable_entity_data_types'</td></tr>
-<tr><td>35100</td><td>Return type or local variable requires type label in `validate_dependently_instantiable_entity_data_types'</td></tr></tr></table>
+<tr><td>35098</td><td>Return type or local variable requires type label in 'validate_dependently_instantiable_entity_data_types'</td></tr>
+<tr><td>35100</td><td>Return type or local variable requires type label in 'validate_dependently_instantiable_entity_data_types'</td></tr></tr></table>
 
 ### Other text from Standard Error
 <pre>
