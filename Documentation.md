@@ -1,6 +1,7 @@
-
 [Empty web page](http://mpictor.github.com/StepClassLibrary/)
 ### [Doxygen code documentation](http://mpictor.github.com/StepClassLibrary/doxygen-html/index.html) (follows branch [gh-pages](https://github.com/mpictor/StepClassLibrary/tree/gh-pages))
+
+### [Notes on the source code](Source-code-notes)
 
 ### text files included in the repo
 [src/express/README](https://github.com/mpictor/StepClassLibrary/blob/master/src/express/README)
