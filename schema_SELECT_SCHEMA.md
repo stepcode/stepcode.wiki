@@ -11,13 +11,6 @@ Finished writing files.
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib
 <pre>
-/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
-/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
-/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
-/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
-/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:15:25: warning: unused variable ‘ur’ [-Wunused-variable]
-/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:16:20: warning: unused variable ‘wr’ [-Wunused-variable]
-/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:17:21: warning: unused variable ‘gr’ [-Wunused-variable]
 /opt/step/scl/build_all/SELECT_SCHEMA/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
 /opt/step/scl/build_all/SELECT_SCHEMA/compstructs.cc:22:14: warning: unused variable ‘next5’ [-Wunused-variable]
 /opt/step/scl/build_all/SELECT_SCHEMA/compstructs.cc:22:22: warning: unused variable ‘next6’ [-Wunused-variable]
@@ -45,8 +38,13 @@ Finished writing files.
 /opt/step/scl/build_all/SELECT_SCHEMA/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
 /opt/step/scl/build_all/SELECT_SCHEMA/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
 /opt/step/scl/build_all/SELECT_SCHEMA/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
-/opt/step/scl/build_all/SELECT_SCHEMA/schema.cc: In function ‘SDAI_Model_contents* GetModelContents(char*)’:
-/opt/step/scl/build_all/SELECT_SCHEMA/schema.cc:29:1: warning: control reaches end of non-void function [-Wreturn-type]
+/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
+/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
+/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
+/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
+/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:15:25: warning: unused variable ‘ur’ [-Wunused-variable]
+/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:16:20: warning: unused variable ‘wr’ [-Wunused-variable]
+/opt/step/scl/build_all/SELECT_SCHEMA/SdaiAll.cc:17:21: warning: unused variable ‘gr’ [-Wunused-variable]
 /opt/step/scl/build_all/SELECT_SCHEMA/SdaiSELECT_SCHEMA.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
 </pre>
 <a name="p21read_e"></a><a name="p21read_w"></a>

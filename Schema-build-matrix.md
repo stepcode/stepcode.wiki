@@ -1,5 +1,5 @@
-## Fri Sep 16 06:07:48 EDT 2011
-### Current as of commit [896ad5abc2066eb7fda0f982c8e6ac152f1d08e1](http://github.com/mpictor/StepClassLibrary/commit/896ad5abc2066eb7fda0f982c8e6ac152f1d08e1)
+## Wed Sep 28 18:19:13 EDT 2011
+### Current as of commit [3dacbc10298f8cee6335d56845632939444cad31](http://github.com/mpictor/StepClassLibrary/commit/3dacbc10298f8cee6335d56845632939444cad31)
 <table border=1>
 <tr><th>Key</th></tr><tr><td><table width=100%>
 <tr><th>Item</th><th>Description</th></tr>
@@ -16,7 +16,7 @@ example.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_EXAMPLE_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>34 warnings</font></td>
+<td><font color=blue>33 warnings</font></td>
 <td><a href=schema_EXAMPLE_SCHEMA#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -37,7 +37,7 @@ ap227.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_PLANT_SPATIAL_CONFIGURATION#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>19 warnings</font></td>
+<td><font color=blue>18 warnings</font></td>
 <td><a href=schema_PLANT_SPATIAL_CONFIGURATION#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -58,7 +58,7 @@ AP214E3_2010.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_AUTOMOTIVE_DESIGN#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>16 warnings</font></td>
+<td><font color=blue>15 warnings</font></td>
 <td><a href=schema_AUTOMOTIVE_DESIGN#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -79,7 +79,7 @@ select.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_SELECT_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>34 warnings</font></td>
+<td><font color=blue>33 warnings</font></td>
 <td><a href=schema_SELECT_SCHEMA#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -99,8 +99,8 @@ ap203e2_mim_lf.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>10 errors</font></td>
-<td><font color=blue>14 warnings</font></td>
+<td><font color=red>0 errors</font></td>
+<td><font color=blue>13 warnings</font></td>
 <td><a href=schema_AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -121,7 +121,7 @@ ap203e2_mim_lf.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_CONFIG_CONTROL_DESIGN#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>17 warnings</font></td>
+<td><font color=blue>16 warnings</font></td>
 <td><a href=schema_CONFIG_CONTROL_DESIGN#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -142,7 +142,7 @@ IFC2X3_TC1.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_IFC2X3#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>16 warnings</font></td>
+<td><font color=blue>15 warnings</font></td>
 <td><a href=schema_IFC2X3#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -163,7 +163,7 @@ pdmnet.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_PDM_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>26 warnings</font></td>
+<td><font color=blue>25 warnings</font></td>
 <td><a href=schema_PDM_SCHEMA#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -247,7 +247,7 @@ AP224E3_wg3n1941.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_FEATURE_BASED_PROCESS_PLANNING#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>20 warnings</font></td>
+<td><font color=blue>19 warnings</font></td>
 <td><a href=schema_FEATURE_BASED_PROCESS_PLANNING#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
@@ -268,7 +268,7 @@ AP238E2_aim_lf_20100903.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_INTEGRATED_CNC_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
-<td><font color=blue>16 warnings</font></td>
+<td><font color=blue>15 warnings</font></td>
 <td><a href=schema_INTEGRATED_CNC_SCHEMA#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>

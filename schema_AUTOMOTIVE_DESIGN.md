@@ -778,8 +778,6 @@ Finished writing files.
 /opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
 /opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
 /opt/step/scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
-/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/schema.cc: In function ‘SDAI_Model_contents* GetModelContents(char*)’:
-/opt/step/scl/build_all/AUTOMOTIVE_DESIGN/schema.cc:29:1: warning: control reaches end of non-void function [-Wreturn-type]
 /opt/step/scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
 /opt/step/scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
 /opt/step/scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]

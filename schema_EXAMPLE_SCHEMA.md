@@ -45,8 +45,6 @@ Finished writing files.
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/SdaiAll.cc:15:25: warning: unused variable ‘ur’ [-Wunused-variable]
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/SdaiAll.cc:16:20: warning: unused variable ‘wr’ [-Wunused-variable]
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/SdaiAll.cc:17:21: warning: unused variable ‘gr’ [-Wunused-variable]
-/opt/step/scl/build_all/EXAMPLE_SCHEMA/schema.cc: In function ‘SDAI_Model_contents* GetModelContents(char*)’:
-/opt/step/scl/build_all/EXAMPLE_SCHEMA/schema.cc:29:1: warning: control reaches end of non-void function [-Wreturn-type]
 /opt/step/scl/build_all/EXAMPLE_SCHEMA/SdaiEXAMPLE_SCHEMA.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
 </pre>
 <a name="p21read_e"></a><a name="p21read_w"></a>

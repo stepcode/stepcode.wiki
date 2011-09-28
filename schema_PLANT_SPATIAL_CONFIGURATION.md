@@ -120,8 +120,6 @@ Finished writing files.
 /opt/step/scl/build_all/PLANT_SPATIAL_CONFIGURATION/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
 /opt/step/scl/build_all/PLANT_SPATIAL_CONFIGURATION/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
 /opt/step/scl/build_all/PLANT_SPATIAL_CONFIGURATION/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
-/opt/step/scl/build_all/PLANT_SPATIAL_CONFIGURATION/schema.cc: In function ‘SDAI_Model_contents* GetModelContents(char*)’:
-/opt/step/scl/build_all/PLANT_SPATIAL_CONFIGURATION/schema.cc:29:1: warning: control reaches end of non-void function [-Wreturn-type]
 /opt/step/scl/build_all/PLANT_SPATIAL_CONFIGURATION/SdaiPLANT_SPATIAL_CONFIGURATION.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
 </pre>
 <a name="p21read_e"></a><a name="p21read_w"></a>
