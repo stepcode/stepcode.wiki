@@ -23,6 +23,7 @@ Roadmap for SCL
       - start re2c/lemon parser 
  - test on ap242 CD?
  - fix problems with other schemas
+ - more cleanup - finish it, hopefully!
  - create tool to aid in debugging of schema problems?
 * v0.4: 
  - start generation for python
