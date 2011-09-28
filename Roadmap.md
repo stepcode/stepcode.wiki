@@ -14,14 +14,15 @@ Roadmap for SCL
      -  **done**: cmake can run `fedex_plus` on a schema and compile the resulting source code
      -  it also builds a `p21read_schema-name` executable which reads, parses, and writes a p21 file
 * v0.2: target Sept. 28?
- - finish cleaning up code
- - fix problems with ap203e2 schema, perhaps others
- - create tool to aid in debugging of schema problems
+ - **some done** - clean up code
+ - **done** - fix problems with ap203e2 schema
  - demonstrate p21read on ap214ed3 and ap203ed2 for CAX-IF
 * v0.3: target Oct. 19
  - port to windows
       - generate flex/bison sources and work other MSVC issues
       - start re2c/lemon parser 
  - test on ap242 CD?
+ - fix problems with other schemas
+ - create tool to aid in debugging of schema problems?
 * v0.4: 
  - start generation for python
