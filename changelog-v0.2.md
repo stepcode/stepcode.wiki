@@ -2,6 +2,7 @@ Commits [between 0.1 and 0.2](https://github.com/mpictor/StepClassLibrary/compar
 
 Closed issues [for 0.2](https://github.com/mpictor/StepClassLibrary/issues?milestone=2&state=closed)
 
+### Highlights:
 * Retrieve aggregate type from the underlying type (issue #4)
 * Fix aggregate select types naming convention in fedex_plus (issue #59)
 * Fix several segfaults and double free's in p21read (issue #63)
