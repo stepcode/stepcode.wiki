@@ -72,7 +72,7 @@ WARNING: in SELECT TYPE derived_property_select:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-Creating /opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA for schema INTEGRATED_CNC_SCHEMA
+Creating /opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA for schema INTEGRATED_CNC_SCHEMA
 Running fedex_plus for INTEGRATED_CNC_SCHEMA...
 Resolution successful.  Writing C++ output...
 
@@ -236,23 +236,23 @@ Finished writing files.
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib
 <pre>
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:24:50: warning: unused variable ‘next20’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:14: warning: unused variable ‘next21’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:23: warning: unused variable ‘next22’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:32: warning: unused variable ‘next23’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:41: warning: unused variable ‘next24’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:50: warning: unused variable ‘next25’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:14: warning: unused variable ‘next26’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:23: warning: unused variable ‘next27’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
-/opt/step/scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiINTEGRATED_CNC_SCHEMA.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:24:50: warning: unused variable ‘next20’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:14: warning: unused variable ‘next21’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:23: warning: unused variable ‘next22’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:32: warning: unused variable ‘next23’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:41: warning: unused variable ‘next24’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:25:50: warning: unused variable ‘next25’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:14: warning: unused variable ‘next26’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:23: warning: unused variable ‘next27’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
+/opt/step/test-scl/build_all/INTEGRATED_CNC_SCHEMA/SdaiINTEGRATED_CNC_SCHEMA.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
 </pre>
 <a name="p21read_e"></a><a name="p21read_w"></a>
 ### stderr from compiling p21read

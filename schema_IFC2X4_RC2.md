@@ -29,7 +29,7 @@ make: *** [IFC2X4_RC2/compstructs.cc] Error 1
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-Creating /opt/step/scl/build_all/IFC2X4_RC2 for schema IFC2X4_RC2
+Creating /opt/step/test-scl/build_all/IFC2X4_RC2 for schema IFC2X4_RC2
 Running fedex_plus for IFC2X4_RC2...
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>

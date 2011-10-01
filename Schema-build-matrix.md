@@ -1,5 +1,5 @@
-## Wed Sep 28 18:19:13 EDT 2011
-### Current as of commit [3dacbc10298f8cee6335d56845632939444cad31](http://github.com/mpictor/StepClassLibrary/commit/3dacbc10298f8cee6335d56845632939444cad31)
+## Fri Sep 30 21:21:13 EDT 2011
+### Current as of commit [0b3bba9518f4e6ad92b9fb72d89335ce04bba67c](http://github.com/mpictor/StepClassLibrary/commit/0b3bba9518f4e6ad92b9fb72d89335ce04bba67c)
 <table border=1>
 <tr><th>Key</th></tr><tr><td><table width=100%>
 <tr><th>Item</th><th>Description</th></tr>
@@ -182,6 +182,48 @@ IFC2X4_RC2.exp</td></tr><tr><td><table border=1>
 <td><font color=blue>8 warnings</font></td>
 <td><a href=schema_IFC2X4_RC2#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_IFC2X4_RC2#wiki-fedex_plus_o>stdout text</a></td></td></tr>
+<tr><td><b>lib</b></td>
+<td><font color=red>0 errors</font></td>
+<td><font color=blue>0 warnings</font></td>
+<td>   ----   </td>
+<td>   ----   </td>
+</td></tr>
+<tr><td><b>p21read</b></td>
+<td><font color=red>0 errors</font></td>
+<td><font color=blue>0 warnings</font></td>
+<td>   ----   </td>
+<td>   ----   </td>
+</td></tr>
+</table></td></tr>
+</table></td></tr>
+<tr><td><table width=100%><tr><th>Schema ENGINEERING_PROPERTIES_SCHEMA</th></tr><tr><td>
+AP235-aim-long.exp</td></tr><tr><td><table border=1>
+<tr><td><b>fedex_plus</b></td>
+<td><font color=red>9 errors</font></td>
+<td><font color=blue>17 warnings</font></td>
+<td><a href=schema_ENGINEERING_PROPERTIES_SCHEMA#wiki-fedex_plus_e>stderr text</a></td></td>
+<td><a href=schema_ENGINEERING_PROPERTIES_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
+<tr><td><b>lib</b></td>
+<td><font color=red>0 errors</font></td>
+<td><font color=blue>0 warnings</font></td>
+<td>   ----   </td>
+<td>   ----   </td>
+</td></tr>
+<tr><td><b>p21read</b></td>
+<td><font color=red>0 errors</font></td>
+<td><font color=blue>0 warnings</font></td>
+<td>   ----   </td>
+<td>   ----   </td>
+</td></tr>
+</table></td></tr>
+</table></td></tr>
+<tr><td><table width=100%><tr><th>Schema AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF</th></tr><tr><td>
+ap210e3_wip1.41_mim_lf.exp</td></tr><tr><td><table border=1>
+<tr><td><b>fedex_plus</b></td>
+<td><font color=red>8 errors</font></td>
+<td><font color=blue>0 warnings</font></td>
+<td><a href=schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e>stderr text</a></td></td>
+<td><a href=schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td><font color=red>0 errors</font></td>
 <td><font color=blue>0 warnings</font></td>

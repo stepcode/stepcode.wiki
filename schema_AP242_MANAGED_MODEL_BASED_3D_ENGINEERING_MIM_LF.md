@@ -18,7 +18,7 @@ make: *** [AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF/compstructs.cc] Error
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-Creating /opt/step/scl/build_all/AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF for schema AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF
+Creating /opt/step/test-scl/build_all/AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF for schema AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF
 Running fedex_plus for AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF...
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>

@@ -14,7 +14,7 @@ make: *** [AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF/compstructs.cc] Er
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-Creating /opt/step/scl/build_all/AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF for schema AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF
+Creating /opt/step/test-scl/build_all/AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF for schema AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF
 Running fedex_plus for AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF...
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
