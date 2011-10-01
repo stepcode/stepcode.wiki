@@ -1,5 +1,5 @@
 Roadmap for SCL
-
+### Upcoming milestones
 * [v0.3](https://github.com/mpictor/StepClassLibrary/issues?milestone=3): target Oct. 19
  - fix part 21 read/write issues, esp. wrt ap203e2
  - investigate fedex_plus warnings on ap203e2, ap214e3
@@ -21,9 +21,8 @@ Roadmap for SCL
       - if we get ap242 working, the current errors in ap210 and ap209 will probably go away.
  - fix problems with other schemas - [AP235](schema_ENGINEERING_PROPERTIES_SCHEMA#wiki-fedex_plus_e), [IFC2X4](schema_IFC2X4_RC2#wiki-fedex_plus_e)
 
-
 ***
-#previous milestones
+### Previous milestones
 * [v0.1](https://github.com/mpictor/StepClassLibrary/issues?milestone=1&state=closed):  Get familiar with the technology, improve code portability and quality, and bring new people to the project.
  - **done** update SCL to latest compilers (linux, osx, mingw); MSVC must wait
  - **done** fix compiler/flex/bison warnings
