@@ -18,12 +18,18 @@ Roadmap for SCL
  - **done** - fix problems with ap203e2 schema
  - demonstrate p21read on ap214ed3 and ap203ed2 for CAX-IF
 * v0.3: target Oct. 19
+ - fix part 21 read/write issues, esp. wrt ap203e2
+ - investigate fedex_plus warnings on ap203e2, ap214e3
+ - need tests to verify that changes do not break anything
+      - integrate express engine, step toybox tools into test regimen
  - port to windows
-      - generate flex/bison sources and work other MSVC issues
-      - start re2c/lemon parser 
+      - generate flex/bison sources and work other MSVC issues (BRL-CAD)
+      - start re2c/lemon parser (BRL-CAD)
  - test on ap242 CD?
+      - the errors on ap242 and ap210 are **identical**. ap209 has similar errors.
+      - if we get ap242 working, the current errors in ap210 and ap209 will probably go away.
  - fix problems with other schemas
- - more cleanup - finish it, hopefully!
+ - more cleanup if there is time
  - create tool to aid in debugging of schema problems?
 * v0.4: 
  - start generation for python
