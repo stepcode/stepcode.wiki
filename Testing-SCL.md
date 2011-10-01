@@ -25,4 +25,4 @@
      * Current output is a markup file created by the bash script
          * includes number of errors, link to error text
      * include runtime for fedex_plus, gcc, p21read
-     * lump similar errors/warnings together to prioritize
+     * lump similar errors/warnings together, listing the affected schemas, to aid prioritization
