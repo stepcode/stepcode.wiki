@@ -25,3 +25,4 @@
 
 * [RC Turbine Engine](http://grabcad.com/library/turbine-rc-engine-step-file-only)
   *  As of 5 Sept 2011, p21read fails
+  *  Craig Lanning checked with Express Engine - **it does not validate against ap214e3**
