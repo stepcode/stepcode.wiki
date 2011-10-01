@@ -1,4 +1,4 @@
-Commits [between 0.1 and 0.2](https://github.com/mpictor/StepClassLibrary/compare/d7410be1...3dacbc10298f)
+Commits [between 0.1 and 0.2](https://github.com/mpictor/StepClassLibrary/compare/v0.1...v0.2)
 
 Closed issues [for 0.2](https://github.com/mpictor/StepClassLibrary/issues?milestone=2&state=closed)
 
