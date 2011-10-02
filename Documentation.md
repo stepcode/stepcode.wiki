@@ -1,5 +1,4 @@
-[Empty web page](http://mpictor.github.com/StepClassLibrary/)
-### [Doxygen code documentation](http://mpictor.github.com/StepClassLibrary/doxygen-html/index.html) (follows branch [gh-pages](https://github.com/mpictor/StepClassLibrary/tree/gh-pages))
+### [Doxygen code documentation](http://mpictor.github.com/scl/0.2/doc.StepClassLibrary/doxygen-html/index.html)
 
 ### [Notes on the source code](Source-code-notes)
 
