@@ -1,6 +1,23 @@
 ### [Doxygen code documentation](http://mpictor.github.com/scl/0.2/doc.StepClassLibrary/doxygen-html/index.html)
+* Unfortunately, some files are still skipped by doxygen. I'm not sure of the reason.
 
 ### [Notes on the source code](Source-code-notes)
+
+### Text files in the root dir
+
+[README](https://github.com/mpictor/StepClassLibrary/blob/master/README)
+
+[TODO](https://github.com/mpictor/StepClassLibrary/blob/master/TODO)
+
+[AUTHORS](https://github.com/mpictor/StepClassLibrary/blob/master/AUTHORS)
+
+[ChangeLog](https://github.com/mpictor/StepClassLibrary/blob/master/ChangeLog)
+
+[INSTALL](https://github.com/mpictor/StepClassLibrary/blob/master/INSTALL)
+
+[NEWS](https://github.com/mpictor/StepClassLibrary/blob/master/NEWS)
+
+## Documentation from NIST - not guaranteed to be up-to-date
 
 ### text files included in the repo
 [src/express/README](https://github.com/mpictor/StepClassLibrary/blob/master/src/express/README)
@@ -20,21 +37,6 @@
 [src/clstepcore/dict-pic.txt](https://github.com/mpictor/StepClassLibrary/blob/master/src/clstepcore/dict-pic.txt)
 
 [src/clstepcore/notes.txt](https://github.com/mpictor/StepClassLibrary/blob/master/src/clstepcore/notes.txt)
-
-### Text files in the root dir
-
-[README](https://github.com/mpictor/StepClassLibrary/blob/master/README)
-
-[TODO](https://github.com/mpictor/StepClassLibrary/blob/master/TODO)
-
-[AUTHORS](https://github.com/mpictor/StepClassLibrary/blob/master/AUTHORS)
-
-[ChangeLog](https://github.com/mpictor/StepClassLibrary/blob/master/ChangeLog)
-
-[INSTALL](https://github.com/mpictor/StepClassLibrary/blob/master/INSTALL)
-
-[NEWS](https://github.com/mpictor/StepClassLibrary/blob/master/NEWS)
-
 
 ### original man pages, reformatted for the wiki
 [dataprobe.1](wiki/dataprobe.1)
