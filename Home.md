@@ -1,9 +1,10 @@
-Welcome to the StepClassLibrary wiki!
-### The developers mailing list is [scl-dev](http://groups.google.com/group/scl-dev) on groups.google.com
+The **developers mailing list** is [scl-dev](http://groups.google.com/group/scl-dev) on groups.google.com. To discourage spam, messages from new users are moderated.
 
-* How to [compile SCL](wiki/Compiling-SCL)
+* **[How to compile SCL](wiki/Compiling-SCL)**
 
-* [Schema build status](wiki/Schema-build-matrix)
+* **[Schema build status](wiki/Schema-build-matrix)**
+
+* [Testing SCL](wiki/Testing-SCL)
 
 * Release objectives are listed in the [roadmap](wiki/Roadmap)
 
@@ -18,7 +19,5 @@ Welcome to the StepClassLibrary wiki!
 * [SCL updates in BRL-CAD](http://brlcad.svn.sourceforge.net/viewvc/brlcad/brlcad/trunk/src/other/step/?view=log)
 
 * [Sample files for testing](wiki/Sample-STEP-files)
-
-* [Testing SCL](wiki/Testing-SCL)
 
 ## [Documentation](wiki/Documentation)
