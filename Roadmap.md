@@ -9,8 +9,8 @@ Roadmap for SCL
       - craft schemas to test specific parts of EXPRESS
       - see also [Testing SCL](Testing-SCL)
  - port to windows (**BRL-CAD team**)
-      - generate flex/bison sources and work other MSVC issues
-      - start re2c/lemon parser
+      - MSVC issues
+      - re2c/lemon parser
  - test on ap242 CD
  - more cleanup
  - create tool to aid in debugging of schema problems?
