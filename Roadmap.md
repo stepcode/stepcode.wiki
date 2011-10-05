@@ -14,7 +14,7 @@ Roadmap for SCL
  - test on ap242 CD
  - more cleanup
  - create tool to aid in debugging of schema problems?
-* v0.4: 
+* [v0.4](https://github.com/mpictor/StepClassLibrary/issues?milestone=4): 
  - start generation for python
  - fix ap242 errors
       - the errors on [ap242](schema_AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF#wiki-fedex_plus_e) and [ap210](schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e) are **identical**. [ap209](schema_AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF#wiki-fedex_plus_e) has similar errors.
