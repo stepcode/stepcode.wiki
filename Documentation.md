@@ -39,10 +39,10 @@
 [src/clstepcore/notes.txt](https://github.com/mpictor/StepClassLibrary/blob/master/src/clstepcore/notes.txt)
 
 ### original man pages, reformatted for the wiki
-[dataprobe.1](wiki/dataprobe.1)
+[dataprobe.1](dataprobe.1)
 
-[fedex.1](wiki/fedex.1)
+[fedex.1](fedex.1)
 
-[fedex_plus.1](wiki/fedex_plus.1)
+[fedex_plus.1](fedex_plus.1)
 
-[mkProbe.1](wiki/mkProbe.1)
+[mkProbe.1](mkProbe.1)
