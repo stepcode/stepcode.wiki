@@ -19,6 +19,11 @@
 
 ## Documentation from NIST - not guaranteed to be up-to-date
 
+### PDF/PS documentation
+* some included in doc/
+* others referenced in manpages, etc.
+* ftp://ftp.nd.rl.ac.uk/pub/data_formats/NIST-software/docs/ appears to be an old archive. It may include files not available elsewhere. The file names seem to have been changed, unfortunately.
+
 ### text files included in the repo
 [src/express/README](https://github.com/mpictor/StepClassLibrary/blob/master/src/express/README)
 
