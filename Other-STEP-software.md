@@ -2,6 +2,8 @@
 
 ### [SC4 Express Archive](http://www.steptools.com/sc4/archive/) - for STEP AP schemas that are International Standards (IS)
 
+### [STEPmod on Sourceforge](http://stepmod.cvs.sourceforge.net/viewvc/stepmod/stepmod/data/modules/) - for versions of modular STEP AP schemas that are in development
+
 ### [CAX-IF Schemas, Recommended Practices, and Test Rounds](http://www.cax-if.org/joint_testing_info.html#schemas) - for the modular AP203ed2, and monolithic AP214ed3
 
 ## Free
