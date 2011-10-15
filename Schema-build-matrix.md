@@ -1,5 +1,5 @@
-## Sat Oct 15 16:55:32 EDT 2011
-### Current as of commit [c32a681e13c4dc60b8c66ff09d1e48a9ad2cd993](http://github.com/mpictor/StepClassLibrary/commit/c32a681e13c4dc60b8c66ff09d1e48a9ad2cd993)
+## Sat Oct 15 18:53:20 EDT 2011
+### Current as of commit [e944d1e4b5086e2aced6bc86502087a6d6d0b81c](http://github.com/mpictor/StepClassLibrary/commit/e944d1e4b5086e2aced6bc86502087a6d6d0b81c)
 <table border=1>
 <tr><th>Key</th></tr><tr><td><table width=100%>
 <tr><th>Item</th><th>Description</th></tr>
@@ -136,14 +136,14 @@ AP235-aim-long.exp</td></tr><tr><td><table border=1>
 <tr><td><table width=100%><tr><th>Schema PROCESS_PLANNING_SCHEMA</th></tr><tr><td>
 AP240_aim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
-<td><font color=red>3 errors</font></td>
-<td>0 warnings</td>
+<td>0 errors</td>
+<td><font color=blue>32 warnings</font></td>
 <td><a href=schema_PROCESS_PLANNING_SCHEMA#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_PROCESS_PLANNING_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td>0 errors</td>
-<td>0 warnings</td>
-<td>   ----   </td>
+<td><font color=blue>16 warnings</font></td>
+<td><a href=schema_PROCESS_PLANNING_SCHEMA#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
