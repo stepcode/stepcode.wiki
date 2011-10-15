@@ -10,19 +10,19 @@
 <tr><td><table width=100%><tr><th>Schema CONFIG_CONTROL_DESIGN</th></tr><tr><td>
 203wseds.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>34 warnings</font></td>
 <td><a href=schema_CONFIG_CONTROL_DESIGN#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_CONFIG_CONTROL_DESIGN#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>16 warnings</font></td>
 <td><a href=schema_CONFIG_CONTROL_DESIGN#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -31,19 +31,19 @@
 <tr><td><table width=100%><tr><th>Schema AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF</th></tr><tr><td>
 ap203e2_mim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>202 warnings</font></td>
 <td><a href=schema_AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>13 warnings</font></td>
 <td><a href=schema_AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -53,18 +53,18 @@ ap203e2_mim_lf.exp</td></tr><tr><td><table border=1>
 ap210e3_wip1.41_mim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
 <td><font color=red>8 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 warnings</td>
 <td><a href=schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -73,19 +73,19 @@ ap210e3_wip1.41_mim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><table width=100%><tr><th>Schema AUTOMOTIVE_DESIGN</th></tr><tr><td>
 AP214E3_2010.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>259 warnings</font></td>
 <td><a href=schema_AUTOMOTIVE_DESIGN#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_AUTOMOTIVE_DESIGN#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>15 warnings</font></td>
 <td><a href=schema_AUTOMOTIVE_DESIGN#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -94,19 +94,19 @@ AP214E3_2010.exp</td></tr><tr><td><table border=1>
 <tr><td><table width=100%><tr><th>Schema PLANT_SPATIAL_CONFIGURATION</th></tr><tr><td>
 ap227.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>5 warnings</font></td>
 <td><a href=schema_PLANT_SPATIAL_CONFIGURATION#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_PLANT_SPATIAL_CONFIGURATION#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>18 warnings</font></td>
 <td><a href=schema_PLANT_SPATIAL_CONFIGURATION#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -120,14 +120,14 @@ AP235-aim-long.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_ENGINEERING_PROPERTIES_SCHEMA#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_ENGINEERING_PROPERTIES_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -137,18 +137,18 @@ AP235-aim-long.exp</td></tr><tr><td><table border=1>
 AP240_aim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
 <td><font color=red>3 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 warnings</td>
 <td><a href=schema_PROCESS_PLANNING_SCHEMA#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_PROCESS_PLANNING_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -158,18 +158,18 @@ AP240_aim_lf.exp</td></tr><tr><td><table border=1>
 part409cdts_wg3n2617mim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
 <td><font color=red>4 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 warnings</td>
 <td><a href=schema_AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -179,18 +179,18 @@ part409cdts_wg3n2617mim_lf.exp</td></tr><tr><td><table border=1>
 242_n2813_mim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
 <td><font color=red>8 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 warnings</td>
 <td><a href=schema_AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -199,19 +199,19 @@ part409cdts_wg3n2617mim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><table width=100%><tr><th>Schema IFC2X3</th></tr><tr><td>
 IFC2X3_TC1.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>15 warnings</font></td>
 <td><a href=schema_IFC2X3#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_IFC2X3#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>15 warnings</font></td>
 <td><a href=schema_IFC2X3#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -225,14 +225,14 @@ IFC2X4_RC2.exp</td></tr><tr><td><table border=1>
 <td><a href=schema_IFC2X4_RC2#wiki-fedex_plus_e>stderr text</a></td></td>
 <td><a href=schema_IFC2X4_RC2#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
@@ -241,19 +241,19 @@ IFC2X4_RC2.exp</td></tr><tr><td><table border=1>
 <tr><td><table width=100%><tr><th>Schema LIFECYCLE_INTEGRATION_SCHEMA</th></tr><tr><td>
 15926-0002-lifecycle_integration.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td><a href=schema_LIFECYCLE_INTEGRATION_SCHEMA#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
-<td><font color=red>0 errors</font></td>
+<td>0 errors</td>
 <td><font color=blue>10 warnings</font></td>
 <td><a href=schema_LIFECYCLE_INTEGRATION_SCHEMA#wiki-lib_e>stderr text</a></td></td>
 <td>   ----   </td>
 </td></tr>
 <tr><td><b>p21read</b></td>
-<td><font color=red>0 errors</font></td>
-<td><font color=blue>0 warnings</font></td>
+<td>0 errors</td>
+<td>0 warnings</td>
 <td>   ----   </td>
 <td>   ----   </td>
 </td></tr>
