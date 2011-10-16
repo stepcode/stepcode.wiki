@@ -1,5 +1,8 @@
 ## Sat Oct 15 18:53:20 EDT 2011
 ### Current as of commit [e944d1e4b5086e2aced6bc86502087a6d6d0b81c](http://github.com/mpictor/StepClassLibrary/commit/e944d1e4b5086e2aced6bc86502087a6d6d0b81c)
+
+## See also [PLIB build matrix](https://github.com/mpictor/StepClassLibrary/wiki/PLIB-build-matrix)
+
 <table border=1>
 <tr><th>Key</th></tr><tr><td><table width=100%>
 <tr><th>Item</th><th>Description</th></tr>
