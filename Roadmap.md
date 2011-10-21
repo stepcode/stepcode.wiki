@@ -2,24 +2,28 @@ Roadmap for SCL
 ### Upcoming milestones
 * [v0.3](https://github.com/mpictor/StepClassLibrary/issues?milestone=3): target Oct. 19
  - fix part 21 read/write issues, esp. wrt ap203e2
- - **test test test**
+      - pull request needs reviewed, merged - then **done**
+ - **done** test test test
       - need tests to verify that changes do not break anything
-      - integrate express engine, step toybox tools into test regimen?
       - craft schemas to test specific parts of EXPRESS
       - see also [Testing SCL](Testing-SCL)
- - test on ap242 CD
- - more cleanup
- - create tool to aid in debugging of schema problems?
+ - **done** test on ap242 CD
 * [v0.4](https://github.com/mpictor/StepClassLibrary/issues?milestone=4): 
  - port to windows (**BRL-CAD team**)
       - MSVC issues
       - re2c/lemon parser
- - investigate fedex_plus warnings on ap203e2, ap214e3
  - start generation for python
  - fix ap242 errors
       - the errors on [ap242](schema_AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF#wiki-fedex_plus_e) and [ap210](schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e) are **identical**. [ap209](schema_AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF#wiki-fedex_plus_e) has similar errors.
       - if we get ap242 working, the current errors in ap210 and ap209 will probably go away.
- - fix problems with other schemas - [AP235](schema_ENGINEERING_PROPERTIES_SCHEMA#wiki-fedex_plus_e), [IFC2X4](schema_IFC2X4_RC2#wiki-fedex_plus_e)
+ - fix problems with [IFC2X4](schema_IFC2X4_RC2#wiki-fedex_plus_e)
+
+* future
+ - investigate fedex_plus warnings on ap203e2, ap214e3
+ - integrate express engine, step toybox tools into test regimen?
+ - find more known valid exchange files for testing
+ - more cleanup
+ - create tool to aid in debugging of schema problems?
 
 ***
 ### Previous milestones
