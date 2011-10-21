@@ -19,9 +19,9 @@ Roadmap for SCL
  - fix problems with [IFC2X4](schema_IFC2X4_RC2#wiki-fedex_plus_e)
 
 * future
- - investigate fedex_plus warnings on ap203e2, ap214e3
+ - investigate fedex_plus warnings on popular schemas
  - integrate express engine, step toybox tools into test regimen?
- - find more known valid exchange files for testing
+ - find more valid exchange files for testing
  - more cleanup
  - create tool to aid in debugging of schema problems?
 
