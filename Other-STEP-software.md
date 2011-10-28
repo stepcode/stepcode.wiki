@@ -4,7 +4,7 @@
 
 ### [STEPmod on Sourceforge](http://stepmod.cvs.sourceforge.net/viewvc/stepmod/stepmod/data/modules/) - for versions of modular STEP AP schemas that are in development
 
-### [CAX-IF Schemas, Recommended Practices, and Test Rounds](http://www.cax-if.org/joint_testing_info.html#schemas) - for the modular AP203ed2, and monolithic AP214ed3
+### [CAX-IF Schemas, Recommended Practices, and Test Rounds](http://www.cax-if.org/joint_testing_info.html#schemas) - for AP203, AP214, and AP242
 
 ## Free
 
