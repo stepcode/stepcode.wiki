@@ -1,4 +1,4 @@
-## Fri Oct 28 21:03:44 EDT 2011
+## Sat Oct 29 05:59:03 EDT 2011
 ### Current as of commit [b7b2a53851955b0fa943692b8494812f5677cc62](http://github.com/mpictor/StepClassLibrary/commit/b7b2a53851955b0fa943692b8494812f5677cc62)
 
 ## See also [PLIB build matrix](https://github.com/mpictor/StepClassLibrary/wiki/PLIB-build-matrix)
@@ -55,11 +55,10 @@ ap203e2_mim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><table width=100%><tr><th>Schema AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF</th></tr><tr><td>
 ap210e3_wip1.41_mim_lf.exp</td></tr><tr><td><table border=1>
 <tr><td><b>fedex_plus</b></td>
-<td><font color=red>0 errors</font></td>
+<td><font color=red>11 errors</font></td>
 <td><font color=blue>0 warnings</font></td>
 <td><a href=schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e>stderr text</a></td></td>
-<td>   ----   </td>
-</td></tr>
+<td><a href=schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_o>stdout text</a></td></td></tr>
 <tr><td><b>lib</b></td>
 <td>0 errors</td>
 <td>0 warnings</td>
