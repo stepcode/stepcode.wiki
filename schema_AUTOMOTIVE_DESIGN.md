@@ -506,8 +506,12 @@ WARNING: in SELECT TYPE effectivity_item:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-Creating /opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN for schema AUTOMOTIVE_DESIGN
-Running fedex_plus for AUTOMOTIVE_DESIGN...
+[ 44%] Built target express
+[ 44%] Built target libexppp
+[ 83%] Built target fedex_plus
+Scanning dependencies of target generate_AP214E3_2010
+[ 83%] Creating /opt/step/test-scl/build_all/AP214E3_2010 for schema AP214E3_2010
+[ 83%] Running fedex_plus for AP214E3_2010...
 Resolution successful.  Writing C++ output...
 
 MULTIPLE INHERITANCE for entity: product_identification
@@ -762,27 +766,28 @@ MULTIPLE INHERITANCE for entity: named_unit_variable
 	SUPERTYPE 1: named_unit (principal supertype)
 	SUPERTYPE 2: variable_semantics
 Finished writing files.
+[100%] Built target generate_AP214E3_2010
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib
 <pre>
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:24:50: warning: unused variable ‘next20’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:14: warning: unused variable ‘next21’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:23: warning: unused variable ‘next22’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:32: warning: unused variable ‘next23’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:41: warning: unused variable ‘next24’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:25:50: warning: unused variable ‘next25’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:14: warning: unused variable ‘next26’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:23: warning: unused variable ‘next27’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AUTOMOTIVE_DESIGN/SdaiAUTOMOTIVE_DESIGN.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:24:50: warning: unused variable ‘next20’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:25:14: warning: unused variable ‘next21’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:25:23: warning: unused variable ‘next22’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:25:32: warning: unused variable ‘next23’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:25:41: warning: unused variable ‘next24’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:25:50: warning: unused variable ‘next25’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:26:14: warning: unused variable ‘next26’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:26:23: warning: unused variable ‘next27’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
+/opt/step/test-scl/build_all/AP214E3_2010/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
+/opt/step/test-scl/build_all/AP214E3_2010/SdaiAUTOMOTIVE_DESIGN.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
 </pre>
 <a name="p21read_e"></a><a name="p21read_w"></a>
 ### stderr from compiling p21read

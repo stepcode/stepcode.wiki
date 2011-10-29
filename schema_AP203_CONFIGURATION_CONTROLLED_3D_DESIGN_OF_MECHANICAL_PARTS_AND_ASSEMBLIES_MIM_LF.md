@@ -404,8 +404,12 @@ WARNING: in SELECT TYPE effectivity_item:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-Creating /opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF for schema AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF
-Running fedex_plus for AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF...
+[ 47%] Built target express
+[ 47%] Built target libexppp
+[ 88%] Built target fedex_plus
+Scanning dependencies of target generate_ap203e2_mim_lf
+[ 88%] Creating /opt/step/test-scl/build_all/ap203e2_mim_lf for schema ap203e2_mim_lf
+[ 88%] Running fedex_plus for ap203e2_mim_lf...
 Resolution successful.  Writing C++ output...
 
 MULTIPLE INHERITANCE for entity: product_identification
@@ -781,25 +785,26 @@ MULTIPLE INHERITANCE for entity: min_and_major_ply_orientation_basis
 	SUPERTYPE 1: representation_item_relationship (principal supertype)
 	SUPERTYPE 2: geometric_representation_item
 Finished writing files.
+[100%] Built target generate_ap203e2_mim_lf
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib
 <pre>
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:25:23: warning: unused variable ‘next22’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:25:32: warning: unused variable ‘next23’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:25:41: warning: unused variable ‘next24’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:25:50: warning: unused variable ‘next25’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:26:14: warning: unused variable ‘next26’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:26:23: warning: unused variable ‘next27’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
-/opt/step/test-scl/build_all/AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF/SdaiAP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc: In function ‘ComplexCollect* gencomplex()’:
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:25:23: warning: unused variable ‘next22’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:25:32: warning: unused variable ‘next23’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:25:41: warning: unused variable ‘next24’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:25:50: warning: unused variable ‘next25’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:26:14: warning: unused variable ‘next26’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:26:23: warning: unused variable ‘next27’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:26:32: warning: unused variable ‘next28’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:26:41: warning: unused variable ‘next29’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/compstructs.cc:26:50: warning: unused variable ‘next30’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/SdaiAll.cc: In function ‘void InitSchemasAndEnts(Registry&)’:
+/opt/step/test-scl/build_all/ap203e2_mim_lf/SdaiAll.cc:12:24: warning: unused variable ‘is’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/SdaiAll.cc:13:19: warning: unused variable ‘ui’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/SdaiAll.cc:14:25: warning: unused variable ‘ri’ [-Wunused-variable]
+/opt/step/test-scl/build_all/ap203e2_mim_lf/SdaiAP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF.cc:17:12: warning: ‘debug_access_hooks’ defined but not used [-Wunused-variable]
 </pre>
 <a name="p21read_e"></a><a name="p21read_w"></a>
 ### stderr from compiling p21read
