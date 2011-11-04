@@ -8,6 +8,8 @@ The **developers mailing list** is [scl-dev](http://groups.google.com/group/scl-
 
 * Release objectives are listed in the [roadmap](http://github.com/mpictor/StepClassLibrary/wiki/Roadmap)
 
+* [SCL adoption in IfcOpenShell](http://github.com/mpictor/StepClassLibrary/wiki/SCL-adoption-in-IfcOpenShell)
+
 * [List of things to do](http://github.com/mpictor/StepClassLibrary/wiki/ToDo)
 
 * Things that could be done [someday](http://github.com/mpictor/StepClassLibrary/wiki/someday) if there is interest from users of SCL
