@@ -1,5 +1,7 @@
 The **developers mailing list** is [scl-dev](http://groups.google.com/group/scl-dev) on groups.google.com. To discourage spam, messages from new users are moderated.
 
+The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the history of SCL, as well as useful documentation.
+
 * **[How to compile SCL](http://github.com/mpictor/StepClassLibrary/wiki/Compiling-SCL)**
 
 * **[Schema build status](http://github.com/mpictor/StepClassLibrary/wiki/Schema-build-matrix)**
