@@ -8,7 +8,6 @@ Roadmap for SCL
  - fix ap242 errors
       - the errors on [ap242](schema_AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF#wiki-fedex_plus_e) and [ap210](schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e) are **identical**. [ap209](schema_AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF#wiki-fedex_plus_e) has similar errors.
       - if we get ap242 working, the current errors in ap210 and ap209 will probably go away.
- - fix problems with [IFC2X4](schema_IFC2X4_RC2#wiki-fedex_plus_e)
 
 * future
  - investigate fedex_plus warnings on popular schemas
