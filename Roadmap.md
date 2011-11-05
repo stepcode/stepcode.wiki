@@ -1,13 +1,5 @@
 Roadmap for SCL
 ### Upcoming milestones
-* [v0.3](https://github.com/mpictor/StepClassLibrary/issues?milestone=3): target Oct. 19
- - fix part 21 read/write issues, esp. wrt ap203e2
-      - pull request needs reviewed, merged - then **done**
- - **done** test test test
-      - need tests to verify that changes do not break anything
-      - craft schemas to test specific parts of EXPRESS
-      - see also [Testing SCL](Testing-SCL)
- - **done** test on ap242 CD
 * [v0.4](https://github.com/mpictor/StepClassLibrary/issues?milestone=4): 
  - port to windows (**BRL-CAD team**)
       - MSVC issues
@@ -36,3 +28,11 @@ Roadmap for SCL
  - **some done** - clean up code
  - **done** - fix problems with ap203e2 schema
  - **done** - demonstrate p21read on ap214ed3 and ap203ed2 for CAX-IF
+* [v0.3](https://github.com/mpictor/StepClassLibrary/issues?milestone=3): target Oct. 19
+ - fix part 21 read/write issues, esp. wrt ap203e2
+      - **done**
+ - **done** test test test
+      - need tests to verify that changes do not break anything
+      - craft schemas to test specific parts of EXPRESS
+      - see also [Testing SCL](Testing-SCL)
+ - **done** test on ap242 CD
