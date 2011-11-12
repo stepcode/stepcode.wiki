@@ -26,15 +26,15 @@ WARNING: in SELECT TYPE ifcunit:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-[ 47%] Built target express
-[ 47%] Built target libexppp
-[ 88%] Built target fedex_plus
-Scanning dependencies of target generate_IFC2X3_TC1
-[ 88%] Creating /opt/step/test-scl/build_all/IFC2X3_TC1 for schema IFC2X3_TC1
-[ 88%] Running fedex_plus for IFC2X3_TC1...
+[ 50%] Built target express
+[ 50%] Built target libexppp
+[ 87%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_IFC2X3_TC1
+[ 87%] Creating /opt/step/test-scl/build_all/IFC2X3_TC1 for schema IFC2X3_TC1
+[ 87%] Running fedex_plus for IFC2X3_TC1...
 Resolution successful.  Writing C++ output...
 Finished writing files.
-[100%] Built target generate_IFC2X3_TC1
+[100%] Built target generate_cpp_IFC2X3_TC1
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib

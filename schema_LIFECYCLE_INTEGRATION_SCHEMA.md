@@ -3,12 +3,12 @@
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-[ 44%] Built target express
-[ 44%] Built target libexppp
-[ 83%] Built target fedex_plus
-Scanning dependencies of target generate_15926-0002-lifecycle_integration
-[ 83%] Creating /opt/step/test-scl/build_all/15926-0002-lifecycle_integration for schema 15926-0002-lifecycle_integration
-[ 83%] Running fedex_plus for 15926-0002-lifecycle_integration...
+[ 47%] Built target express
+[ 47%] Built target libexppp
+[ 82%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_15926-0002-lifecycle_integration
+[ 82%] Creating /opt/step/test-scl/build_all/15926-0002-lifecycle_integration for schema 15926-0002-lifecycle_integration
+[ 82%] Running fedex_plus for 15926-0002-lifecycle_integration...
 Resolution successful.  Writing C++ output...
 
 MULTIPLE INHERITANCE for entity: multidimensional_property_space
@@ -51,7 +51,7 @@ MULTIPLE INHERITANCE for entity: class_of_class_of_relationship_with_signature
 	SUPERTYPE 1: class_of_class_of_relationship (principal supertype)
 	SUPERTYPE 2: class_of_relationship_with_signature
 Finished writing files.
-[100%] Built target generate_15926-0002-lifecycle_integration
+[100%] Built target generate_cpp_15926-0002-lifecycle_integration
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib

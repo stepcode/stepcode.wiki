@@ -406,10 +406,10 @@ WARNING: in SELECT TYPE effectivity_item:
 </a><pre>
 [ 47%] Built target express
 [ 47%] Built target libexppp
-[ 88%] Built target fedex_plus
-Scanning dependencies of target generate_ap203e2_mim_lf
-[ 88%] Creating /opt/step/test-scl/build_all/ap203e2_mim_lf for schema ap203e2_mim_lf
-[ 88%] Running fedex_plus for ap203e2_mim_lf...
+[ 82%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_ap203e2_mim_lf
+[ 82%] Creating /opt/step/test-scl/build_all/ap203e2_mim_lf for schema ap203e2_mim_lf
+[ 82%] Running fedex_plus for ap203e2_mim_lf...
 Resolution successful.  Writing C++ output...
 
 MULTIPLE INHERITANCE for entity: product_identification
@@ -785,7 +785,7 @@ MULTIPLE INHERITANCE for entity: min_and_major_ply_orientation_basis
 	SUPERTYPE 1: representation_item_relationship (principal supertype)
 	SUPERTYPE 2: geometric_representation_item
 Finished writing files.
-[100%] Built target generate_ap203e2_mim_lf
+[100%] Built target generate_cpp_ap203e2_mim_lf
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib

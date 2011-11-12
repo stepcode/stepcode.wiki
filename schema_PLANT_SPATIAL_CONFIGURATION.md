@@ -17,12 +17,12 @@ WARNING: in SELECT TYPE plant_spatial_configuration_document_item:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-[ 47%] Built target express
-[ 47%] Built target libexppp
-[ 88%] Built target fedex_plus
-Scanning dependencies of target generate_ap227
-[ 88%] Creating /opt/step/test-scl/build_all/ap227 for schema ap227
-[ 88%] Running fedex_plus for ap227...
+[ 50%] Built target express
+[ 50%] Built target libexppp
+[ 87%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_ap227
+[ 87%] Creating /opt/step/test-scl/build_all/ap227 for schema ap227
+[ 87%] Running fedex_plus for ap227...
 Resolution successful.  Writing C++ output...
 
 MULTIPLE INHERITANCE for entity: known_source
@@ -101,7 +101,7 @@ MULTIPLE INHERITANCE for entity: edge_curve
 	SUPERTYPE 1: edge (principal supertype)
 	SUPERTYPE 2: geometric_representation_item
 Finished writing files.
-[100%] Built target generate_ap227
+[100%] Built target generate_cpp_ap227
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib

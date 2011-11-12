@@ -506,12 +506,12 @@ WARNING: in SELECT TYPE effectivity_item:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-[ 44%] Built target express
-[ 44%] Built target libexppp
-[ 83%] Built target fedex_plus
-Scanning dependencies of target generate_AP214E3_2010
-[ 83%] Creating /opt/step/test-scl/build_all/AP214E3_2010 for schema AP214E3_2010
-[ 83%] Running fedex_plus for AP214E3_2010...
+[ 50%] Built target express
+[ 50%] Built target libexppp
+[ 87%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_AP214E3_2010
+[ 87%] Creating /opt/step/test-scl/build_all/AP214E3_2010 for schema AP214E3_2010
+[ 87%] Running fedex_plus for AP214E3_2010...
 Resolution successful.  Writing C++ output...
 
 MULTIPLE INHERITANCE for entity: product_identification
@@ -766,7 +766,7 @@ MULTIPLE INHERITANCE for entity: named_unit_variable
 	SUPERTYPE 1: named_unit (principal supertype)
 	SUPERTYPE 2: variable_semantics
 Finished writing files.
-[100%] Built target generate_AP214E3_2010
+[100%] Built target generate_cpp_AP214E3_2010
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib

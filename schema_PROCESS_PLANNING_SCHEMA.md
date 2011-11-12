@@ -54,12 +54,12 @@ WARNING: in SELECT TYPE document_reference_item:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-[ 44%] Built target express
-[ 44%] Built target libexppp
-[ 83%] Built target fedex_plus
-Scanning dependencies of target generate_AP240_aim_lf
-[ 83%] Creating /opt/step/test-scl/build_all/AP240_aim_lf for schema AP240_aim_lf
-[ 83%] Running fedex_plus for AP240_aim_lf...
+[ 47%] Built target express
+[ 47%] Built target libexppp
+[ 82%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_AP240_aim_lf
+[ 82%] Creating /opt/step/test-scl/build_all/AP240_aim_lf for schema AP240_aim_lf
+[ 82%] Running fedex_plus for AP240_aim_lf...
 Resolution successful.  Writing C++ output...
 
 MULTIPLE INHERITANCE for entity: work_cell
@@ -130,7 +130,7 @@ MULTIPLE INHERITANCE for entity: externally_defined_feature_definition
 	SUPERTYPE 1: feature_definition (principal supertype)
 	SUPERTYPE 2: externally_defined_item
 Finished writing files.
-[100%] Built target generate_AP240_aim_lf
+[100%] Built target generate_cpp_AP240_aim_lf
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib

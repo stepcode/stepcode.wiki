@@ -55,12 +55,12 @@ WARNING: in SELECT TYPE date_time_item:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-[ 47%] Built target express
-[ 47%] Built target libexppp
-[ 88%] Built target fedex_plus
-Scanning dependencies of target generate_203wseds
-[ 88%] Creating /opt/step/test-scl/build_all/203wseds for schema 203wseds
-[ 88%] Running fedex_plus for 203wseds...
+[ 50%] Built target express
+[ 50%] Built target libexppp
+[ 87%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_203wseds
+[ 87%] Creating /opt/step/test-scl/build_all/203wseds for schema 203wseds
+[ 87%] Running fedex_plus for 203wseds...
 Resolution successful.  Writing C++ output...
 
 MULTIPLE INHERITANCE for entity: face_surface
@@ -87,7 +87,7 @@ MULTIPLE INHERITANCE for entity: edge_curve
 	SUPERTYPE 1: edge (principal supertype)
 	SUPERTYPE 2: geometric_representation_item
 Finished writing files.
-[100%] Built target generate_203wseds
+[100%] Built target generate_cpp_203wseds
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib

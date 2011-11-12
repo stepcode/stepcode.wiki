@@ -20,15 +20,15 @@ WARNING: in SELECT TYPE ifcspaceboundaryselect:
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-[ 44%] Built target express
-[ 44%] Built target libexppp
-[ 83%] Built target fedex_plus
-Scanning dependencies of target generate_IFC2X4_RC3
-[ 83%] Creating /opt/step/test-scl/build_all/IFC2X4_RC3 for schema IFC2X4_RC3
-[ 83%] Running fedex_plus for IFC2X4_RC3...
+[ 50%] Built target express
+[ 50%] Built target libexppp
+[ 87%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_IFC2X4_RC3
+[ 87%] Creating /opt/step/test-scl/build_all/IFC2X4_RC3 for schema IFC2X4_RC3
+[ 87%] Running fedex_plus for IFC2X4_RC3...
 Resolution successful.  Writing C++ output...
 Finished writing files.
-[100%] Built target generate_IFC2X4_RC3
+[100%] Built target generate_cpp_IFC2X4_RC3
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib

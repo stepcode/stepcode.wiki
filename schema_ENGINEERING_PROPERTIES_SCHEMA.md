@@ -34,20 +34,20 @@
 <pre>
 Errors in input
 make[3]: *** [AP235_TC_engineering_properties_schema_20110222/compstructs.cc] Error 1
-make[2]: *** [data/CMakeFiles/generate_AP235_TC_engineering_properties_schema_20110222.dir/all] Error 2
-make[1]: *** [data/CMakeFiles/generate_AP235_TC_engineering_properties_schema_20110222.dir/rule] Error 2
-make: *** [generate_AP235_TC_engineering_properties_schema_20110222] Error 2
+make[2]: *** [data/CMakeFiles/generate_cpp_AP235_TC_engineering_properties_schema_20110222.dir/all] Error 2
+make[1]: *** [data/CMakeFiles/generate_cpp_AP235_TC_engineering_properties_schema_20110222.dir/rule] Error 2
+make: *** [generate_cpp_AP235_TC_engineering_properties_schema_20110222] Error 2
 </pre>
 
 <a name="fedex_plus_o">
 ### Standard Output
 </a><pre>
-[ 47%] Built target express
-[ 47%] Built target libexppp
-[ 88%] Built target fedex_plus
-Scanning dependencies of target generate_AP235_TC_engineering_properties_schema_20110222
-[ 88%] Creating /opt/step/test-scl/build_all/AP235_TC_engineering_properties_schema_20110222 for schema AP235_TC_engineering_properties_schema_20110222
-[ 88%] Running fedex_plus for AP235_TC_engineering_properties_schema_20110222...
+[ 50%] Built target express
+[ 50%] Built target libexppp
+[ 87%] Built target fedex_plus
+Scanning dependencies of target generate_cpp_AP235_TC_engineering_properties_schema_20110222
+[ 87%] Creating /opt/step/test-scl/build_all/AP235_TC_engineering_properties_schema_20110222 for schema AP235_TC_engineering_properties_schema_20110222
+[ 87%] Running fedex_plus for AP235_TC_engineering_properties_schema_20110222...
 </pre>
 <a name="lib_e"></a><a name="lib_w"></a>
 ### stderr from compiling lib
