@@ -1,6 +1,6 @@
 Roadmap for SCL
 ### Upcoming milestones
-* v0.5 [[milestone](https://github.com/mpictor/StepClassLibrary/issues?milestone=4)] [[changelog](https://github.com/mpictor/StepClassLibrary/wiki/changelog-v0.4)]: 
+* v0.5 [[milestone](https://github.com/mpictor/StepClassLibrary/issues?milestone=5)] [[changelog](https://github.com/mpictor/StepClassLibrary/wiki/changelog-v0.5)]: 
  - port to windows (**BRL-CAD team**)
       - MSVC issues
       - re2c/lemon parser
