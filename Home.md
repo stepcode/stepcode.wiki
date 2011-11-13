@@ -25,3 +25,5 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 * [Sample files for testing](http://github.com/mpictor/StepClassLibrary/wiki/Sample-STEP-files)
 
 ## [Documentation](http://github.com/mpictor/StepClassLibrary/wiki/Documentation)
+
+### [Changelogs](http://github.com/mpictor/StepClassLibrary/wiki/Changelogs)
