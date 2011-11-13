@@ -1,13 +1,10 @@
 Roadmap for SCL
 ### Upcoming milestones
-* [v0.4](https://github.com/mpictor/StepClassLibrary/issues?milestone=4): 
+* v0.5 [[milestone](https://github.com/mpictor/StepClassLibrary/issues?milestone=4)] [[changelog](https://github.com/mpictor/StepClassLibrary/wiki/changelog-v0.4)]: 
  - port to windows (**BRL-CAD team**)
       - MSVC issues
       - re2c/lemon parser
- - start generation for python
- - fix ap242 errors
-      - the errors on [ap242](schema_AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF#wiki-fedex_plus_e) and [ap210](schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e) are **identical**. [ap209](schema_AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF#wiki-fedex_plus_e) has similar errors.
-      - if we get ap242 working, the current errors in ap210 and ap209 will probably go away.
+ - fix remaining ap242/ap210e3/ap209 errors
 
 * future
  - investigate fedex_plus warnings on popular schemas
@@ -35,3 +32,9 @@ Roadmap for SCL
       - craft schemas to test specific parts of EXPRESS
       - see also [Testing SCL](Testing-SCL)
  - **done** test on ap242 CD
+
+* v0.4 [[milestone](https://github.com/mpictor/StepClassLibrary/issues?milestone=4)] [[changelog](https://github.com/mpictor/StepClassLibrary/wiki/changelog-v0.4)]: 
+ - start generation for python
+ - fix ap242 errors
+      - the errors on [ap242](schema_AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF#wiki-fedex_plus_e) and [ap210](schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e) are **identical**. [ap209](schema_AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF#wiki-fedex_plus_e) has similar errors.
+      - if we get ap242 working, the current errors in ap210 and ap209 will probably go away.
