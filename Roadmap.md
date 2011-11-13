@@ -5,6 +5,8 @@ Roadmap for SCL
       - MSVC issues
       - re2c/lemon parser
  - fix remaining ap242/ap210e3/ap209 errors
+ - fix ap210e2 compilation errors
+ - fix p21read segfault on OSX
 
 * future
  - investigate fedex_plus warnings on popular schemas
