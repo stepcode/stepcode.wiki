@@ -30,5 +30,6 @@
 
 ## IFC
 
+As of 15 Nov 11, there don't seem to be any IFC2x4 files. The files at the following urls are 2x3, 2x2, or 2_FINAL.
 * http://www.ifcwiki.org/index.php/Examples
 * http://cic.nist.gov/vrml/cis/Bentley1_param.ifc
