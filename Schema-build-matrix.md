@@ -1,23 +1,23 @@
 ## Created 2011-12-30
-### Current as of commit [e1b374a7](http://github.com/mpictor/StepClassLibrary/commit/e1b374a7d623fc301dcdb83a50732375cf46d597) --
-<font color=grey>Commit Summary: initial work on creating matrix with ctest and python<br>Author: Mark Pictor<br>Date: Thu, 29 Dec 2011 22:06:31 -0500</font>
+### Current as of commit [e7d3c2a0](http://github.com/mpictor/StepClassLibrary/commit/e7d3c2a07543bcc32292eb4257d6cc697f0f4d5f) --
+<font color=grey>Commit Summary: python/ctest for matrix seems to work now<br>Author: Mark Pictor<br>Date: Fri, 30 Dec 2011 08:44:50 -0500</font>
 
 ----
 ### Summary
-<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
-<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
-<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
-<tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
-<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=red>FAIL</font></td><td>----</td></tr>
-<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
-<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font></td><td><font color=red>FAIL</font></td></tr>
-<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=red>FAIL</font></td><td>----</td></tr>
-<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
-<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=red>FAIL</font></td><td>----</td></tr>
-<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
-<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font></td><td>----</td></tr>
-<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
-<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font></td><td><font color=green>PASS</font></td></tr>
+<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 0.306842s</td><td><font color=green>PASS</font> in 6.86496s</td></tr>
+<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.758632s</td><td><font color=green>PASS</font> in 15.0948s</td></tr>
+<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 1.76164s</td><td><font color=green>PASS</font> in 61.3181s</td></tr>
+<tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.2068s</td><td><font color=green>PASS</font> in 94.915s</td></tr>
+<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=red>FAIL</font> in 0.703774s</td><td>----</td></tr>
+<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 1.10446s</td><td><font color=green>PASS</font> in 24.1385s</td></tr>
+<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 2.41864s</td><td><font color=red>FAIL</font> in 5.60918s</td></tr>
+<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=red>FAIL</font> in 1.2251s</td><td>----</td></tr>
+<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 1.91035s</td><td><font color=green>PASS</font> in 67.44s</td></tr>
+<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=red>FAIL</font> in 1.40293s</td><td>----</td></tr>
+<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 0.507182s</td><td><font color=green>PASS</font> in 11.8162s</td></tr>
+<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font> in 0.904192s</td><td>----</td></tr>
+<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 0.904132s</td><td><font color=green>PASS</font> in 37.9923s</td></tr>
+<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.20261s</td><td><font color=green>PASS</font> in 44.0271s</td></tr>
 </table>
 
 ----
@@ -48,7 +48,7 @@
 </table>
 ----
 <a name="wiki-AP214E3_2010"></a>
-### Schema Ap214E3_2010<table width=100%><tr><td>Code generation succeeded with at least 6 warnings (ctest truncated output)<br>
+### Schema Ap214E3_2010<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
 <tr><td>14082</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
@@ -56,7 +56,6 @@
 <tr><td>13875</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>13875</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>13881</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
-<tr><td>10121</td><td>WARNING: Possibly ambi...</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -114,7 +113,7 @@
 </table>
 ----
 <a name="wiki-AP240_aim_lf"></a>
-### Schema Ap240_Aim_Lf<table width=100%><tr><td>Code generation succeeded with at least 6 warnings (ctest truncated output)<br>
+### Schema Ap240_Aim_Lf<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
 <tr><td>11224</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
@@ -122,7 +121,6 @@
 <tr><td>12368</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>12370</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
 <tr><td>12246</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
-<tr><td>12247</td><td>WARNING: Possibl...</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -139,9 +137,9 @@
 <tr><td>15795</td><td>WARNING: Implicit downcast to geometric_representation_context.</td></tr>
 <tr><td>19035</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
 <tr><td>18910</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
-<tr><td>17465</td><td>WARNING: Possibly ambiguous implicit downcas...</td></tr>
+<tr><td>17465</td><td>WARNING: Possi...</td></tr>
 </table></td></tr>
-<tr><td>Code compilation failed with at least 1457 warnings and 0 errors (ctest truncated output)<br>
+<tr><td>Code compilation failed with at least 1423 warnings and 0 errors (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
 <tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
@@ -231,7 +229,7 @@
 <tr><td>5227</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>5096</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
 <tr><td>5097</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>5097</td><td>WARNING: Possibly ambiguous implicit downcast (...</td></tr>
+<tr><td>5097</td><td>WARNING: Pos...</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -257,7 +255,7 @@
 <tr><td>8726</td><td>WARNING: Possibly ambiguous implicit downcast (ifcdirection?).</td></tr>
 <tr><td>8727</td><td>WARNING: Possibly ambiguous implicit downcast (ifcdirection?).</td></tr>
 <tr><td>4921</td><td>WARNING: Possibly ambiguous implicit downcast (ifccurve?).</td></tr>
-<tr><td>4921</td><td>WARNING: Possibly ambiguous implicit downcast (ifccurve?).</td></tr>
+<tr><td>4921</td><td>WARNING: Possibly ambiguous implicit...</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -275,7 +273,7 @@
 <tr><td>6204</td><td>WARNING: Possibly ambiguous implicit downcast (ifccurve?).</td></tr>
 <tr><td>6207</td><td>WARNING: Possibly ambiguous implicit downcast (ifccurve?).</td></tr>
 <tr><td>6207</td><td>WARNING: Possibly ambiguous implicit downcast (ifccurve?).</td></tr>
-<tr><td>6207</td><td>WARNING: Possibly ambiguous implicit downcast (ifccu...</td></tr>
+<tr><td>6207</td><td>WARNING: Possibly...</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
