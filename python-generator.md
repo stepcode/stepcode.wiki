@@ -1,4 +1,6 @@
-# 1. Purpose
+# python Generator
+
+# 1.Purpose
 So far, SCL is known to provide a program named `fedex_plus`. fedex_plus parses an EXPRESS schema, and generates C++ code that needs to be compiled in order to provide a C++ API to handle the schema.
 The python generator aims at providing the same functionality for the python programming language: parsing any EXPRESS schema, and generating a python module giving access to all entities defined in the schema. This development branch then provides a binary named `fedex_python`, which has to be ran over the EXPRESS schema.
 
