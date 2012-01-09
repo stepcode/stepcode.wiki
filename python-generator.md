@@ -17,12 +17,12 @@ How to get it
 =============
 The python generator is still in a development stage, and has not been merged into the master branch yet. It is available in a development branch named tp/python-generator-dev.
 Let's assume you have cloned the SCL git repository with:
-`$ git clone https://github.com/mpictor/StepClassLibrary.git`
+`$ git clone git://github.com/mpictor/StepClassLibrary.git`
 
 Then switch to the tp/python-generator-dev branch with:
 <pre>
-$ cd StepClassLibrary`
-$ git checkout tp/python-generator-dev`
+$ cd StepClassLibrary
+$ git checkout tp/python-generator-dev
 </pre>
 Related code is available from the src/fedex_python directory.
 
