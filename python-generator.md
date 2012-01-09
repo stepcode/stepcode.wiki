@@ -15,7 +15,7 @@ fedex_python folder structure
 
 How to get it
 =============
-So far, the python generator is still in a development stage, and has not been merged into the master branch yet. It is available in a development branch named tp/python-generator-dev.
+The python generator is still in a development stage, and has not been merged into the master branch yet. It is available in a development branch named tp/python-generator-dev.
 Let's assume you have cloned the SCL git repository with:
 `$ git clone https://github.com/mpictor/StepClassLibrary.git`
 
