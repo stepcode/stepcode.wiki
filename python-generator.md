@@ -35,7 +35,7 @@ fedex_python
 -----> src: C/C++ code of the fedex_python program
 
 # 4. How to build
- 4.1. Build fedex_python
+ ## 4.1. Build fedex_python
 By default, the build system will compile both fedex_plus and fedex_python.
 First create a directory named `cmake-build` at the root StepClassLibrary directory:
 <pre>
@@ -57,7 +57,7 @@ Build info for ./fedex_python: git commit id v0.4-119-g075f67c, built at 23:38:0
 http://github.com/mpictor/StepClassLibrary
 </pre>
 
- 4.2. Install the SCL python package
+ ## 4.2. Install the SCL python package
 The generated modules need the SCL package to be installed.
 cd to the fedex_python/python directory:
 `$ cd src/fedex_python/python`
