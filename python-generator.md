@@ -120,12 +120,18 @@ But now, let's play witht the generated module:
 $ python
 >>> from test_derived_attribute import *
 >>> dir()
-
+</pre>
 ## 5.2. Create a circle instance from python
 
 * Create a point
+<pre>
 >>> my_center = point(REAL(1),REAL(3),REAL(2))
+</pre>
 * Create a vector
+<pre>
 >>> my_axis = vector((REAL(10),REAL(9.5))
+</pre>
 * create a circle
+<pre>
 >>> my_circle = circle(my_center,REAL(10),my_axis)
+</pre>
