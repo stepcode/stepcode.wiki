@@ -102,7 +102,7 @@ END_SCHEMA;
 
 This schema was chosen because of its simplicity. The purpose is now to create data, from this definition, using the SCL python generator.
 
-1. Run fedex_python over the EXPRESS schema
+## 5.1. Process fedex_python over the EXPRESS schema
 This is simply done by running:
 <pre>
 $ fedex_python derived_attribute.exp
@@ -121,7 +121,7 @@ $ python
 >>> from test_derived_attribute import *
 >>> dir()
 
-2. Create a circle instance from python
+## 5.2. Create a circle instance from python
 
 * Create a point
 >>> my_center = point(REAL(1),REAL(3),REAL(2))
