@@ -50,9 +50,16 @@ Then run cmake:
 <pre>
 $ cmake ..
 </pre>
-The Makefile is created and available in the ./cmake-build directory. Just compile:
-`make`
-You're done, the fedex_python program should be locate into ./cmake-build/bin/fedex_python. You can
+The Makefile is created and available in the ./cmake-build/bin directory. Compile with the usual make command: the fedex_python program should be locate into ./cmake-build/bin.
+<pre>
+$ make
+$ cd bin
+$ ls -l
+-rwxr-xr-x  1 thomas  staff   16136 10 jan 06:02 check-express
+-rwxr-xr-x  1 thomas  staff  252128 10 jan 06:02 fedex_plus
+-rwxr-xr-x  1 thomas  staff  256032 10 jan 06:42 fedex_python
+</pre>
+You can
 try running it passing the `-v`parameter:
 <pre>
 $ ./fedex_python -v
