@@ -76,66 +76,140 @@ $ python
 </pre>
 Everything is now ready for a first test.
 
-# 5. Getting started
-The following experiments are conducted with one simple example: the `test_simple_geometry` schema, defining three entities (point, vector and circle). Let's consider the file name for this schema is a_simple_schema.exp (if you want to run the following, copy/paste the content below and save it as `simple_schema.exp`.
-<pre>
-SCHEMA test_derived_attribute;
-
-ENTITY point;
-  x : REAL;
-  y : REAL;
-  z : REAL;
-END_ENTITY;
-
-ENTITY vector;
-  vx : REAL;
-  vy : REAL;
-END_ENTITY;
-
-ENTITY circle;
-  centre : point;
-  radius : REAL;
-  axis : vector;
-DERIVE
-  area : REAL := PI*radius**2;
-  perimeter : REAL := 2.0*PI*radius;
-
-END_ENTITY;
-END_SCHEMA;
-</pre>
-
-This schema was chosen because of its simplicity. The purpose is now to create data, from this definition, using the SCL python generator.
-
 ## 5.1. Process fedex_python over the EXPRESS schema
 This is simply done by running:
 <pre>
-$ fedex_python derived_attribute.exp
-Resolution successful.  Writing python output...
-Finished writing files.
+$ fedex_python simple_schema.exp
+ Running fedex_python
+Resolution successful.
+Writing python module...Done.
 </pre>
-fedex_python parsed the express file and generated a python module named test_derived_attribute.py:
+fedex_python parsed the express file and generated a python module named test_simple_geometry.py (pattern is the_schema_name.py):
 <pre>
-$ ls -l test_derived_attribute.py
--rw-r--r--  1 thomas  staff   2595  9 jan 16:48 test_derived_attribute.py
+$ ls -l
+$ ls -l
+total 24
+-rw-r--r--@ 1 thomas  staff   366 10 jan 10:01 simple_schema.exp
+-rw-r--r--  1 thomas  staff  4703 10 jan 10:01 test_simple_geometry.py
 </pre>
 We'll see later the contents of this file and the way fedex_python mapped EXPRESS to python semantics.
 But now, let's play witht the generated module:
 <pre>
 $ python
->>> from test_derived_attribute import *
+>>> from test_simple_geometry import *
 >>> dir()
+['ARRAY', 'BAG', 'BINARY', 'BOOLEAN', 'BaseAggregate', 'BaseEntityClass', 'ENUMERATION', 'EvalDerivedAttribute', 'INTEGER', 'LIST', 'LOGICAL', 'NUMBER', 'PI', 'REAL', 'SELECT', 'SET', 'STRING', 'Unknown', '__builtins__', '__doc__', '__name__', '__package__', 'acos', 'acosh', 'asin', 'asinh', 'atan', 'atan2', 'atanh', 'ceil', 'check_type', 'circle', 'copysign', 'cos', 'cosh', 'degrees', 'e', 'exp', 'fabs', 'factorial', 'floor', 'fmod', 'frexp', 'fsum', 'hypot', 'isinf', 'isnan', 'ldexp', 'log', 'log10', 'log1p', 'modf', 'pi', 'point', 'pow', 'radians', 'sin', 'sinh', 'sqrt', 'tan', 'tanh', 'trunc', 'vector']
+>>>
 </pre>
-## 5.2. Create a circle instance from python
+## 5.2. Let's create a point instance
+In order to create an instance, you *must* pass all arguments, including optional arguments. point_A is the point of coordinates (1,2.5,3), with name "A":
+<pre>
+>>> point_A = point(REAL(1),REAL(2.5),REAL(3),STRING("A"))
+</pre>
+Instance attributes can be listed with the usual `dir` python commant:
+<pre>
+>>> dir(point_A)
+['__class__', '__delattr__', '__dict__', '__doc__', '__format__', '__getattribute__', '__hash__', '__init__', '__module__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_name', '_x', '_y', '_z', 'name', 'x', 'y', 'z']
+</pre>
+The attributes values name, x, y and z are python properties:
+<pre>
+>>> point_A.x
+1.0
+>>> point A.y
+2.5
+>>> point_A.z
+3
+>>> point_A.name
+'A'
+</pre>
+As python propertie, they can easily be changed, for instance:
+<pre>
+>>> point_A.x = REAL(1.5)
+>>> point_A.x
+1.5
+</pre>
+If ever you try to pass the wrong expected type, or if you set to `None` the value of an attribute that can't be OPTIONAL, exceptions will be raised:
+<pre>
+>>> point_A.x = INTEGER(2)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "test_simple_geometry.py", line 177, in fset
+    check_type(value,REAL)
+  File "/Library/Python/2.6/site-packages/SCL/TypeChecker.py", line 49, in check_type
+    raise TypeError('Type of argument number_of_sides must be %s (you passed %s)'%(expected_type,type(instance)))
+TypeError: Type of argument number_of_sides must be <class 'SCL.SimpleDataTypes.REAL'> (you passed <class 'SCL.SimpleDataTypes.INTEGER'>)
+>>> point_A.x
+1.5
+>>> point_A.x = None
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "test_simple_geometry.py", line 176, in fset
+    raise AssertionError('Argument x is mantatory and can not be set to None')
+AssertionError: Argument x is mantatory and can not be set to None
+>>> point_A.x
+1.5
+>>> point_A.name = None
+>>> point_A
+</pre>
+Note that you can inspect attributes values with a simple `print`:
+<pre>
+>>> print point_A
+# <class 'test_simple_geometry.point'> class description:
+Entity point definition.
 
-* Create a point
-<pre>
->>> my_center = point(REAL(1),REAL(3),REAL(2))
+	:param x
+	:type x:REAL
+
+	:param y
+	:type y:REAL
+
+	:param z
+	:type z:REAL
+
+	:param name
+	:type name:STRING
+	
+# Instance attributes:
+	name:None
+	x:1.5
+	y:2.5
+	z:3.0
 </pre>
-* Create a vector
+
+## 5.3 Create a vector
 <pre>
->>> my_axis = vector((REAL(10),REAL(9.5))
+>>> vector_v = vector(REAL(1),REAL(0),"V")
 </pre>
+
+## 5.4 Create a circle
+It's now possible to create circle, of radius 3.
 * create a circle
 <pre>
->>> my_circle = circle(my_center,REAL(10),my_axis)
+>>> c = circle(point_A,REAL(3),vector_v)
 </pre>
+
+## 5.5 Playing with DERIVE attributes
+`area``and `perimeter` are known to be DERIVE attributes, that means they can't be set or initialized, but they are infered.
+<pre>
+>>> c.area = REAL(5)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "test_simple_geometry.py", line 133, in fset
+    raise AssertionError('Argument area is DERIVED. It is computed and can not be set to any value')
+AssertionError: Argument area is DERIVED. It is computed and can not be set to any value
+>>> c.area
+28.274333882308138
+>>> c.perimeter
+18.849555921538759
+</pre>
+`area` and `perimeter` were computed according to the mathematical expression defined in the EXPRESS schema. You can change the radius to check that the new values of area and parameter are up-to-date with this change (note that these values are computed when the attribute is called, according to a kind of 'pull' pipe):
+<pre>
+>>> c.radius = REAL(4)
+>>> c.area
+>>> c.area
+50.26548245743669
+>>> c.perimeter
+25.132741228718345
+</pre>
+
+# 6. TODO
