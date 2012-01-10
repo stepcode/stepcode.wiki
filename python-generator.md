@@ -76,6 +76,7 @@ $ python
 </pre>
 Everything is now ready for a first test.
 
+# 5. Getting started
 ## 5.1. Process fedex_python over the EXPRESS schema
 This is simply done by running:
 <pre>
@@ -101,12 +102,12 @@ $ python
 ['ARRAY', 'BAG', 'BINARY', 'BOOLEAN', 'BaseAggregate', 'BaseEntityClass', 'ENUMERATION', 'EvalDerivedAttribute', 'INTEGER', 'LIST', 'LOGICAL', 'NUMBER', 'PI', 'REAL', 'SELECT', 'SET', 'STRING', 'Unknown', '__builtins__', '__doc__', '__name__', '__package__', 'acos', 'acosh', 'asin', 'asinh', 'atan', 'atan2', 'atanh', 'ceil', 'check_type', 'circle', 'copysign', 'cos', 'cosh', 'degrees', 'e', 'exp', 'fabs', 'factorial', 'floor', 'fmod', 'frexp', 'fsum', 'hypot', 'isinf', 'isnan', 'ldexp', 'log', 'log10', 'log1p', 'modf', 'pi', 'point', 'pow', 'radians', 'sin', 'sinh', 'sqrt', 'tan', 'tanh', 'trunc', 'vector']
 >>>
 </pre>
-## 5.2. Let's create a point instance
+## 5.2. Creating a `point` instance
 In order to create an instance, you *must* pass all arguments, including optional arguments. point_A is the point of coordinates (1,2.5,3), with name "A":
 <pre>
 >>> point_A = point(REAL(1),REAL(2.5),REAL(3),STRING("A"))
 </pre>
-Instance attributes can be listed with the usual `dir` python commant:
+Instance attributes can be listed with the usual `dir` python command:
 <pre>
 >>> dir(point_A)
 ['__class__', '__delattr__', '__dict__', '__doc__', '__format__', '__getattribute__', '__hash__', '__init__', '__module__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_name', '_x', '_y', '_z', 'name', 'x', 'y', 'z']
@@ -183,13 +184,12 @@ Entity point definition.
 
 ## 5.4 Create a circle
 It's now possible to create circle, of radius 3.
-* create a circle
 <pre>
 >>> c = circle(point_A,REAL(3),vector_v)
 </pre>
 
 ## 5.5 Playing with DERIVE attributes
-`area``and `perimeter` are known to be DERIVE attributes, that means they can't be set or initialized, but they are infered.
+`area` and `perimeter` are known to be DERIVE attributes, that means they can't be set or initialized, but they are infered.
 <pre>
 >>> c.area = REAL(5)
 Traceback (most recent call last):
@@ -202,7 +202,7 @@ AssertionError: Argument area is DERIVED. It is computed and can not be set to a
 >>> c.perimeter
 18.849555921538759
 </pre>
-`area` and `perimeter` were computed according to the mathematical expression defined in the EXPRESS schema. You can change the radius to check that the new values of area and parameter are up-to-date with this change (note that these values are computed when the attribute is called, according to a kind of 'pull' pipe):
+`area` and `perimeter` values were computed according to their mathematical expressions defined in the EXPRESS schema. You can change the `radius` to check that the new values of `area` and `perimeter` are updated and sync with this change (note that these values are computed when the attribute is called, according to a kind of 'pull' pipe):
 <pre>
 >>> c.radius = REAL(4)
 >>> c.area
