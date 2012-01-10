@@ -78,7 +78,8 @@ To check that everything was fine, try to import the SCL package from a python p
 $ python
 >>> from SCL.SimpleDataTypes import *
 >>> dir()
-['BINARY', 'BOOLEAN', 'INTEGER', 'LOGICAL', 'NUMBER', 'REAL', 'STRING', 'Unknown', '__builtins__', '__doc__', '__name__', '__package__']
+['BINARY', 'BOOLEAN', 'INTEGER', 'LOGICAL', 'NUMBER', 'REAL', 'STRING', 'Unknown', '__builtins__',
+'__doc__', '__name__', '__package__']
 >>> 
 </pre>
 Everything is now ready for a first test.
@@ -137,7 +138,12 @@ But now, let's play witht the generated module:
 $ python
 >>> from test_simple_geometry import *
 >>> dir()
-['ARRAY', 'BAG', 'BINARY', 'BOOLEAN', 'BaseAggregate', 'BaseEntityClass', 'ENUMERATION', 'EvalDerivedAttribute', 'INTEGER', 'LIST', 'LOGICAL', 'NUMBER', 'PI', 'REAL', 'SELECT', 'SET', 'STRING', 'Unknown', '__builtins__', '__doc__', '__name__', '__package__', 'acos', 'acosh', 'asin', 'asinh', 'atan', 'atan2', 'atanh', 'ceil', 'check_type', 'circle', 'copysign', 'cos', 'cosh', 'degrees', 'e', 'exp', 'fabs', 'factorial', 'floor', 'fmod', 'frexp', 'fsum', 'hypot', 'isinf', 'isnan', 'ldexp', 'log', 'log10', 'log1p', 'modf', 'pi', 'point', 'pow', 'radians', 'sin', 'sinh', 'sqrt', 'tan', 'tanh', 'trunc', 'vector']
+['ARRAY', 'BAG', 'BINARY', 'BOOLEAN', 'BaseAggregate', 'BaseEntityClass', 'ENUMERATION', 'EvalDerivedAttribute',
+'INTEGER', 'LIST', 'LOGICAL', 'NUMBER', 'PI', 'REAL', 'SELECT', 'SET', 'STRING', 'Unknown', '__builtins__', '__doc__',
+'__name__', '__package__', 'acos', 'acosh', 'asin', 'asinh', 'atan', 'atan2', 'atanh', 'ceil', 'check_type', 'circle',
+'copysign', 'cos', 'cosh', 'degrees', 'e', 'exp', 'fabs', 'factorial', 'floor', 'fmod', 'frexp', 'fsum', 'hypot', 'isinf',
+'isnan', 'ldexp', 'log', 'log10', 'log1p', 'modf', 'pi', 'point', 'pow', 'radians', 'sin', 'sinh', 'sqrt', 'tan', 'tanh',
+'trunc', 'vector']
 >>>
 </pre>
 ## 5.2. Let's create a point instance
