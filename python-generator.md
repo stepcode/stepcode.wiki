@@ -11,7 +11,7 @@ ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI
 
 - 100% pure python: output of fedex_python should be 100% pure python code, that is to say that a basic python installation is required to use the generated python module, without any additional dependency to SCL C or C++ code;
 - an EXPRESS interpreter: the syntax and semantics of the python code must be as close as possible to the original schema semantics, as well as to the EXPRESS syntax. As a result, the python code should work as a kind of ''EXPRESS interpreter'';
-- strongly typed: whereas python is weakly typed, it appears necessary to implemented strong type checking of the arguments and parameters passed to the entity constructors, in order to check the quality of a set of instance or db population. 
+- strongly typed: EXPRESS is strongly tpye, whereas python is not. It appears necessary to implemented strong type checking of the arguments and parameters passed to the entity constructors, in order to check the quality of a set of instance or db population. 
 
 # 3. How to get it
 The python generator is still in a development stage, and has not been merged into the master branch yet. It is available in a development branch named tp/python-generator-dev.
@@ -219,4 +219,29 @@ AssertionError: Argument area is DERIVED. It is computed and can not be set to a
 25.132741228718345
 </pre>
 
-# 6. TODO
+# 6. Implemented features
+
+- entities are mapped to python classes
+- OPTIONAL argument
+- single and multiple inheritance
+- aggregates
+- enums and selects
+
+Note: these features still need to be unit tested to check specific use cases that should not been supported.
+
+# 7. TODO LIST
+
+## 7.1. On going work
+
+- use the python super() type to implement multiple inheritance. Python's mro is similar to EXPRESS
+- move the current implementation of expression evaluation from eval() (which is known to be unsafe) to python functions
+- Part21 importer: a draft for a Part21 reader is available in the SCL package. It has not been tested for a while and has to be modified.
+- enums take strings parameters. They should rather take instances.
+- run fedex_python on STEP IS schema files (ap203, ap214 etc.)
+ 
+## 7.2. Planned
+- extend the set of supported unitary schemas
+- Part28 importer
+- Part21/28 exporter
+- local rules checking
+[Please add your suggestions here]
