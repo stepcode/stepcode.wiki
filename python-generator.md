@@ -2,12 +2,16 @@
 
 This wiki page gives a few hints to get started with the SCL python generator, to understand the design choices/implementation that have been made so far, to introduce the semantic mappings between an EXPRESS schema and the related python module, and at last to present a TODO list. Please report any issue, suggestion, patch, idea etc. on the SCL mailing list <http://groups.google.com/group/scl-dev> or email <tpaviot@gmail.com>.
 
-# 1.Purpose of the python generator
+# 1. Purpose of the python generator
 So far, SCL is known to provide a program named `fedex_plus`. fedex_plus parses an EXPRESS schema, and generates C++ code that needs to be compiled in order to provide a C++ API to handle the schema.
-The python generator aims at providing the same functionality for the python programming language: parsing any EXPRESS schema, and generating a python module giving access to all entities defined in the schema. This development branch then provides a binary named `fedex_python`, which has to be ran over the EXPRESS schema.
+The python generator aims at providing the same functionality for the python programming language: parsing any EXPRESS schema, and generating a python module giving access to all entities defined in the schema. This development branch then provides a binary named `fedex_python`, as well as a `SCL` python package, both enabling access to EXPRESS data represented in a schema (e.g. entities, local or/and global rules, db population etc).
 
-# 2. Guidelines
-ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI), for C++ (Part 23), C (Part 24) and java (Part 27) programming languages. This gives a strong reference frame for the development of `fedex_plus`. Regarding other programming languages (e.g. ruby, scheme, lisp, python etc.), the ISO did not standardize any API. Design choices for the python generator are thus not constrained by any standardization process or organization. In this context, designing a python API over EXPRESS schemas allows 
+# 2. Design Guidelines
+ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI), for C++ (Part 23), C (Part 24) and java (Part 27) programming languages. This gives a strong reference frame for the development of `fedex_plus`. Regarding other programming languages (e.g. ruby, scheme, lisp, python etc.), the ISO did not standardize any implementation. The following rules lead to the first public release of the python generator:
+
+- 100% pure python: output of fedex_python should be 100% pure python code, that is to say that a basic python installation is required to use the generated python module, without any additional dependency to SCL C or C++ code;
+- an EXPRESS interpreter: the syntax and semantics of the python code must be as close as possible to the original schema semantics, as well as to the EXPRESS syntax. As a result, the python code should work as a kind of ''EXPRESS interpreter'';
+- strongly typed: whereas python is weakly typed, it appears necessary to implemented strong type checking of the arguments and parameters passed to the entity constructors, in order to check the quality of a set of instance or db population. 
 
 # 3. How to get it
 The python generator is still in a development stage, and has not been merged into the master branch yet. It is available in a development branch named tp/python-generator-dev.
