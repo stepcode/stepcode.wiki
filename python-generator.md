@@ -25,13 +25,16 @@ $ git checkout tp/python-generator-dev
 </pre>
 Related code is available from the src/fedex_python directory.
 
-fedex_python directory structure:
-=================================
 fedex_python
+
 -----> CMakeLists.txt: the cmake base file in order to build/install SCL
+
 -----> REAMDE.md: README file in the md syntax
+
 -----> examples: some examples of what fedex_python should produce and how to deal with that
+
 -----> python: python code of the SCL python package
+
 -----> src: C/C++ code of the fedex_python program
 
 # 4. How to build
