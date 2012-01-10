@@ -1,16 +1,13 @@
 # python Generator
 
-# 1.Purpose
+This wiki page gives a few hints to get started with the SCL python generator, to understand the design choices/implementation that have been made so far, to introduce the semantic mappings between an EXPRESS schema and the related python module, and at last to present a TODO list. Please report any issue, suggestion, patch, idea etc. on the SCL mailing list <http://groups.google.com/group/scl-dev> or email <tpaviot@gmail.com>.
+
+# 1.Purpose of the python generator
 So far, SCL is known to provide a program named `fedex_plus`. fedex_plus parses an EXPRESS schema, and generates C++ code that needs to be compiled in order to provide a C++ API to handle the schema.
 The python generator aims at providing the same functionality for the python programming language: parsing any EXPRESS schema, and generating a python module giving access to all entities defined in the schema. This development branch then provides a binary named `fedex_python`, which has to be ran over the EXPRESS schema.
 
 # 2. Guidelines
-EXPRESS Part 22 defines a Standard Data Access Interface (SDAI) for C, C++ and java programming languages, which gives a reference frame for `fedex_plus`. Regarding other programming languages (such as ruby, scheme, lisp, python etc.), the ISO did not standardize any API. Design choices for the python generator are thus not constrained by any standardization process or organization, which is here considered as an opportunity de suggest a smart and elegant way to handle EXPRESS data from python.
- 
-2. Intro
-Guidelines
-fedex_python folder structure
-
+ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI), for C++ (Part 23), C (Part 24) and java (Part 27) programming languages. This gives a strong reference frame for the development of `fedex_plus`. Regarding other programming languages (e.g. ruby, scheme, lisp, python etc.), the ISO did not standardize any API. Design choices for the python generator are thus not constrained by any standardization process or organization. In this context, designing a python API over EXPRESS schemas allows 
 
 # 3. How to get it
 The python generator is still in a development stage, and has not been merged into the master branch yet. It is available in a development branch named tp/python-generator-dev.
@@ -72,8 +69,8 @@ $ python
 </pre>
 Everything is now ready for a first test.
 
-# 5. How to use
-The following experiments are conducted with one example available from the /test/unitary_schemas directory. The file name is derived_attribute.exp and the schema name test_derived_attribute:
+# 5. Getting started
+The following experiments are conducted with one simple example: the `test_simple_geometry` schema, defining three entities (point, vector and circle). Let's consider the file name for this schema is a_simple_schema.exp (if you want to run the following, copy/paste the content below and save it as `simple_schema.exp`.
 <pre>
 SCHEMA test_derived_attribute;
 
