@@ -1,6 +1,12 @@
 # python Generator
 
-This wiki page gives a few hints to get started with the SCL python generator, to understand the design choices/implementation that have been made so far, to introduce the semantic mappings between an EXPRESS schema and the related python module, and at last to present a TODO list. Please report any issue, suggestion, patch, idea etc. on the SCL mailing list <http://groups.google.com/group/scl-dev> or email <tpaviot@gmail.com>.
+This wiki page gives a few hints to get started with the SCL python generator, to understand the design choices/implementation that have been made so far, to introduce the semantic mappings between an EXPRESS schema and the related python module, and at last to present a TODO list. Please report any issue, suggestion, patch, idea etc. For instance:
+
+- post to the SCL mailing list <http://groups.google.com/group/scl-dev>
+
+- open a new issue on the SCL issue tracker <https://github.com/mpictor/StepClassLibrary/issues>. Don't forget to attach the `python generator` orange flag to the new issue.
+ 
+- you can also email <tpaviot@gmail.com>.
 
 # 1. Purpose of the python generator
 So far, SCL is known to provide a program named `fedex_plus`. fedex_plus parses an EXPRESS schema, and generates C++ code that needs to be compiled in order to provide a C++ API to handle the schema.
