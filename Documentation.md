@@ -17,8 +17,6 @@
 
 [NEWS](https://github.com/mpictor/StepClassLibrary/blob/master/NEWS)
 
-## Documentation from NIST - not guaranteed to be up-to-date
-
 ### PDF/PS documentation
 * contents of scl/doc:
  *  EXPTK_* (The express toolkit, src/express - the library that translates an express file into in-memory data structures)
