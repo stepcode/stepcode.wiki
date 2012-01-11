@@ -9,6 +9,7 @@ Roadmap for SCL
  - fix p21read segfault on OSX
 
 * future
+ - create documentation explaining how to use SCL from C++, python, etc
  - investigate fedex_plus warnings on popular schemas
  - integrate express engine, step toybox tools into test regimen?
  - find more valid exchange files for testing
