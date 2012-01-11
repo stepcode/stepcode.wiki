@@ -1,7 +1,6 @@
 ### [Doxygen code documentation](http://mpictor.github.com/scl/0.2/doc.StepClassLibrary/doxygen-html/index.html)
-* Unfortunately, some files are still skipped by doxygen. I'm not sure of the reason.
 
-### [Notes on the source code](Source-code-notes)
+[Notes on the source code](Source-code-notes)
 
 ### Text files in the root dir
 
@@ -17,7 +16,7 @@
 
 [NEWS](https://github.com/mpictor/StepClassLibrary/blob/master/NEWS)
 
-### PDF/PS documentation
+## PDF/PS documentation from NIST
 * contents of scl/doc:
  *  EXPTK_* (The express toolkit, src/express - the library that translates an express file into in-memory data structures)
       *     [Introduction And Overview - Libes93G.ps](http://github.com/mpictor/StepClassLibrary/blob/master/doc/EXPTK_-_Introduction_And_Overview_Libes93G.ps) - 8 pages
@@ -40,8 +39,15 @@
       *     [Architecture for the VTS Software - morris92.pdf](http://github.com/mpictor/StepClassLibrary/blob/master/doc/Architecture_for_the_VTS_Software_-_morris92.pdf)
       *     [Data Probe Users Guide - sauder93.ps](http://github.com/mpictor/StepClassLibrary/blob/master/doc/Data_Probe_Users_Guide_-_sauder93.ps)
       *     [data probe - a tool for express-based data - morris93b.ps](http://github.com/mpictor/StepClassLibrary/blob/master/doc/data_probe_-_a_tool_for_express-based_data_-_morris93b.ps)
-* others referenced in manpages, etc.
+* others referenced in manpages, etc - need to locate and add to repo.
 * ftp://ftp.nd.rl.ac.uk/pub/data_formats/NIST-software/docs/ appears to be an old archive. It includes files not available elsewhere, but they have been renamed and mostly refer to an older generation of NIST STEP tools that has very little resemblance to the tools currently found in SCL.
+
+## Documentation that we need to create
+* Changes we've made to source, as well as why
+* How to use SCL from
+  * C++
+  * Python (some documentation [here](http://github.com/mpictor/StepClassLibrary/wiki/python-generator))
+  * Other languages?
 
 ### text files included in the repo
 [src/express/README](https://github.com/mpictor/StepClassLibrary/blob/master/src/express/README)
