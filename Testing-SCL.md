@@ -14,15 +14,18 @@
 ### Methodology
 * Automate for ease of use and to reduce or eliminate human error
 * Automation via:
-   * bash script **(done)**
    * cmake  (cross-platform, requires no additional software)  **(done)**
-   * python (easy to use, cross-platform) (to replace bash script?)
+   * python (easy to use, cross-platform) (to replace bash script?) **(done)**
+   * bash script **(obsolete)**
 * Output
-   * Preferrably a markup file, and suitable for the github wiki
-   * Current output is 
-       * **bash script:** markup files for github wiki; includes number of errors, links to error text
-       * **ctest script:** automatically uploaded to my.cdash.org
-   * include execution time for fedex_plus, gcc, p21read (ctest does this)
+   * [CDash](http://my.cdash.org/index.php?project=StepClassLibrary)
+       * command: `ctest -S run_ctest.cmake`
+       * will not upload unless a file named `.SCL_CTEST_PREFS.cmake` (note the dot) exists in the dir *above* `scl/` 
+   * [GitHub wiki](https://github.com/mpictor/StepClassLibrary/wiki/Schema-build-matrix)
+       * command: `ctest -S ctest_matrix.cmake`
+       * requires that the github wiki repo be located at `scl/../wiki-scl`, and that your github ssh passphrase (if any) has been given to `ssh-add`
+       * could be modified to allow manual upload of the wiki page (i.e. copy file to clipboard, paste into browser) - currently, the python script exits immediately if it doesn't find the wiki repo
+   * include execution time for fedex_plus, gcc, p21read **(done)**
    * lump similar errors/warnings together, listing the affected schemas, to aid prioritization
        * this would be nice, but requires that the test script be able to recognize all of SCL's error messages
        * number the error messages, like MSVC does, to make parsing them easier?
