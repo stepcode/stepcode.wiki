@@ -1,4 +1,6 @@
-# Other software that works with STEP EXPRESS schemas and Part 21 files
+# STEP EXPRESS schemas and related free software
+
+## Express Schemas
 
 ### [SC4 Express Archive](http://www.steptools.com/sc4/archive/) - for STEP AP schemas that are International Standards (IS)
 
@@ -6,7 +8,11 @@
 
 ### [CAX-IF Schemas, Recommended Practices, and Test Rounds](http://www.cax-if.org/joint_testing_info.html#schemas) - for AP203, AP214, and AP242
 
-## Free
+## Software used in SCL development
+
+[Express Engine](http://sourceforge.net/projects/exp-engine/) - used by SCL to validate models with schemas. Old website is [here](http://exp-engine.sourceforge.net/) 
+
+## Other Free Software for STEP
 
 [IDA-STEP Viewer](http://www.ida-step.net/components/viewers/basic) - free downloadable STEP file viewer 
 
@@ -17,8 +23,6 @@
 [STEP-toybox](http://sourceforge.net/projects/step-toybox/)
 
 [Express for Free](http://exff.sourceforge.net/), also [here](http://www.exff.org/)
-
-[Express Engine](http://sourceforge.net/projects/exp-engine/) - latest version is 3.3. Uses Lisp. Old website is [here](http://exp-engine.sourceforge.net/) 
 
 [JSDAI](http://www.jsdai.net/)
 
