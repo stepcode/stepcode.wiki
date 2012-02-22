@@ -1,25 +1,42 @@
-## Created 2012-02-03
-### Current as of commit [ffdeac25](http://github.com/mpictor/StepClassLibrary/commit/ffdeac255277a4ffd57af8437cb3c844e30ff7de) --
-<font color=grey>Commit Summary: Merge pull request #125 from mpictor/review/second-edition-error<br>Author: Mark<br>Date: Thu, 2 Feb 2012 12:48:14 -0800</font>
+## Created 2012-02-21
+### Current as of commit [becb8405](http://github.com/mpictor/StepClassLibrary/commit/becb8405ba8a9ee43fc192ec14160e0a33f5dbfa) --
+<font color=grey>Commit Summary: Merge pull request #135 from mpictor/review/gcc_incomplete_type<br>Author: Mark<br>Date: Tue, 21 Feb 2012 17:09:12 -0800</font>
 
 ----
 ### Summary
-<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 0.317432s</td><td><font color=green>PASS</font> in 6.08504s</td></tr>
-<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.552264s</td><td><font color=green>PASS</font> in 18.3272s</td></tr>
-<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 1.95323s</td><td><font color=green>PASS</font> in 77.9283s</td></tr>
-<tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.20205s</td><td><font color=green>PASS</font> in 112.903s</td></tr>
-<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=green>PASS</font> in 0.947056s</td><td><font color=red>FAIL</font> in 2.21007s</td></tr>
-<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 0.919757s</td><td><font color=green>PASS</font> in 30.6747s</td></tr>
-<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 10.6126s</td><td><font color=red>FAIL</font> in 11.122s</td></tr>
-<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 1.8491s</td><td><font color=green>PASS</font> in 72.0824s</td></tr>
-<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.76638s</td><td><font color=red>FAIL</font> in 8.32095s</td></tr>
-<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=green>PASS</font> in 5.22854s</td><td><font color=red>FAIL</font> in 17.7032s</td></tr>
-<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 1.93855s</td><td><font color=green>PASS</font> in 17.6084s</td></tr>
-<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font> in 1.20296s</td><td>----</td></tr>
-<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 1.62011s</td><td><font color=green>PASS</font> in 41.5455s</td></tr>
-<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.50755s</td><td><font color=green>PASS</font> in 45.9442s</td></tr>
+<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.3068s</td><td><font color=green>PASS</font> in 80.8242s</td></tr>
+<tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 0.517334s</td><td><font color=green>PASS</font> in 6.8509s</td></tr>
+<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.749235s</td><td><font color=green>PASS</font> in 15.4698s</td></tr>
+<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 1.92013s</td><td><font color=green>PASS</font> in 56.7309s</td></tr>
+<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=green>PASS</font> in 1.20588s</td><td><font color=green>PASS</font> in 33.3912s</td></tr>
+<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 1.11034s</td><td><font color=green>PASS</font> in 23.3177s</td></tr>
+<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 2.91418s</td><td><font color=green>PASS</font> in 81.8779s</td></tr>
+<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.7504s</td><td><font color=green>PASS</font> in 109.501s</td></tr>
+<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 1.88211s</td><td><font color=green>PASS</font> in 60.9131s</td></tr>
+<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=green>PASS</font> in 5.41273s</td><td><font color=green>PASS</font> in 118.948s</td></tr>
+<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 0.731683s</td><td><font color=green>PASS</font> in 13.9251s</td></tr>
+<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font> in 0.953758s</td><td>----</td></tr>
+<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 1.11728s</td><td><font color=green>PASS</font> in 34.632s</td></tr>
+<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.27451s</td><td><font color=green>PASS</font> in 43.5129s</td></tr>
 </table>
 
+----
+<a name="wiki-ap239_arm_lf"></a>
+### Schema Ap239_Arm_Lf<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>2731</td><td>WARNING: Implicit downcast to geometric_coordinate_space.</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
+</table></td></tr>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
+</table></td></tr>
+</table>
 ----
 <a name="wiki-15926-0002-lifecycle_integration"></a>
 ### Schema 15926-0002-Lifecycle_Integration<table width=100%><tr><td>Code generation succeeded with at least 0 warnings (ctest truncated output)</td></tr>
@@ -64,23 +81,6 @@
 </table></td></tr>
 </table>
 ----
-<a name="wiki-ap239_arm_lf"></a>
-### Schema Ap239_Arm_Lf<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
-<table border=1 width=100%>
-<tr><th>Line</th><th>Text</th></tr>
-<tr><td>2731</td><td>WARNING: Implicit downcast to geometric_coordinate_space.</td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
-</table></td></tr>
-<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
-<table border=1 width=100%>
-<tr><th>Line</th><th>Text</th></tr>
-<tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-</table></td></tr>
-</table>
-----
 <a name="wiki-AP235_TC_engineering_properties_schema_20110222"></a>
 ### Schema Ap235_Tc_Engineering_Properties_Schema_20110222<table width=100%><tr><td>Code generation succeeded with at least 3 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -89,33 +89,10 @@
 <tr><td>10942</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>10943</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 </table></td></tr>
-<tr><td>Code compilation failed with 873 warnings and 2 errors <br>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>1882</td><td>error: field ‘_sdaiatom_based_value_agg’ has incomplete type</td></tr>
-<tr><td>1971</td><td>error: field ‘_sdaimaths_value_agg’ has incomplete type</td></tr>
 <tr><td>25</td><td>warning: unused variable ‘next16’ [-Wunused-variable]</td></tr>
-<tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>184</td><td>warning: unused parameter ‘obj’ [-Wunused-parameter]</td></tr>
-<tr><td>37</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>50</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>63</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>42</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>93</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>96</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>100</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>470</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>530</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>533</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>536</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>892</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>903</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>907</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>911</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1325</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1342</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1354</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>-</td><td><font color=red>-- maximum number of warnings printed --</font></td></tr>
 </table></td></tr>
 </table>
 ----
@@ -146,31 +123,26 @@
 <tr><td>18910</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
 <tr><td>17465</td><td>WARNING: Possi...</td></tr>
 </table></td></tr>
-<tr><td>Code compilation failed with at least 1423 warnings and 0 errors (ctest truncated output)<br>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>49</td><td>warning: type qualifiers ignored on function return type...</td></tr>
+</table></td></tr>
+</table>
+----
+<a name="wiki-242_n2813_mim_lf"></a>
+### Schema 242_N2813_Mim_Lf<table width=100%><tr><td>Code generation succeeded with at least 4 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>17560</td><td>WARNING: Indexing upon a select (datum_or_common_datum), with mixed base types (aggregates and non-aggregates) and/or different aggregation types.</td></tr>
+<tr><td>33229</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
+<tr><td>18831</td><td>WARNING: Implicit downcast to mated_part_relationship.</td></tr>
+<tr><td>18832</td><td>WARNING: Implicit downcast to shape_aspect.</td></tr>
+</table></td></tr>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
 <tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>184</td><td>warning: unused parameter ‘obj’ [-Wunused-parameter]</td></tr>
-<tr><td>37</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>50</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>63</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>42</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>93</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>96</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>100</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>470</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>530</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>533</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>536</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>892</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>903</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>907</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>911</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1325</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1342</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1354</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1358</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>-</td><td><font color=red>-- maximum number of warnings printed --</font></td></tr>
 </table></td></tr>
 </table>
 ----
@@ -191,45 +163,6 @@
 </table></td></tr>
 </table>
 ----
-<a name="wiki-242_n2813_mim_lf"></a>
-### Schema 242_N2813_Mim_Lf<table width=100%><tr><td>Code generation succeeded with at least 4 warnings (ctest truncated output)<br>
-<table border=1 width=100%>
-<tr><th>Line</th><th>Text</th></tr>
-<tr><td>17560</td><td>WARNING: Indexing upon a select (datum_or_common_datum), with mixed base types (aggregates and non-aggregates) and/or different aggregation types.</td></tr>
-<tr><td>33229</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
-<tr><td>18831</td><td>WARNING: Implicit downcast to mated_part_relationship.</td></tr>
-<tr><td>18832</td><td>WARNING: Implicit downcast to shape_aspect.</td></tr>
-</table></td></tr>
-<tr><td>Code compilation failed with at least 1588 warnings and 2 errors (ctest truncated output)<br>
-<table border=1 width=100%>
-<tr><th>Line</th><th>Text</th></tr>
-<tr><td>7290</td><td>error: field ‘_sdaiatom_based_value_agg’ has incomplete type</td></tr>
-<tr><td>7379</td><td>error: field ‘_sdaimaths_value_agg’ has incomplete type</td></tr>
-<tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>184</td><td>warning: unused parameter ‘obj’ [-Wunused-parameter]</td></tr>
-<tr><td>37</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>50</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>63</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>42</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>93</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>96</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>100</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>470</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>530</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>533</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>536</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>892</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>903</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>907</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>911</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1325</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1342</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1354</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1358</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>-</td><td><font color=red>-- maximum number of warnings printed --</font></td></tr>
-</table></td></tr>
-</table>
-----
 <a name="wiki-210e3_wip_v1_41_mim_lf"></a>
 ### Schema 210E3_Wip_V1_41_Mim_Lf<table width=100%><tr><td>Code generation succeeded with at least 4 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -239,33 +172,10 @@
 <tr><td>38949</td><td>WARNING: Implicit downcast to geometric_representation_context.</td></tr>
 <tr><td>21471</td><td>WARNING: Indexing upon a select (datum_or_common_datum), with mixed base types (aggregates and non-aggre...</td></tr>
 </table></td></tr>
-<tr><td>Code compilation failed with at least 1401 warnings and 2 errors (ctest truncated output)<br>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>6616</td><td>error: field ‘_sdaiatom_based_value_agg’ has incomplete type</td></tr>
-<tr><td>6705</td><td>error: field ‘_sdaimaths_value_agg’ has incomplete type</td></tr>
-<tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>184</td><td>warning: unused parameter ‘obj’ [-Wunused-parameter]</td></tr>
-<tr><td>37</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>50</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>63</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>42</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>93</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>96</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>100</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>470</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>530</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>533</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>536</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>892</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>903</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>907</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>911</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1325</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1342</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1354</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>1358</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
-<tr><td>-</td><td><font color=red>-- maximum number of warnings printed --</font></td></tr>
+<tr><td>49</td><td>warning: type qualifiers ignored on func...</td></tr>
 </table></td></tr>
 </table>
 ----
@@ -323,8 +233,8 @@
 <tr><td>26657</td><td>WARNING: Indexing upon a select (maths_value), with mixed base types (aggregates and non-aggregates) and/or different aggregation types.</td></tr>
 <tr><td>30487</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>30494</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>28252</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:671</td></tr>
-<tr><td>28281</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:671</td></tr>
+<tr><td>28252</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:659</td></tr>
+<tr><td>28281</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:659</td></tr>
 <tr><td>-</td><td><font color=red>-- maximum number of warnings printed --</font></td></tr>
 </table></td></tr>
 </table>
