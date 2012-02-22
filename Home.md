@@ -6,6 +6,8 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 
 * **[Schema build status](http://github.com/mpictor/StepClassLibrary/wiki/Schema-build-matrix)**
 
+* **[Python](http://github.com/mpictor/StepClassLibrary/wiki/python-generator)**
+
 * [Testing SCL](http://github.com/mpictor/StepClassLibrary/wiki/Testing-SCL)
 
 * Release objectives are listed in the [roadmap](http://github.com/mpictor/StepClassLibrary/wiki/Roadmap)
