@@ -229,7 +229,7 @@ Entity point definition.
 
 ## 5.3 Create a vector
 <pre>
->>> vector_v = vector(REAL(1),REAL(0),"V")
+>>> vector_v = vector(REAL(1),REAL(0),STRING("V"))
 </pre>
 
 ## 5.4 Create a circle
