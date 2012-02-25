@@ -1,12 +1,12 @@
 Roadmap for SCL
 ### Upcoming milestones
-* v0.5 [[milestone](https://github.com/mpictor/StepClassLibrary/issues?milestone=5)] [[changelog](https://github.com/mpictor/StepClassLibrary/wiki/changelog-v0.5)]: 
- - port to windows (**BRL-CAD team**)
-      - MSVC issues
-      - re2c/lemon parser
- - fix remaining ap242/ap210e3/ap209 errors
- - fix ap210e2 compilation errors
- - fix p21read segfault on OSX
+* v0.6 [[milestone](https://github.com/mpictor/StepClassLibrary/issues?milestone=6)] [[changelog](https://github.com/mpictor/StepClassLibrary/wiki/changelog-v0.6)]: 
+ - Merge with BRL-CAD tree
+ - Testing framework with files for p21read
+ - Improve p21read performance
+ - Further develop python generator
+ - Get AP209 to parse and compile
+ - Support requirements of other projects like OpenCascade and IfcOpenShell
 
 * future
  - create documentation explaining how to use SCL from C++, python, etc
@@ -41,3 +41,10 @@ Roadmap for SCL
  - fix ap242 errors
       - the errors on [ap242](schema_AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF#wiki-fedex_plus_e) and [ap210](schema_AP210_ELECTRONIC_ASSEMBLY_INTERCONNECT_AND_PACKAGING_DESIGN_MIM_LF#wiki-fedex_plus_e) are **identical**. [ap209](schema_AP209_MULTIDISCIPLINARY_ANALYSIS_AND_DESIGN_MIM_LF#wiki-fedex_plus_e) has similar errors.
       - if we get ap242 working, the current errors in ap210 and ap209 will probably go away.
+
+* v0.5 [[milestone](https://github.com/mpictor/StepClassLibrary/issues?milestone=5)] [[changelog](https://github.com/mpictor/StepClassLibrary/wiki/changelog-v0.5)]: 
+ - **done** fix most ap242/ap210e3/ap209 errors
+ - **done** fix schema lib compilation errors
+ - **done** fix p21read segfault on OSX
+ - **done** get SCL to build with MSVC
+ - *pushed to v0.6* merge BRL-CAD changes, including re2c and lemon
