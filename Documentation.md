@@ -2,6 +2,7 @@
 
 [Notes on the source code](Source-code-notes)
 
+Reference Metamodel For The EXPRESS Information Modeling Language [PDF](http://www.omg.org/spec/EXPRESS/1.0/PDF) [web page](http://www.omg.org/spec/EXPRESS/1.0/)
 ### Text files in the root dir
 
 [README](https://github.com/mpictor/StepClassLibrary/blob/master/README)
