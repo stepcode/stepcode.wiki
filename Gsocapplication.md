@@ -1,3 +1,5 @@
+# Google Summer of Code Application
+
 SCL application to Google Summer of Code 2012 - submitted by Charlie Stirk
 
 **Describe your organization.**
