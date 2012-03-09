@@ -1,4 +1,4 @@
-SCL application to GSoC 2012 - submitted by Charlie Stirk
+SCL application to Google Summer of Code 2012 - submitted by Charlie Stirk
 
 **Describe your organization.**
 
