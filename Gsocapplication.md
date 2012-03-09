@@ -1,4 +1,4 @@
-SCL application to GoSoC 2012 - submitted by Charlie Stirk
+SCL application to GSoC 2012 - submitted by Charlie Stirk
 
 **Describe your organization.**
 
