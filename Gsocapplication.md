@@ -1,4 +1,3 @@
-
 # Google Summer of Code Application
 
 SCL application to Google Summer of Code 2012 - submitted by Charlie Stirk
@@ -86,6 +85,6 @@ SCL is active both on github and google groups, and those will be primary vehicl
 
 **Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.**
 
-SCL is a new organization, but John Bacus, the Google Sketchup Product Manager can vouch for SCL.   Charlie Stirk who participates in SCL is the past PDES Inc. Technical Advisory Committee Chair, and the PDES communications executive and board champion for alliances and partnerships.   Sean Morrison of the open source BRL-CAD that uses SCL has been mentoring SCL, and been involved in Google Summer of Code for 6 years.   Cliff Yapp from BRL-CAD has also been mentoring SCL.   Other people involved in SCL can vouch for it.   Tom Thurman is an ISO EXPRESS and STEP expert (editor for STEP AP210) that participates in ISO TC184/SC4 and consults to the University of Iowa.   Thomas Paviot is the founder of the open source Open Cascade Community Edition (OCE) that is interested in using SCL.   Thomas Krijnen is the developer of IfcOpenShell that is interested in using SCL.   Josh Lubell of NIST contributed to the development of SCL in the 1990’s.   They can be contacted through the STEP Class Library – Developers Mailing List on Google Groups.
+SCL is a new organization, but John Bacus, the Google Sketchup Product Manager can vouch for SCL.   Charlie Stirk who participates in SCL is the past PDES Inc. Technical Advisory Committee Chair, and the PDES communications executive and board champion for alliances and partnerships.   Sean Morrison of the open source BRL-CAD that uses SCL has been mentoring SCL, and been involved in Google Summer of Code for 6 years.   Cliff Yapp from BRL-CAD has also been mentoring SCL.   Other people involved in SCL can vouch for it.   Thomas Paviot is the founder of the open source Open Cascade Community Edition (OCE) that is interested in using SCL.   Thomas Krijnen is the developer of IfcOpenShell that is interested in using SCL.   Josh Lubell of NIST contributed to the development of SCL in the 1990’s.   They can be contacted through the STEP Class Library – Developers Mailing List on Google Groups.
 
 
