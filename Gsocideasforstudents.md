@@ -1,4 +1,5 @@
 # GSoC Ideas for Students
+[back](http://github.com/mpictor/StepClassLibrary/wiki/Google) to main GSoC page
 
 ## Project: Develop and test STEP-COLLADA direct bi-directional translation
 
