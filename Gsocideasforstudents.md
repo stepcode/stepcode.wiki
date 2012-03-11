@@ -1,3 +1,5 @@
+# GSoC Ideas for Students
+
 Project: Develop and test STEP-COLLADA direct bi-directional translation
 
 Brief Explanation: Translate directly between the leading neutral formats for mechanical CAD (STEP) and digital content creation (Collada)
