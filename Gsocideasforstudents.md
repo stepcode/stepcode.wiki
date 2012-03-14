@@ -1,6 +1,14 @@
 # GSoC Ideas for Students
 [back](http://github.com/mpictor/StepClassLibrary/wiki/Google) to main GSoC page
 
+## Project: Develop and test a STEP CAD file viewer
+
+* Brief Explanation: Develop a STEP CAD file viewer based on SCL for the latest STEP schemas 203ed2, 214ed3, and 242.  Like IFCGears Viewer, it could use Qt and OpenSceneGraph for a desktop application.   Or it could use WebGL in HTML5 for a browser front end like was demonstrated with pythonOCC.  Using BRL-CAD as a modeling kernel is also an option.    
+
+* Expected Results: A viewer that works with the latest STEP schemas and files.       
+ 
+* Knowledge Prerequisite:   SCL currently supports C++ and python code generation.     
+
 ## Project: Develop and test STEP-COLLADA direct bi-directional translation
 
 * Brief Explanation: Translate directly between the leading neutral formats for mechanical CAD (STEP) and digital content creation (Collada)
