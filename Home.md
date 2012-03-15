@@ -2,9 +2,9 @@ The **developers mailing list** is [scl-dev](http://groups.google.com/group/scl-
 
 The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the history of SCL, as well as useful documentation.
 
-* **[Google Summer of Code 2012](http://github.com/mpictor/StepClassLibrary/wiki/Google)**
-
 * **[What is SCL?](http://github.com/mpictor/StepClassLibrary/wiki/What-is-SCL)**
+
+* **[Google Summer of Code 2012](http://github.com/mpictor/StepClassLibrary/wiki/Google)**
 
 * **[How to compile SCL](http://github.com/mpictor/StepClassLibrary/wiki/Compiling-SCL)**
 
