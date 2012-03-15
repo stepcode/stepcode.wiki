@@ -1,3 +1,5 @@
+# What is SCL?
+
 ## Brief History
 The STEP Class Library, SCL for short, originated at the National Institute of Standards and Technology, or NIST. NIST started working with STEP in the 80's and continued until the late 90's. Some components of SCL were originally written in Lisp and then re-written in mixed C and C++ in the early 90's.
 
