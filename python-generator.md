@@ -15,7 +15,7 @@ The python generator aims at providing the same functionality for the python pro
 # 2. Design Guidelines
 ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI), for C++ (Part 23), C (Part 24) and java (Part 27) programming languages. This gives a strong reference frame for the development of `fedex_plus`. Regarding other programming languages (e.g. ruby, scheme, lisp, python etc.), the ISO did not standardize any implementation. The following rules lead to the first public release of the python generator:
 
-- 100% pure python: output of fedex_python should be 100% pure python code, that is to say that a basic python installation is required to use the generated python module, without any additional dependency to SCL C or C++ code;
+- 100% pure python: output of fedex_python should be 100% pure python code, that is to say that only a basic python installation is required to use the generated python module, without any additional dependency to SCL C or C++ code;
 - an EXPRESS interpreter: the syntax and semantics of the python code must be as close as possible to the original schema semantics, as well as to the EXPRESS syntax. As a result, the python code should work as a kind of ''EXPRESS interpreter'';
 - strongly typed: EXPRESS is strongly tpye, whereas python is not. It appears necessary to implemented strong type checking of the arguments and parameters passed to the entity constructors, in order to check the quality of a set of instance or db population. 
 
@@ -24,10 +24,10 @@ The python generator is still in a development stage, and has not been merged in
 Let's assume you have cloned the SCL git repository with:
 `$ git clone git://github.com/mpictor/StepClassLibrary.git`
 
-Then switch to the tp/python-generator-dev branch with:
+Then switch to the tp/python-generator-stage2 branch with:
 <pre>
 $ cd StepClassLibrary
-$ git checkout tp/python-generator-dev
+$ git checkout tp/python-generator-stage2
 </pre>
 Related code is available from the src/fedex_python directory.
 
@@ -65,8 +65,7 @@ $ ls -l
 -rwxr-xr-x  1 thomas  staff  252128 10 jan 06:02 fedex_plus
 -rwxr-xr-x  1 thomas  staff  256032 10 jan 06:42 fedex_python
 </pre>
-You can
-try running it passing the `-v`parameter:
+You can check fedex_python by just running:
 <pre>
 $ ./fedex_python -v
 Build info for ./fedex_python: git commit id v0.4-119-g075f67c, built at 23:38:08 on Jan  8 2012
@@ -138,18 +137,12 @@ total 24
 -rw-r--r--@ 1 thomas  staff   366 10 jan 10:01 simple_schema.exp
 -rw-r--r--  1 thomas  staff  4703 10 jan 10:01 test_simple_geometry.py
 </pre>
-We'll see later the contents of this file and the way fedex_python mapped EXPRESS to python semantics.
-But now, let's play witht the generated module:
+We'll see later the contents of this file and the way fedex_python mapped EXPRESS to python semantics. But now, let's play witht the generated module:
 <pre>
 $ python
 >>> from test_simple_geometry import *
 >>> dir()
-['ARRAY', 'BAG', 'BINARY', 'BOOLEAN', 'BaseAggregate', 'BaseEntityClass', 'ENUMERATION', 'EvalDerivedAttribute',
-'INTEGER', 'LIST', 'LOGICAL', 'NUMBER', 'PI', 'REAL', 'SELECT', 'SET', 'STRING', 'Unknown', '__builtins__',
-'__doc__', '__name__', '__package__', 'acos', 'acosh', 'asin', 'asinh', 'atan', 'atan2', 'atanh', 'ceil',
-'check_type', 'circle', 'copysign', 'cos', 'cosh', 'degrees', 'e', 'exp', 'fabs', 'factorial', 'floor', 'fmod',
-'frexp', 'fsum', 'hypot', 'isinf', 'isnan', 'ldexp', 'log', 'log10', 'log1p', 'modf', 'pi', 'point', 'pow',
-'radians', 'sin', 'sinh', 'sqrt', 'tan', 'tanh', 'trunc', 'vector']
+['ABS', 'ACOS', 'ARRAY', 'ASIN', 'ATAN', 'Aggregate', 'Algorithm', 'BAG', 'BINARY', 'BLENGTH', 'BOOLEAN', 'BaseAggregate', 'BaseEntityClass', 'BaseType', 'CONST_E', 'COS', 'ENUMERATION', 'EXISTS', 'EXP', 'EnumerationId', 'FALSE', 'FORMAT', 'FUNCTION', 'HIBOUND', 'HIINDEX', 'INTEGER', 'LENGTH', 'LIST', 'LOBOUND', 'LOG', 'LOG10', 'LOG2', 'LOGICAL', 'LOINDEX', 'NUMBER', 'NVL', 'ODD', 'PI', 'PROCEDURE', 'REAL', 'ROLESOF', 'Rule', 'SCL_float_epsilon', 'SELECT', 'SET', 'SIN', 'SIZEOF', 'STRING', 'TAN', 'TRUE', 'TYPEOF', 'USEDIN', 'Unknown', 'VALUE', 'VALUE_IN', 'VALUE_UNIQUE', '__builtins__', '__doc__', '__name__', '__package__', 'check_type', 'circle', 'math', 'point', 'schema_name', 'schema_scope', 'sys', 'vector']
 >>>
 </pre>
 ## 5.2. Let's create a point instance
@@ -173,7 +166,7 @@ The attributes values name, x, y and z are python properties:
 >>> point_A.name
 'A'
 </pre>
-As python propertie, they can easily be changed, for instance:
+As python properties, they can easily be changed, for instance:
 <pre>
 >>> point_A.x = REAL(1.5)
 >>> point_A.x
