@@ -67,11 +67,11 @@
 
 ## Project: Quality Assurance for STEP files/SCL library
 
-* Brief Explanation: STEP is the most famous data model used in the whole industry to exchange product data (MCAD or ECAD data, finite element experiments etc.). We all, STEP users, use to deal with "wrong" STEP files: the Part21 file generated from the software 1 cannot be imported into the software 2, and we're not even able to explain whether the issue come from the software 1, or the software 2, or both! Ensuring the quality of a STEP Part21 file is then a requirement if the purpose is to keep the control of engineering data over their whole lifecycle. What do we mean with 'quality' of a STEP Part21 file? It *must absolutely* comply with the EXPRESS schema semantics. Attributes type checking is only a part of the job: where/rules, unique and inverse attributes also have to be checked. Student will have to complete the current python implementation to support these features, and will take care to heavily unit-test the new developments. 
+* Brief Explanation: STEP is the most famous data model used in the whole industry to exchange product data (MCAD or ECAD data, finite element experiments etc.). We all, STEP users, use to deal with "wrong" STEP files: the Part21 file generated from the software 1 cannot be imported into the software 2, and we're not even able to explain whether the issue come from the software 1, or the software 2, or both! Ensuring the quality of a STEP Part21 file is then a requirement if the purpose is to keep the control of engineering data over their whole lifecycle. What do we mean with 'quality' of a STEP Part21 file? It *must absolutely* comply with the EXPRESS schema semantics. Attributes type checking is only a part of the job: where/rules, unique and inverse attributes also have to be checked. Student will have to complete python generator to support these features, and will take care to heavily unit-test the new developments. 
 
 * Expected Results: student will develop a program which takes a Part21 file and the related express schema. This program will output an analysis report about STEP file quality. 
 
-* Knowledge Prerequisite:  python programing. Test driven development.
+* Knowledge Prerequisite:  python and C++ programing. Test driven development.
 
 ----
 Template
