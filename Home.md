@@ -4,6 +4,8 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 
 * **[Google Summer of Code 2012](http://github.com/mpictor/StepClassLibrary/wiki/Google)**
 
+* **[What is SCL?](http://github.com/mpictor/StepClassLibrary/wiki/What-is-SCL)**
+
 * **[How to compile SCL](http://github.com/mpictor/StepClassLibrary/wiki/Compiling-SCL)**
 
 * **[Schema build status](http://github.com/mpictor/StepClassLibrary/wiki/Schema-build-matrix)**
