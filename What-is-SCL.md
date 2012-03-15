@@ -37,7 +37,7 @@ The following libraries are used prior to runtime, in the process of generating 
 Standard (and draft standard) schemas are located in subdirectories under `data/`. Part 21 files that are known to conform (if any) are located in those subdirectories. See the README in that directory for details.
 
 ### Tests
-* `p21read` is the most commonly used test program. When the executable is built, it is linked to a schema-specific library. When invoked, it reads a part 21 file specified on the command line. Once the data is loaded in memory, it is written to another file. While some variations are allowed in the file (such as whitespace and comments), the data encoded will be identical to the original file if p21read was successful. Differences in the data indicate problems, either in `cleditor` or in the schema-specific library.
+* `p21read` is the most commonly used test program. When the executable is built, it is linked to a schema-specific library. When invoked, it reads a part 21 file specified on the command line. Once the data is loaded in memory, it is written to another file.  Currently, we only check that p21read reports success. It would be best to compare the input and output data, but this is complicated by the fact that variations are allowed in the form of whitespace and comments, and entities may be reorderd.
 * `src/test` contains the p21read source as well as some other example programs that are not currently utilized.
 * When CMake is configured with testing enabled, any Part 21 files found in the same directory as a schema that is to be built are automatically used for tests with p21read.
 * `test/` contains all other test files and scripts
