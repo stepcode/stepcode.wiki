@@ -6,7 +6,7 @@
 * Test `p21read`: `known good file` -> `output file`  **(done)**
    *  Will `p21read` create `output file` from `known good file`? If so,
        * Use Craig Lanning's [Express Engine](http://sourceforge.net/projects/exp-engine/files/expresso/) to verify that the input and output comply with the schema: `$ ./expresso --validate -source-schema path/to/schema.exp -input-encoding p21 -input path/to/p21.stp`
-       * Compare input with both outputs, using Craig Lanning's [STEP Instance File Diff Tool](http://step-toybox.sourceforge.net/p21diff.html) and the schema
+       * Compare input with both outputs, using Craig Lanning's [STEP Instance File Diff Tool](http://step-toybox.sourceforge.net/p21diff.html) and the schema? (see below for info on building and using p21diff)
        * Use bnfparser2 on the part 21 files as well?
 * Other apps described in [src/test/README](https://github.com/mpictor/StepClassLibrary/blob/master/src/test/README#L38)
 * Other?
@@ -29,3 +29,14 @@
    * lump similar errors/warnings together, listing the affected schemas, to aid prioritization
        * this would be nice, but requires that the test script be able to recognize all of SCL's error messages
        * number the error messages, like MSVC does, to make parsing them easier?
+
+### p21diff
+```bash
+$ git clone git://step-toybox.git.sourceforge.net/gitroot/step-toybox/step-toybox
+$ cd step-toybox/apps/
+$ git clone git://step-toybox.git.sourceforge.net/gitroot/step-toybox/p21diff
+$ cd p21diff/
+$ sbcl --load sbdeliver.lisp
+$ ./p21diff in.stp out.stp schema.exp
+
+```
