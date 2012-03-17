@@ -1,4 +1,6 @@
-### [Doxygen code documentation](http://mpictor.github.com/scl/0.2/doc.StepClassLibrary/doxygen-html/index.html)
+### Doxygen code documentation
+* [v0.2](http://mpictor.github.com/scl/0.2/doc.StepClassLibrary/doxygen-html/index.html)
+* [v0.5](http://mpictor.github.com/scl/0.5/doc.StepClassLibrary/doxygen-html/index.html)
 
 [Notes on the source code](Source-code-notes)
 
