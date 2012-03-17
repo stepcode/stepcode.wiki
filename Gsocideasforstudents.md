@@ -1,6 +1,8 @@
 # GSoC Ideas for Students
 [back](http://github.com/mpictor/StepClassLibrary/wiki/GSoC) to main GSoC page
 
+** Possible ideas for GSoC 2013+ **
+
 ## Project: STEP CAD file viewer
 
 * Brief Explanation: Develop a STEP CAD file viewer based on SCL for the latest STEP schemas 203ed2, 214ed3, and 242.  Like IFCGears Viewer, it could use Qt and OpenSceneGraph for a desktop application.   Or it could use WebGL in HTML5 for a browser front end like was demonstrated with pythonOCC.  Using BRL-CAD as a modeling kernel is also an option.    
