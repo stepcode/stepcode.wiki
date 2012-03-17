@@ -1,7 +1,11 @@
-### Doxygen code documentation
+### Doxygen
 * [v0.2](http://mpictor.github.com/scl/0.2/doc.StepClassLibrary/doxygen-html/index.html)
 * [v0.5](http://mpictor.github.com/scl/0.5/doc.StepClassLibrary/doxygen-html/index.html)
 
+### Python
+* [AP242](http://mpictor.github.com/scl/python/cd242/)
+
+----
 [Notes on the source code](Source-code-notes)
 
 Reference Metamodel For The EXPRESS Information Modeling Language: [PDF](http://www.omg.org/spec/EXPRESS/1.0/PDF) and [web page](http://www.omg.org/spec/EXPRESS/1.0/)
