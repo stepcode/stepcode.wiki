@@ -1,7 +1,7 @@
-# GSoC Ideas for Students
+# Possible student projects for GSoC 2013+
 [back](http://github.com/mpictor/StepClassLibrary/wiki/GSoC) to main GSoC page
 
-**Possible ideas for GSoC 2013+**
+**Note to students: we are _not_ part of GSoC 2012**
 
 ## Project: STEP CAD file viewer
 
