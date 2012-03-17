@@ -28,7 +28,7 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 
 * [Sample files for testing](http://github.com/mpictor/StepClassLibrary/wiki/Sample-STEP-files)
 
-* [Ideas for future GSoC's](http://github.com/mpictor/StepClassLibrary/wiki/Google)
+* [Ideas for future GSoC's](http://github.com/mpictor/StepClassLibrary/wiki/GSoC)
 
 ----
 
