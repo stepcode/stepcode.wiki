@@ -1,5 +1,5 @@
 # GSoC Ideas for Students
-[back](http://github.com/mpictor/StepClassLibrary/wiki/Google) to main GSoC page
+[back](http://github.com/mpictor/StepClassLibrary/wiki/GSoC) to main GSoC page
 
 ## Project: STEP CAD file viewer
 
