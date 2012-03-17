@@ -1,5 +1,6 @@
+# Google Summer of Code
 
-# Google Summer of Code 2012
+We were turned down for 2012, but perhaps some of these ideas will be useful for a future GSoC after a refresh.
 
 * **[SCL Application to Google Summer of Code 2012](http://github.com/mpictor/StepClassLibrary/wiki/GSoCApplication)**
 
