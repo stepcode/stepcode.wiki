@@ -4,8 +4,6 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 
 * **[What is SCL?](http://github.com/mpictor/StepClassLibrary/wiki/What-is-SCL)**
 
-* **[Google Summer of Code 2012](http://github.com/mpictor/StepClassLibrary/wiki/Google)**
-
 * **[How to compile SCL](http://github.com/mpictor/StepClassLibrary/wiki/Compiling-SCL)**
 
 * **[Schema build status](http://github.com/mpictor/StepClassLibrary/wiki/Schema-build-matrix)**
@@ -29,6 +27,8 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 * [SCL updates in BRL-CAD](http://brlcad.svn.sourceforge.net/viewvc/brlcad/brlcad/trunk/src/other/step/?view=log)
 
 * [Sample files for testing](http://github.com/mpictor/StepClassLibrary/wiki/Sample-STEP-files)
+
+* [Ideas for future GSoC's](http://github.com/mpictor/StepClassLibrary/wiki/Google)
 
 ----
 
