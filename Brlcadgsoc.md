@@ -1,0 +1,1 @@
+BRL-CAD has several projects using SCL for the 2012 Google Summer of Code.   Go to www.brlcad.org to check them out.  
