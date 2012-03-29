@@ -10,6 +10,8 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 
 * **[Python](http://github.com/mpictor/StepClassLibrary/wiki/python-generator)**
 
+* **[BRL-CAD Google Summer of Code 2012 with SCL projects](http://github.com/mpictor/StepClassLibrary/wiki/brlcadgsoc)**
+
 * [Testing SCL](http://github.com/mpictor/StepClassLibrary/wiki/Testing-SCL)
 
 * Release objectives are listed in the [roadmap](http://github.com/mpictor/StepClassLibrary/wiki/Roadmap)
@@ -28,7 +30,7 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 
 * [Sample files for testing](http://github.com/mpictor/StepClassLibrary/wiki/Sample-STEP-files)
 
-* [Ideas for future GSoC's](http://github.com/mpictor/StepClassLibrary/wiki/GSoC)
+* [Project Ideas](http://github.com/mpictor/StepClassLibrary/wiki/GSoC)
 
 ----
 
