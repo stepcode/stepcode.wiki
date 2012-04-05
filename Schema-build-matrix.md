@@ -1,24 +1,25 @@
-## Created 2012-03-12
-### Current as of commit [ea7adb4d](http://github.com/mpictor/StepClassLibrary/commit/ea7adb4d1836b263222ee55415ff9e598df89b44) --
-<font color=grey>Commit Summary: Merge pull request #153 from mpictor/tp/new_unitary_schema<br>Author: Mark<br>Date: Thu, 8 Mar 2012 16:35:15 -0800</font>
+## Created 2012-04-05
+### Current as of commit [521f4427](http://github.com/mpictor/StepClassLibrary/commit/521f4427ea5a722c578c4302806029c0fdcef133) --
+<font color=grey>Commit Summary: Merge pull request #167 from mpictor/review/brlcad-man-dir<br>Author: Mark<br>Date: Wed, 4 Apr 2012 05:28:21 -0700</font>
 
 ----
 ### Summary
-<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.45464s</td><td><font color=green>PASS</font> in 93.2212s</td></tr>
-<tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 0.591237s</td><td><font color=green>PASS</font> in 7.13702s</td></tr>
-<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.837247s</td><td><font color=green>PASS</font> in 17.4353s</td></tr>
-<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 1.94129s</td><td><font color=green>PASS</font> in 62.6404s</td></tr>
-<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=green>PASS</font> in 1.16585s</td><td><font color=green>PASS</font> in 35.0152s</td></tr>
-<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 1.07412s</td><td><font color=green>PASS</font> in 24.2346s</td></tr>
-<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.03005s</td><td><font color=green>PASS</font> in 85.0316s</td></tr>
-<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.84035s</td><td><font color=green>PASS</font> in 105.028s</td></tr>
-<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 1.90821s</td><td><font color=green>PASS</font> in 63.6087s</td></tr>
-<tr><td><a href=#10303-219-AIM-long>10303-219-Aim-Long</a></td><td><font color=green>PASS</font> in 0.928076s</td><td><font color=green>PASS</font> in 17.3276s</td></tr>
-<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=green>PASS</font> in 5.3477s</td><td><font color=green>PASS</font> in 128.752s</td></tr>
-<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 0.744579s</td><td><font color=green>PASS</font> in 14.1833s</td></tr>
-<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font> in 0.96461s</td><td>----</td></tr>
-<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 1.15921s</td><td><font color=green>PASS</font> in 36.0534s</td></tr>
-<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.34636s</td><td><font color=green>PASS</font> in 39.8964s</td></tr>
+<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.52059s</td><td><font color=green>PASS</font> in 89.1943s</td></tr>
+<tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 0.619452s</td><td><font color=green>PASS</font> in 6.97902s</td></tr>
+<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.846455s</td><td><font color=green>PASS</font> in 17.0826s</td></tr>
+<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 1.91942s</td><td><font color=green>PASS</font> in 59.8307s</td></tr>
+<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=green>PASS</font> in 1.21749s</td><td><font color=green>PASS</font> in 33.9918s</td></tr>
+<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 1.12187s</td><td><font color=green>PASS</font> in 23.509s</td></tr>
+<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 2.87141s</td><td><font color=green>PASS</font> in 75.1753s</td></tr>
+<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.77888s</td><td><font color=green>PASS</font> in 111.695s</td></tr>
+<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 1.92639s</td><td><font color=green>PASS</font> in 57.5985s</td></tr>
+<tr><td><a href=#10303-219-AIM-long>10303-219-Aim-Long</a></td><td><font color=green>PASS</font> in 0.959239s</td><td><font color=green>PASS</font> in 16.9946s</td></tr>
+<tr><td><a href=#10303-238-aim-long>10303-238-Aim-Long</a></td><td><font color=green>PASS</font> in 1.14421s</td><td><font color=green>PASS</font> in 21.8554s</td></tr>
+<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=green>PASS</font> in 5.38036s</td><td><font color=green>PASS</font> in 125.091s</td></tr>
+<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 1.73597s</td><td><font color=green>PASS</font> in 13.1399s</td></tr>
+<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font> in 0.987589s</td><td>----</td></tr>
+<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 1.21476s</td><td><font color=green>PASS</font> in 35.5509s</td></tr>
+<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.43592s</td><td><font color=green>PASS</font> in 44.4467s</td></tr>
 </table>
 
 ----
@@ -44,7 +45,7 @@
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>28</td><td>warning: unused variable ‘next26’ [-Wunused-variable]</td></tr>
+<tr><td>29</td><td>warning: unused variable ‘next26’ [-Wunused-variable]</td></tr>
 </table></td></tr>
 </table>
 ----
@@ -78,7 +79,7 @@
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>26</td><td>warning: unused variable ‘next20’ [-Wunused-variable]</td></tr>
+<tr><td>27</td><td>warning: unused variable ‘next20’ [-Wunused-variable]</td></tr>
 </table></td></tr>
 </table>
 ----
@@ -93,7 +94,7 @@
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>25</td><td>warning: unused variable ‘next16’ [-Wunused-variable]</td></tr>
+<tr><td>26</td><td>warning: unused variable ‘next16’ [-Wunused-variable]</td></tr>
 </table></td></tr>
 </table>
 ----
@@ -110,7 +111,7 @@
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>26</td><td>warning: unused variable ‘next19’ [-Wunused-variable]</td></tr>
+<tr><td>27</td><td>warning: unused variable ‘next19’ [-Wunused-variable]</td></tr>
 </table></td></tr>
 </table>
 ----
@@ -180,6 +181,23 @@
 </table></td></tr>
 </table>
 ----
+<a name="wiki-10303-238-aim-long"></a>
+### Schema 10303-238-Aim-Long<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>11243</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
+<tr><td>12460</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
+<tr><td>12461</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
+<tr><td>12463</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
+<tr><td>12931</td><td>WARNING: Implicit do...</td></tr>
+</table></td></tr>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>27</td><td>warning: unused variable ‘next19’ [-Wunused-variable]</td></tr>
+</table></td></tr>
+</table>
+----
 <a name="wiki-210e3_wip_v1_41_mim_lf"></a>
 ### Schema 210E3_Wip_V1_41_Mim_Lf<table width=100%><tr><td>Code generation succeeded with at least 4 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -209,7 +227,7 @@
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>26</td><td>warning: unused variable ‘next19’ [-Wunused-variable]</td></tr>
+<tr><td>27</td><td>warning: unused variable ‘next19’ [-Wunused-variable]</td></tr>
 </table></td></tr>
 </table>
 ----
@@ -249,8 +267,8 @@
 <tr><td>26657</td><td>WARNING: Indexing upon a select (maths_value), with mixed base types (aggregates and non-aggregates) and/or different aggregation types.</td></tr>
 <tr><td>30487</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>30494</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>28252</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:660</td></tr>
-<tr><td>28281</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:660</td></tr>
+<tr><td>28252</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:674</td></tr>
+<tr><td>28281</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:674</td></tr>
 <tr><td>-</td><td><font color=red>-- maximum number of warnings printed --</font></td></tr>
 </table></td></tr>
 </table>
