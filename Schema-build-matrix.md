@@ -1,25 +1,27 @@
-## Created 2012-04-05
-### Current as of commit [521f4427](http://github.com/mpictor/StepClassLibrary/commit/521f4427ea5a722c578c4302806029c0fdcef133) --
-<font color=grey>Commit Summary: Merge pull request #167 from mpictor/review/brlcad-man-dir<br>Author: Mark<br>Date: Wed, 4 Apr 2012 05:28:21 -0700</font>
+## Created 2012-04-07
+### Current as of commit [767a01a8](http://github.com/mpictor/StepClassLibrary/commit/767a01a8f003d836c630d915b07cdaec886b297f) --
+<font color=grey>Commit Summary: Merge pull request #168 from mpictor/review/p21read_memleak_fixes<br>Author: Mark<br>Date: Sat, 7 Apr 2012 03:40:20 -0700</font>
 
 ----
 ### Summary
-<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.52059s</td><td><font color=green>PASS</font> in 89.1943s</td></tr>
-<tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 0.619452s</td><td><font color=green>PASS</font> in 6.97902s</td></tr>
-<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.846455s</td><td><font color=green>PASS</font> in 17.0826s</td></tr>
-<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 1.91942s</td><td><font color=green>PASS</font> in 59.8307s</td></tr>
-<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=green>PASS</font> in 1.21749s</td><td><font color=green>PASS</font> in 33.9918s</td></tr>
-<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 1.12187s</td><td><font color=green>PASS</font> in 23.509s</td></tr>
-<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 2.87141s</td><td><font color=green>PASS</font> in 75.1753s</td></tr>
-<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.77888s</td><td><font color=green>PASS</font> in 111.695s</td></tr>
-<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 1.92639s</td><td><font color=green>PASS</font> in 57.5985s</td></tr>
-<tr><td><a href=#10303-219-AIM-long>10303-219-Aim-Long</a></td><td><font color=green>PASS</font> in 0.959239s</td><td><font color=green>PASS</font> in 16.9946s</td></tr>
-<tr><td><a href=#10303-238-aim-long>10303-238-Aim-Long</a></td><td><font color=green>PASS</font> in 1.14421s</td><td><font color=green>PASS</font> in 21.8554s</td></tr>
-<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=green>PASS</font> in 5.38036s</td><td><font color=green>PASS</font> in 125.091s</td></tr>
-<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 1.73597s</td><td><font color=green>PASS</font> in 13.1399s</td></tr>
-<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font> in 0.987589s</td><td>----</td></tr>
-<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 1.21476s</td><td><font color=green>PASS</font> in 35.5509s</td></tr>
-<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.43592s</td><td><font color=green>PASS</font> in 44.4467s</td></tr>
+<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.5078s</td><td><font color=green>PASS</font> in 89.4056s</td></tr>
+<tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 0.589802s</td><td><font color=green>PASS</font> in 7.05305s</td></tr>
+<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.832344s</td><td><font color=green>PASS</font> in 16.1511s</td></tr>
+<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 1.92354s</td><td><font color=green>PASS</font> in 60.1153s</td></tr>
+<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=green>PASS</font> in 1.15996s</td><td><font color=green>PASS</font> in 33.8014s</td></tr>
+<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 1.09772s</td><td><font color=green>PASS</font> in 23.6225s</td></tr>
+<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 2.92177s</td><td><font color=green>PASS</font> in 81.9824s</td></tr>
+<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.76269s</td><td><font color=green>PASS</font> in 110.85s</td></tr>
+<tr><td><a href=#pdm_schema_12>Pdm_Schema_12</a></td><td><font color=green>PASS</font> in 0.761801s</td><td><font color=green>PASS</font> in 15.308s</td></tr>
+<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 1.90469s</td><td><font color=green>PASS</font> in 61.5087s</td></tr>
+<tr><td><a href=#10303-219-AIM-long>10303-219-Aim-Long</a></td><td><font color=green>PASS</font> in 1.06757s</td><td><font color=green>PASS</font> in 16.8708s</td></tr>
+<tr><td><a href=#10303-238-aim-long>10303-238-Aim-Long</a></td><td><font color=green>PASS</font> in 1.03864s</td><td><font color=green>PASS</font> in 21.7522s</td></tr>
+<tr><td><a href=#ap238-aim-long>Ap238-Aim-Long</a></td><td><font color=green>PASS</font> in 1.02588s</td><td><font color=green>PASS</font> in 21.7607s</td></tr>
+<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=green>PASS</font> in 5.33505s</td><td><font color=green>PASS</font> in 122.705s</td></tr>
+<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 0.870316s</td><td><font color=green>PASS</font> in 14.5449s</td></tr>
+<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font> in 1.04957s</td><td>----</td></tr>
+<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 1.18194s</td><td><font color=green>PASS</font> in 35.6558s</td></tr>
+<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.38494s</td><td><font color=green>PASS</font> in 44.5137s</td></tr>
 </table>
 
 ----
@@ -147,6 +149,23 @@
 </table></td></tr>
 </table>
 ----
+<a name="wiki-pdm_schema_12"></a>
+### Schema Pdm_Schema_12<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>2261</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
+<tr><td>2628</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
+<tr><td>2629</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
+<tr><td>2631</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
+<tr><td>2566</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
+</table></td></tr>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
+</table></td></tr>
+</table>
+----
 <a name="wiki-ap203e2_mim_lf"></a>
 ### Schema Ap203E2_Mim_Lf<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -190,6 +209,23 @@
 <tr><td>12461</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>12463</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
 <tr><td>12931</td><td>WARNING: Implicit do...</td></tr>
+</table></td></tr>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>27</td><td>warning: unused variable ‘next19’ [-Wunused-variable]</td></tr>
+</table></td></tr>
+</table>
+----
+<a name="wiki-ap238-aim-long"></a>
+### Schema Ap238-Aim-Long<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>11243</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
+<tr><td>12460</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
+<tr><td>12461</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
+<tr><td>12463</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
+<tr><td>12931</td><td>WARNING: Implicit downcast to uncertainty_measure_with_u...</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
