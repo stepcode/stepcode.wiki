@@ -46,7 +46,7 @@ SCL chose BSD to be compatible with BRL-CAD and to be most flexible for use in c
 
 **What is the URL for your Ideas page?**
 
-https://github.com/mpictor/StepClassLibrary/wiki/Google
+https://github.com/stepcode/stepcode/wiki/Google
 
 **What is the main development mailing list for your organization?**
 
