@@ -1,5 +1,5 @@
 ## Created 2012-04-08
-### Current as of commit [5af38fea](http://github.com/mpictor/StepClassLibrary/commit/5af38feaa7282d52a185f64b3c610a8a0cf98d6b) --
+### Current as of commit [5af38fea](http://github.com/stepcode/stepcode/commit/5af38feaa7282d52a185f64b3c610a8a0cf98d6b) --
 <font color=grey>Commit Summary: fix false-positive build errors reported on cdash<br>Author: Mark Pictor<br>Date: Fri, 6 Apr 2012 19:15:02 -0400</font>
 
 ----
