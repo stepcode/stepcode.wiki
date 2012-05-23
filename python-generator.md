@@ -4,7 +4,7 @@ This wiki page gives a few hints to get started with the SCL python generator, t
 
 - post to the SCL mailing list <http://groups.google.com/group/scl-dev>
 
-- open a new issue on the SCL issue tracker <https://github.com/mpictor/StepClassLibrary/issues>. Don't forget to attach the `python generator` orange flag to the new issue.
+- open a new issue on the SCL issue tracker <https://github.com/stepcode/stepcode/issues>. Don't forget to attach the `python generator` orange flag to the new issue.
  
 - you can also email <tpaviot@gmail.com>.
 
