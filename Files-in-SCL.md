@@ -33,7 +33,7 @@ are included in the data directory.
 - src/
  - Source code files for the C++ libraries included in this release.
 
-- src/cl*: Directories containing the source code for the C++ libraries in the STEP Class Library.  These libraries are documented in the [VTS Design document](https://github.com/mpictor/StepClassLibrary/blob/master/doc/VTS_-_Reusable_Software_Component_Design_-_morris91.ps) (see DOCUMENTATION in README.scl). They are as follows:
+- src/cl*: Directories containing the source code for the C++ libraries in the STEP Class Library.  These libraries are documented in the [VTS Design document](https://github.com/stepcode/stepcode/blob/master/doc/VTS_-_Reusable_Software_Component_Design_-_morris91.pdf) (see DOCUMENTATION in README.scl). They are as follows:
   - src/clutils	
      -  utilities needed by the other libraries.
   - src/clstepcore	
@@ -87,4 +87,4 @@ are included in the data directory.
 ## Data
 - data/
  - Directory containing various EXPRESS schemas.  Also contains data for some of the examples. 
- - See also: [data/README](http://github.com/mpictor/StepClassLibrary/blob/master/data/README)
+ - See also: [data/README](http://github.com/stepcode/stepcode/blob/master/data/README)
