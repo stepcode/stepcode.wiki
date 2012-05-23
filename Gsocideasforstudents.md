@@ -1,5 +1,5 @@
 # Possible student projects for GSoC 2013+
-[back](http://github.com/mpictor/StepClassLibrary/wiki/GSoC) to main GSoC page
+[back](http://github.com/stepcode/stepcode/wiki/GSoC) to main GSoC page
 
 **Note to any students who find this page: unfortunately, we are _not_ part of GSoC 2012.**
 
