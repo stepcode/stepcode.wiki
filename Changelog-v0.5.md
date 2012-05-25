@@ -1,4 +1,4 @@
-Commits [between 0.4 and 0.5](https://github.com/stepcode/stepcode/compare/v0.4...v0.5) (broken link until the v0.5 tag is created)
+Commits [between 0.4 and 0.5](http://github.com/stepcode/stepcode/compare/v0.4...v0.5) (broken link until the v0.5 tag is created)
 
 Closed issues [for 0.5](http://github.com/stepcode/stepcode/issues?state=closed&milestone=5)
 

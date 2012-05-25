@@ -43,6 +43,6 @@ Expressions are not `type'd properly: although an expression's type can be deriv
 
 ## NOTE
 
-Documentation mentioned below can mostly be found in the repo under [doc/](https://github.com/stepcode/stepcode/tree/master/doc). Documents that aren't in doc/ and can be found on the internet should be added. For example, http://www.mel.nist.gov/msidlibrary/doc/clark92c.ps
+Documentation mentioned below can mostly be found in the repo under [doc/](http://github.com/stepcode/stepcode/tree/master/doc). Documents that aren't in doc/ and can be found on the internet should be added. For example, http://www.mel.nist.gov/msidlibrary/doc/clark92c.ps
 
 All NISTIR documents may be obtained through the National Technical Information Service (NTIS), Springfield VA 22161, USA.  Postscript files may be obtained from the STEP Class Library web page (http://www.nist.gov/scl), the Manufacturing Systems Integration Division publications page (http://www.mel.nist.gov/msidlibrary/pubs.htm) or by anonymous ftp from ftp.cme.nist.gov (see pub/subject/sc4/national/usa/nist/docs/readme.txt to determine the appropriate file to download). 

@@ -15,7 +15,7 @@
 ### AP214
 **CAX-IF**
 
-* [AS1-OC-214](https://github.com/stepcode/stepcode/blob/master/data/ap214e3/as1-oc-214.stp)
+* [AS1-OC-214](http://github.com/stepcode/stepcode/blob/master/data/ap214e3/as1-oc-214.stp)
   *  As of 5 Sept 2011, p21read succeeds with 0 errors, 0 warnings
 * DM1-ID-214, SG1-C5-214
   *  As of 8 Sept 2011, p21read succeeds with 0 errors, 0 warnings

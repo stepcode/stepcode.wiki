@@ -1,6 +1,6 @@
-Commits [between 0.3 and 0.4](https://github.com/stepcode/stepcode/compare/v0.3...v0.4)
+Commits [between 0.3 and 0.4](http://github.com/stepcode/stepcode/compare/v0.3...v0.4)
 
-Closed issues [for 0.4](https://github.com/stepcode/stepcode/issues?milestone=4)
+Closed issues [for 0.4](http://github.com/stepcode/stepcode/issues?milestone=4)
 
 ### Highlights:
 * Improve p21read performance by ~30%

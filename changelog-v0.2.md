@@ -1,6 +1,6 @@
-Commits [between 0.1 and 0.2](https://github.com/stepcode/stepcode/compare/v0.1...v0.2)
+Commits [between 0.1 and 0.2](http://github.com/stepcode/stepcode/compare/v0.1...v0.2)
 
-Closed issues [for 0.2](https://github.com/stepcode/stepcode/issues?milestone=2&state=closed)
+Closed issues [for 0.2](http://github.com/stepcode/stepcode/issues?milestone=2&state=closed)
 
 ### Highlights:
 * Retrieve aggregate type from the underlying type (issue #4)

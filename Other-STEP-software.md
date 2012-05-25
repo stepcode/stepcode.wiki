@@ -36,7 +36,7 @@
 
 [Scripting Applications for STEP Part 21 files](http://www.kshell.com/pages/scripting/index.html) - uses Prolog
 
-https://github.com/mvaerle/python-ifc
+http://github.com/mvaerle/python-ifc
 
 http://www.ifcgears.com/extender.php
 

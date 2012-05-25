@@ -11,17 +11,17 @@
 Reference Metamodel For The EXPRESS Information Modeling Language: [PDF](http://www.omg.org/spec/EXPRESS/1.0/PDF) and [web page](http://www.omg.org/spec/EXPRESS/1.0/)
 ### Text files in the root dir
 
-[README](https://github.com/stepcode/stepcode/blob/master/README)
+[README](http://github.com/stepcode/stepcode/blob/master/README)
 
-[TODO](https://github.com/stepcode/stepcode/blob/master/TODO)
+[TODO](http://github.com/stepcode/stepcode/blob/master/TODO)
 
-[AUTHORS](https://github.com/stepcode/stepcode/blob/master/AUTHORS)
+[AUTHORS](http://github.com/stepcode/stepcode/blob/master/AUTHORS)
 
-[ChangeLog](https://github.com/stepcode/stepcode/blob/master/ChangeLog)
+[ChangeLog](http://github.com/stepcode/stepcode/blob/master/ChangeLog)
 
-[INSTALL](https://github.com/stepcode/stepcode/blob/master/INSTALL)
+[INSTALL](http://github.com/stepcode/stepcode/blob/master/INSTALL)
 
-[NEWS](https://github.com/stepcode/stepcode/blob/master/NEWS)
+[NEWS](http://github.com/stepcode/stepcode/blob/master/NEWS)
 
 ## PDF/PS documentation from NIST
 * contents of scl/doc:
@@ -36,7 +36,7 @@ Reference Metamodel For The EXPRESS Information Modeling Language: [PDF](http://
       *     [Fed-X The NIST EXPRESS Translator clark90g.ps](http://github.com/stepcode/stepcode/blob/master/doc/Fed-X_The_NIST_EXPRESS_Translator_clark90g.ps) - **outdated** - appears to be an early version of the _Working Form_ document above. References the N14 draft.
   *  Class Libraries
       *     [Reusable Software Component Design - morris91.ps](http://github.com/stepcode/stepcode/blob/master/doc/VTS_-_Reusable_Software_Component_Design_-_morris91.ps) - talks about the class libraries (src/cl*), as well as Data Probe.
-      *     [sclnotes.ps](https://github.com/stepcode/stepcode/blob/master/doc/sclnotes.ps) - notes on the data structures used in the class libraries
+      *     [sclnotes.ps](http://github.com/stepcode/stepcode/blob/master/doc/sclnotes.ps) - notes on the data structures used in the class libraries
   *  General
       *     [Design of SCL - sauder95.ps](http://github.com/stepcode/stepcode/blob/master/doc/Design_of_SCL_-_sauder95.ps)
   *  Uncategorized
@@ -57,23 +57,23 @@ Reference Metamodel For The EXPRESS Information Modeling Language: [PDF](http://
   * Other languages?
 
 ### text files included in the repo
-[src/express/README](https://github.com/stepcode/stepcode/blob/master/src/express/README)
+[src/express/README](http://github.com/stepcode/stepcode/blob/master/src/express/README)
 
-[src/cleditor/README](https://github.com/stepcode/stepcode/blob/master/src/cleditor/README)
+[src/cleditor/README](http://github.com/stepcode/stepcode/blob/master/src/cleditor/README)
 
-[src/test/README](https://github.com/stepcode/stepcode/blob/master/src/test/README)
+[src/test/README](http://github.com/stepcode/stepcode/blob/master/src/test/README)
 
-[src/exppp/README](https://github.com/stepcode/stepcode/blob/master/src/exppp/README)
+[src/exppp/README](http://github.com/stepcode/stepcode/blob/master/src/exppp/README)
 
-[src/clstepcore/README](https://github.com/stepcode/stepcode/blob/master/src/clstepcore/README)
+[src/clstepcore/README](http://github.com/stepcode/stepcode/blob/master/src/clstepcore/README)
 
-[src/clutils/README](https://github.com/stepcode/stepcode/blob/master/src/clutils/README)
+[src/clutils/README](http://github.com/stepcode/stepcode/blob/master/src/clutils/README)
 
-[data/ap203/README](https://github.com/stepcode/stepcode/blob/master/data/ap203/README)
+[data/ap203/README](http://github.com/stepcode/stepcode/blob/master/data/ap203/README)
 
-[src/clstepcore/dict-pic.txt](https://github.com/stepcode/stepcode/blob/master/src/clstepcore/dict-pic.txt)
+[src/clstepcore/dict-pic.txt](http://github.com/stepcode/stepcode/blob/master/src/clstepcore/dict-pic.txt)
 
-[src/clstepcore/notes.txt](https://github.com/stepcode/stepcode/blob/master/src/clstepcore/notes.txt)
+[src/clstepcore/notes.txt](http://github.com/stepcode/stepcode/blob/master/src/clstepcore/notes.txt)
 
 ### original man pages, reformatted for the wiki
 [dataprobe.1](dataprobe.1)
