@@ -1,5 +1,5 @@
 ## Sat Oct 15 21:40:34 EDT 2011
-### Current as of commit [e944d1e4b5086e2aced6bc86502087a6d6d0b81c](http://github.com/mpictor/StepClassLibrary/commit/e944d1e4b5086e2aced6bc86502087a6d6d0b81c)
+### Current as of commit [e944d1e4b5086e2aced6bc86502087a6d6d0b81c](http://github.com/stepcode/stepcode/commit/e944d1e4b5086e2aced6bc86502087a6d6d0b81c)
 <table border=1>
 <tr><th>Key</th></tr><tr><td><table width=100%>
 <tr><th>Item</th><th>Description</th></tr>

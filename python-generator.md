@@ -22,7 +22,7 @@ ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI
 # 3. How to get it
 The python generator is still in a development stage, and has not been merged into the master branch yet. It is available in a development branch named tp/python-generator-dev.
 Let's assume you have cloned the SCL git repository with:
-`$ git clone git://github.com/mpictor/StepClassLibrary.git`
+`$ git clone git://github.com/stepcode/stepcode.git`
 
 Then switch to the tp/python-generator-stage2 branch with:
 <pre>
@@ -69,7 +69,7 @@ You can check fedex_python by just running:
 <pre>
 $ ./fedex_python -v
 Build info for ./fedex_python: git commit id v0.4-119-g075f67c, built at 23:38:08 on Jan  8 2012
-http://github.com/mpictor/StepClassLibrary
+http://github.com/stepcode/stepcode
 </pre>
 
 ## 4.2. Install the SCL python package
