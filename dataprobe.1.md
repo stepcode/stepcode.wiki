@@ -10,7 +10,7 @@ Data Probe - STEP editing tool
 ## DESCRIPTION
 
 
-The Validation Testing System (VTS) Data Probe software is a program for browsing and editing data corresponding to a conceptual model described using the language Express.  A separate program (fedex_plus) reads in a schema and generates source code to represent the schema in C++.  This code is linked with the libraries in the STEP Class Library to create a schema specific editor.  The editor is X Windows based and uses the ~InterViews Toolkit from Stanford. 
+The Validation Testing System (VTS) Data Probe software is a program for browsing and editing data corresponding to a conceptual model described using the language Express.  A separate program (fedex_plus) reads in a schema and generates source code to represent the schema in C++.  This code is linked with the libraries in STEPcode to create a schema specific editor.  The editor is X Windows based and uses the ~InterViews Toolkit from Stanford. 
 
 
 
@@ -805,6 +805,6 @@ NISTIR 5141, National Institute of Standards and Technology, March 1993.
 ## NOTE
 
 
-The source code for the Data Probe was designed with reusability in mind.  The code uses the STEP Class Library (developed at NIST) and the ~InterViews Toolkit (from Stanford).  The STEP Class Library is divided into four libraries: Stepcore & Editor, Utilities, General User Interface, and Probe.  Dependencies between these modules has been minimized so that the executable program, the Data Probe, can be easily reconfigured to support different conceptual schemas. 
+The source code for the Data Probe was designed with reusability in mind.  The code uses STEPcode (developed at NIST) and the ~InterViews Toolkit (from Stanford).   STEPcode is divided into four libraries: Stepcore & Editor, Utilities, General User Interface, and Probe.  Dependencies between these modules has been minimized so that the executable program, the Data Probe, can be easily reconfigured to support different conceptual schemas. 
 
 All NISTIR documents may be obtained through the National Technical Information Service (NTIS), Springfield VA 22161, USA.  Postscript files may be obtained through anonymous ftp from ftp.cme.nist.gov (see pub/step/nptdocs/readme.txt to determine the appropriate file to download). 
