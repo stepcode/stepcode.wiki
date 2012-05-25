@@ -1,11 +1,14 @@
-# What is SCL?
+# What is STEPcode?
 
 ## Brief History
+
+In April/May 2012, STEP Class Library was renamed to STEPcode. This was done because the old name wasn't accurate - the class libraries are only a fraction of the software.
+
 The STEP Class Library (SCL) originated at the National Institute of Standards and Technology, or NIST. NIST started working with STEP in the 80's and continued until the late 90's. Some components of SCL were originally written in Lisp and then re-written in mixed C and C++ in the early 90's. The rest of SCL was written in C++ to begin with.
 
-## What is _in_ SCL?
+## What is _in_ STEPcode?
 
-SCL includes the class libraries, some of the most widely used EXPRESS schemas, some tools to work with EXPRESS, and support libraries for those tools. Two of the tools can create schema-specific libraries that are used with the class libraries. There are also some test files and programs.
+STEPcode (SC) includes the class libraries, some of the most widely used EXPRESS schemas, some tools to work with EXPRESS, and support libraries for those tools. Two of the tools can create schema-specific libraries that are used with the class libraries. There are also some test files and programs.
 
 ### Schema-specific libraries
 The schema-specific libraries handle specialized data structures described in the schema, allowing bi-directional translation between an in-memory representation of the data and one suitable for serialization. The in-memory representation stores the data in SDAI objects (below).
