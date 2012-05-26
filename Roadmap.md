@@ -1,11 +1,11 @@
 Roadmap for SCL
 ### Upcoming milestones
-* v0.6 [[milestone](http://github.com/stepcode/stepcode/issues?milestone=6)] [[changelog](http://github.com/stepcode/stepcode/wiki/changelog-v0.6)]: 
+* v0.7 [[milestone](http://github.com/stepcode/stepcode/issues?milestone=7)] [[changelog](http://github.com/stepcode/stepcode/wiki/changelog-v0.7)]: 
  - Merge with BRL-CAD tree
  - Testing framework with files for p21read
- - Improve p21read performance
- - Further develop python generator
+ - Improve p21read performance / lazy loading
  - Get AP209 to parse and compile
+ - make p21read work with all files we have (or remove those files)
  - Support requirements of other projects like OpenCascade and IfcOpenShell
 
 * future
@@ -48,3 +48,11 @@ Roadmap for SCL
  - **done** fix p21read segfault on OSX
  - **done** get SCL to build with MSVC
  - *pushed to v0.6* merge BRL-CAD changes, including re2c and lemon
+
+* v0.6 [[milestone](http://github.com/stepcode/stepcode/issues?milestone=6)] [[changelog](http://github.com/stepcode/stepcode/wiki/changelog-v0.6)]: 
+ - Further develop python generator
+ - Rename to STEPcode
+ - Memory manager
+ - runtime bounds for aggregates
+ - MSVC fixes
+ - CMake improvements
