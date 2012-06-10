@@ -2,18 +2,11 @@
 fedex_plus - EXPRESS compiler and translater 
 
 ## SYNOPSIS
-fedex_plus [ options ] [ express-file ] 
+fedex_plus [ options ] [ express-file ]
 <pre>
-
- Command Arguments: 
-
- 
-     options - see OPTIONS below 
-
- 
-     express-file - the name of an EXPRESS file 
-
- </pre>
+options - see OPTIONS below 
+express-file - the name of an EXPRESS file 
+</pre>
 
 
 ## DESCRIPTION
