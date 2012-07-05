@@ -1,27 +1,29 @@
-## Created 2012-04-08
-### Current as of commit [5af38fea](http://github.com/stepcode/stepcode/commit/5af38feaa7282d52a185f64b3c610a8a0cf98d6b) --
-<font color=grey>Commit Summary: fix false-positive build errors reported on cdash<br>Author: Mark Pictor<br>Date: Fri, 6 Apr 2012 19:15:02 -0400</font>
+## Created 2012-07-04
+### Current as of commit [86ec3737](http://github.com/mpictor/StepClassLibrary/commit/86ec373711c385c0a851def9cdb13dc568a8beb3) --
+<font color=grey>Commit Summary: Fixed segfault produced by alias_type_test.exp and cd209 schema.<br>Author: davyw<br>Date: Wed, 4 Jul 2012 22:15:50 +0200</font>
 
 ----
 ### Summary
-<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.56383s</td><td><font color=green>PASS</font> in 89.3605s</td></tr>
-<tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 0.628302s</td><td><font color=green>PASS</font> in 7.05434s</td></tr>
-<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.891641s</td><td><font color=green>PASS</font> in 17.9353s</td></tr>
-<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 1.81769s</td><td><font color=green>PASS</font> in 63.4391s</td></tr>
-<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=green>PASS</font> in 3.23866s</td><td><font color=green>PASS</font> in 35.4298s</td></tr>
-<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 1.14216s</td><td><font color=green>PASS</font> in 24.2731s</td></tr>
-<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 2.94032s</td><td><font color=green>PASS</font> in 77.8728s</td></tr>
-<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.8943s</td><td><font color=green>PASS</font> in 112.717s</td></tr>
-<tr><td><a href=#pdm_schema_12>Pdm_Schema_12</a></td><td><font color=green>PASS</font> in 0.874616s</td><td><font color=green>PASS</font> in 15.5627s</td></tr>
-<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 1.96557s</td><td><font color=green>PASS</font> in 61.7441s</td></tr>
-<tr><td><a href=#10303-219-AIM-long>10303-219-Aim-Long</a></td><td><font color=green>PASS</font> in 0.95211s</td><td><font color=green>PASS</font> in 17.3685s</td></tr>
-<tr><td><a href=#10303-238-aim-long>10303-238-Aim-Long</a></td><td><font color=green>PASS</font> in 1.1066s</td><td><font color=green>PASS</font> in 22.2075s</td></tr>
-<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=green>PASS</font> in 5.44234s</td><td><font color=green>PASS</font> in 119.643s</td></tr>
-<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 1.07621s</td><td><font color=green>PASS</font> in 14.2448s</td></tr>
-<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=red>FAIL</font> in 1.22074s</td><td>----</td></tr>
-<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 1.25236s</td><td><font color=green>PASS</font> in 36.2727s</td></tr>
-<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.38186s</td><td><font color=green>PASS</font> in 44.3329s</td></tr>
-<tr><td><a href=#array_bounds_expr>Array_Bounds_Expr</a></td><td><font color=green>PASS</font> in 0.546513s</td><td><font color=green>PASS</font> in 0.752422s</td></tr>
+<table width=100%><tr><th>Schema</th><th>Generate</th><th>Build</th></tr><tr><td><a href=#ap239_arm_lf>Ap239_Arm_Lf</a></td><td><font color=green>PASS</font> in 3.54895s</td><td><font color=green>PASS</font> in 100.074s</td></tr>
+<tr><td><a href=#15926-0002-lifecycle_integration>15926-0002-Lifecycle_Integration</a></td><td><font color=green>PASS</font> in 1.38656s</td><td><font color=green>PASS</font> in 7.75633s</td></tr>
+<tr><td><a href=#ap227>Ap227</a></td><td><font color=green>PASS</font> in 0.94947s</td><td><font color=green>PASS</font> in 18.9657s</td></tr>
+<tr><td><a href=#AP214E3_2010>Ap214E3_2010</a></td><td><font color=green>PASS</font> in 2.03353s</td><td><font color=green>PASS</font> in 66.8265s</td></tr>
+<tr><td><a href=#AP235_TC_engineering_properties_schema_20110222>Ap235_Tc_Engineering_Properties_Schema_20110222</a></td><td><font color=green>PASS</font> in 1.26777s</td><td><font color=green>PASS</font> in 35.7318s</td></tr>
+<tr><td><a href=#AP240_aim_lf>Ap240_Aim_Lf</a></td><td><font color=green>PASS</font> in 1.15841s</td><td><font color=green>PASS</font> in 24.7157s</td></tr>
+<tr><td><a href=#ap210e2_v1_40_mim_lf>Ap210E2_V1_40_Mim_Lf</a></td><td><font color=green>PASS</font> in 3.0377s</td><td><font color=green>PASS</font> in 90.063s</td></tr>
+<tr><td><a href=#242_n2813_mim_lf>242_N2813_Mim_Lf</a></td><td><font color=green>PASS</font> in 4.16233s</td><td><font color=green>PASS</font> in 122.541s</td></tr>
+<tr><td><a href=#pdm_schema_12>Pdm_Schema_12</a></td><td><font color=green>PASS</font> in 1.99752s</td><td><font color=green>PASS</font> in 16.88s</td></tr>
+<tr><td><a href=#ap203e2_mim_lf>Ap203E2_Mim_Lf</a></td><td><font color=green>PASS</font> in 2.13313s</td><td><font color=green>PASS</font> in 68.3573s</td></tr>
+<tr><td><a href=#10303-219-AIM-long>10303-219-Aim-Long</a></td><td><font color=green>PASS</font> in 1.04368s</td><td><font color=green>PASS</font> in 18.9099s</td></tr>
+<tr><td><a href=#ap238-aim-long>Ap238-Aim-Long</a></td><td><font color=green>PASS</font> in 1.10733s</td><td><font color=green>PASS</font> in 23.8276s</td></tr>
+<tr><td><a href=#210e3_wip_v1_41_mim_lf>210E3_Wip_V1_41_Mim_Lf</a></td><td><font color=green>PASS</font> in 4.61172s</td><td><font color=green>PASS</font> in 134.876s</td></tr>
+<tr><td><a href=#203wseds>203Wseds</a></td><td><font color=green>PASS</font> in 3.02656s</td><td><font color=green>PASS</font> in 15.5499s</td></tr>
+<tr><td><a href=#ap203>Ap203</a></td><td><font color=green>PASS</font> in 0.86084s</td><td><font color=green>PASS</font> in 15.715s</td></tr>
+<tr><td><a href=#part409cdts_wg3n2617mim_lf>Part409Cdts_Wg3N2617Mim_Lf</a></td><td><font color=green>PASS</font> in 2.87748s</td><td><font color=green>PASS</font> in 110.759s</td></tr>
+<tr><td><a href=#IFC2X3_TC1>Ifc2X3_Tc1</a></td><td><font color=green>PASS</font> in 1.34511s</td><td><font color=green>PASS</font> in 38.8255s</td></tr>
+<tr><td><a href=#IFC2X4_RC3>Ifc2X4_Rc3</a></td><td><font color=green>PASS</font> in 1.44953s</td><td><font color=green>PASS</font> in 48.7378s</td></tr>
+<tr><td><a href=#select_segfault_210e3>Select_Segfault_210E3</a></td><td><font color=green>PASS</font> in 0.688641s</td><td><font color=green>PASS</font> in 5.02617s</td></tr>
+<tr><td><a href=#array_bounds_expr>Array_Bounds_Expr</a></td><td><font color=green>PASS</font> in 0.558958s</td><td><font color=green>PASS</font> in 0.832503s</td></tr>
 </table>
 
 ----
@@ -30,10 +32,10 @@
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
 <tr><td>2731</td><td>WARNING: Implicit downcast to geometric_coordinate_space.</td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date...</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: ambiguous attribute "assigned_resource" from underlying type "resource_as_realized_assignment".</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: ambiguous attribute "assigned_resource" from underlying type "resource_item_assignment".</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: ambiguous attribute "related_version" from underlying type "requirement_version_relationship".</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE date_or_date_time_item: amb...</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -55,11 +57,11 @@
 ### Schema Ap227<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE classification_item: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE csg_primitive: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE csg_primitive: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE csg_primitive: </td></tr>
-<tr><td>????</td><td>WARNING: in SELECT TYPE plant_spatial_configuration_document_item: </td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE classification_item: ambiguous attribute "frame_of_reference" from underlying type "product".</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE csg_primitive: ambiguous attribute "position" from underlying type "torus".</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE csg_primitive: ambiguous attribute "position" from underlying type "right_circular_cone".</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE csg_primitive: ambiguous attribute "position" from underlying type "right_circular_cylinder".</td></tr>
+<tr><td>????</td><td>WARNING: in SELECT TYPE plant_spatial_configuration_document_item: ambiguous attribute "frame_of_reference" from underlying type "product".</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -200,15 +202,15 @@
 </table></td></tr>
 </table>
 ----
-<a name="wiki-10303-238-aim-long"></a>
-### Schema 10303-238-Aim-Long<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
+<a name="wiki-ap238-aim-long"></a>
+### Schema Ap238-Aim-Long<table width=100%><tr><td>Code generation succeeded with at least 5 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
 <tr><td>11243</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
 <tr><td>12460</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
 <tr><td>12461</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
 <tr><td>12463</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
-<tr><td>12931</td><td>WARNING: Implicit do...</td></tr>
+<tr><td>12931</td><td>WARNING: Implicit downcast to uncertainty_measure_with_u...</td></tr>
 </table></td></tr>
 <tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
@@ -250,42 +252,34 @@
 </table></td></tr>
 </table>
 ----
-<a name="wiki-part409cdts_wg3n2617mim_lf"></a>
-### Schema Part409Cdts_Wg3N2617Mim_Lf<table width=100%><tr><td>Code generation failed with 23 warnings and 9 errors <br>
+<a name="wiki-ap203"></a>
+### Schema Ap203<table width=100%><tr><td>Code generation succeeded with at least 6 warnings (ctest truncated output)<br>
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
-<tr><td>21355</td><td>ERROR: Reference to undefined attribute single.</td></tr>
-<tr><td>21362</td><td>ERROR: Reference to undefined attribute line.</td></tr>
-<tr><td>21369</td><td>ERROR: Reference to undefined attribute quadrilateral.</td></tr>
-<tr><td>21376</td><td>ERROR: Reference to undefined attribute triangle.</td></tr>
-<tr><td>21386</td><td>ERROR: Reference to undefined attribute polygon.</td></tr>
-<tr><td>21393</td><td>ERROR: Reference to undefined attribute hexahedron.</td></tr>
-<tr><td>21400</td><td>ERROR: Reference to undefined attribute wedge.</td></tr>
-<tr><td>21407</td><td>ERROR: Reference to undefined attribute tetrahedron.</td></tr>
-<tr><td>21417</td><td>ERROR: Reference to undefined attribute pyramid.</td></tr>
+<tr><td>3824</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
+<tr><td>4885</td><td>WARNING: Possibly ambiguous implicit downcast (oriented_path?).</td></tr>
+<tr><td>4886</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
+<tr><td>4888</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
+<tr><td>4363</td><td>WARNING: Implicit downcast to point_on_curve.</td></tr>
+<tr><td>4786</td><td>WARNING: Possibly ambiguous implicit downcast (ori...</td></tr>
+</table></td></tr>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>27</td><td>warning: unused variable ‘next19’ [-Wunused-variable]</td></tr>
+</table></td></tr>
+</table>
+----
+<a name="wiki-part409cdts_wg3n2617mim_lf"></a>
+### Schema Part409Cdts_Wg3N2617Mim_Lf<table width=100%><tr><td>Code generation succeeded with at least 4 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
 <tr><td>16846</td><td>WARNING: Possibly ambiguous implicit downcast (defined_symbol?).</td></tr>
 <tr><td>16838</td><td>WARNING: Possibly ambiguous implicit downcast (defined_symbol?).</td></tr>
 <tr><td>16830</td><td>WARNING: Possibly ambiguous implicit downcast (defined_symbol?).</td></tr>
 <tr><td>19957</td><td>WARNING: Implicit downcast to externally_defined_item.</td></tr>
-<tr><td>27637</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>27639</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
-<tr><td>27158</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>27158</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>27165</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
-<tr><td>15784</td><td>WARNING: Possibly ambiguous implicit downcast (defined_symbol?).</td></tr>
-<tr><td>22704</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
-<tr><td>22705</td><td>WARNING: Possibly ambiguous implicit downcast (direction?).</td></tr>
-<tr><td>19971</td><td>WARNING: Implicit downcast to externally_defined_item.</td></tr>
-<tr><td>26611</td><td>WARNING: Indexing upon a select (maths_value), with mixed base types (aggregates and non-aggregates) and/or different aggregation types.</td></tr>
-<tr><td>26629</td><td>WARNING: Indexing upon a select (maths_value), with mixed base types (aggregates and non-aggregates) and/or different aggregation types.</td></tr>
-<tr><td>26648</td><td>WARNING: Indexing upon a select (maths_value), with mixed base types (aggregates and non-aggregates) and/or different aggregation types.</td></tr>
-<tr><td>26657</td><td>WARNING: Indexing upon a select (maths_value), with mixed base types (aggregates and non-aggregates) and/or different aggregation types.</td></tr>
-<tr><td>30487</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>30494</td><td>WARNING: Possibly ambiguous implicit downcast (vector?).</td></tr>
-<tr><td>28252</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:681</td></tr>
-<tr><td>28281</td><td>WARNING: Unsupported language feature (indexing on a BINARY) at /opt/step/test-scl/src/express/expr.c:681</td></tr>
-<tr><td>-</td><td><font color=red>-- maximum number of warnings printed --</font></td></tr>
 </table></td></tr>
+<tr><td>Code compilation succeeded with at least 0 warnings (ctest truncated output)</td></tr>
 </table>
 ----
 <a name="wiki-IFC2X3_TC1"></a>
@@ -320,6 +314,15 @@
 <table border=1 width=100%>
 <tr><th>Line</th><th>Text</th></tr>
 <tr><td>49</td><td>warning: type qualifiers ignored on function return type [-Wignored-qualifiers]</td></tr>
+</table></td></tr>
+</table>
+----
+<a name="wiki-select_segfault_210e3"></a>
+### Schema Select_Segfault_210E3<table width=100%><tr><td>Code generation succeeded with at least 0 warnings (ctest truncated output)</td></tr>
+<tr><td>Code compilation succeeded with at least 1 warnings (ctest truncated output)<br>
+<table border=1 width=100%>
+<tr><th>Line</th><th>Text</th></tr>
+<tr><td>49</td><td>warning: ...</td></tr>
 </table></td></tr>
 </table>
 ----
