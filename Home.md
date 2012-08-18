@@ -1,3 +1,6 @@
+### New site: [STEPcode.org](http://stepcode.org)
+* Please help move information from this wiki to the stepcode.org wiki
+
 The **developers mailing list** is [scl-dev](http://groups.google.com/group/scl-dev) on groups.google.com. To discourage spam, messages from new users are moderated.
 
 The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the history of SCL, as well as useful documentation.
