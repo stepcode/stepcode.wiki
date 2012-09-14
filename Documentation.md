@@ -1,3 +1,5 @@
+## Please see http://stepcode.org for up-to-date information
+
 ### Doxygen
 * [v0.2](http://mpictor.github.com/scl/0.2/doc.StepClassLibrary/doxygen-html/index.html)
 * [v0.5](http://mpictor.github.com/scl/0.5/doc.StepClassLibrary/doxygen-html/index.html)
