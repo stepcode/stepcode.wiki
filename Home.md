@@ -21,7 +21,7 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 
 * [SCL adoption in IfcOpenShell](http://github.com/stepcode/stepcode/wiki/SCL-adoption-in-IfcOpenShell)
 
-* [Project Ideas](http://stepcode.org/mw/index.php/List_of_projects) and [tasks](http://stepcode.org/mw/index.php/List_of_tasks) (were [here](http://github.com/stepcode/stepcode/wiki/GSoC), [here](http://github.com/stepcode/stepcode/wiki/ToDo), and [here](http://github.com/stepcode/stepcode/wiki/someday)
+* [Project Ideas](http://stepcode.org/mw/index.php/List_of_projects) and [tasks](http://stepcode.org/mw/index.php/List_of_tasks) (were [here](http://github.com/stepcode/stepcode/wiki/GSoC), [here](http://github.com/stepcode/stepcode/wiki/ToDo), and [here](http://github.com/stepcode/stepcode/wiki/someday))
 
 * An explanation of the various [files and directories](http://stepcode.org/mw/index.php/Files_and_directories) in SCL? (was [here](http://github.com/stepcode/stepcode/wiki/Files-in-SCL))
 
