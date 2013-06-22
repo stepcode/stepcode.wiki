@@ -1,20 +1,14 @@
 Roadmap for SCL
 ### Upcoming milestones
-* v0.7 [[milestone](http://github.com/stepcode/stepcode/issues?milestone=7)] [[changelog](http://github.com/stepcode/stepcode/wiki/changelog-v0.7)]: 
- - __&#x2610;__ Merge with BRL-CAD tree
- - __&#x2610;__ Testing framework with files for p21read
- - __&#x2610;__ Improve p21read performance / lazy loading
- - __&#x2611;__ Get AP209 to parse and compile
- - __&#x2610;__ make p21read work with all files we have (or remove those files)
- - __&#x2610;__ Support requirements of other projects like OpenCascade, IfcOpenShell, SCView
 
 * future
- - create documentation explaining how to use SCL from C++, python, etc
- - investigate fedex_plus warnings on popular schemas
- - integrate express engine, step toybox tools into test regimen?
- - find more valid exchange files for testing
- - more cleanup
- - create tool to aid in debugging of schema problems?
+ - __&#x2610;__ create documentation explaining how to use SCL from C++, python, etc
+ - __&#x2610;__ make p21read work with all files we have (or remove those files)
+ - __&#x2610;__ investigate fedex_plus warnings on popular schemas
+ - __&#x2610;__ integrate express engine, step toybox tools into test regimen?
+ - __&#x2610;__ find more valid exchange files for testing
+ - __&#x2610;__ more cleanup
+ - __&#x2610;__ create tool to aid in debugging of schema problems?
 
 ***
 
@@ -57,3 +51,10 @@ Roadmap for SCL
  - runtime bounds for aggregates
  - MSVC fixes
  - CMake improvements
+
+* v0.7 [[milestone](http://github.com/stepcode/stepcode/issues?milestone=7)] [[changelog](http://github.com/stepcode/stepcode/wiki/changelog-v0.7)]: 
+ - __&#x2611;__ Merge with BRL-CAD tree
+ - __&#x2611;__ Testing framework with files for p21read
+ - __&#x2611;__ Improve p21read performance / lazy loading
+ - __&#x2611;__ Get AP209 to parse and compile
+ - __&#x2611;__ Support requirements of other projects like BRL_CAD, OpenCascade, IfcOpenShell, SCView
