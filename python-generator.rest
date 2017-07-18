@@ -17,34 +17,27 @@ ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI
 
 - 100% pure python: output of fedex_python should be 100% pure python code, that is to say that only a basic python installation is required to use the generated python module, without any additional dependency to SCL C or C++ code;
 - an EXPRESS interpreter: the syntax and semantics of the python code must be as close as possible to the original schema semantics, as well as to the EXPRESS syntax. As a result, the python code should work as a kind of ''EXPRESS interpreter'';
-- strongly typed: EXPRESS is strongly tpye, whereas python is not. It appears necessary to implemented strong type checking of the arguments and parameters passed to the entity constructors, in order to check the quality of a set of instance or db population. 
+- strongly typed: EXPRESS is strongly typed, whereas python is not. It appears necessary to implemented strong type checking of the arguments and parameters passed to the entity constructors, in order to check the quality of a set of instance or db population. 
 
 # 3. How to get it
-The python generator is still in a development stage, and has not been merged into the master branch yet. It is available in a development branch named tp/python-generator-dev.
-Let's assume you have cloned the SCL git repository with:
-`$ git clone git://github.com/stepcode/stepcode.git`
+The python generator was previously in a development stage, and had to be cloned from a separate branch from main.  It has been renamed from fedex_python to exp2python.
 
-Then switch to the tp/python-generator-stage2 branch with:
-<pre>
-$ cd StepClassLibrary
-$ git checkout tp/python-generator-stage2
-</pre>
-Related code is available from the src/fedex_python directory.
+Related code is available from the src/exp2python directory.
 
-fedex_python
+exp2python
 
 -----> CMakeLists.txt: the cmake base file in order to build/install SCL
 
------> REAMDE.md: README file in the md syntax
+-----> README.md: README file in the md syntax
 
------> examples: some examples of what fedex_python should produce and how to deal with that
+-----> examples: some examples of what exp2python should produce and how to deal with that
 
 -----> python: python code of the SCL python package
 
------> src: C/C++ code of the fedex_python program
+-----> src: C/C++ code of the exp2python program
 
 # 4. How to build
-## 4.1. Build fedex_python
+## 4.1. Build exp2python
 By default, the build system will compile both fedex_plus and fedex_python.
 First create a directory named `cmake-build` at the root StepClassLibrary directory:
 <pre>
@@ -56,7 +49,7 @@ Then run cmake:
 <pre>
 $ cmake ..
 </pre>
-The Makefile is created and available in the ./cmake-build/bin directory. Compile with the usual make command: the fedex_python program should be locate into ./cmake-build/bin.
+The Makefile is created and available in the ./cmake-build/bin directory. Compile with the usual make command: the exp2python program should be locate into ./cmake-build/bin.
 <pre>
 $ make
 $ cd bin
@@ -65,17 +58,17 @@ $ ls -l
 -rwxr-xr-x  1 thomas  staff  252128 10 jan 06:02 fedex_plus
 -rwxr-xr-x  1 thomas  staff  256032 10 jan 06:42 fedex_python
 </pre>
-You can check fedex_python by just running:
+You can check exp2python by just running:
 <pre>
-$ ./fedex_python -v
-Build info for ./fedex_python: git commit id v0.4-119-g075f67c, built at 23:38:08 on Jan  8 2012
-http://github.com/stepcode/stepcode
+$ ./exp2python -v
+Build info for ./exp2_python: git commit id v0.8, build timestamp 21:44:08 on Jul  17 2017
+http://github.com/stepcode/stepcode and scl-dev on google groups
 </pre>
 
 ## 4.2. Install the SCL python package
 The generated modules need the SCL package to be installed.
-cd to the fedex_python/python directory:
-`$ cd src/fedex_python/python`
+cd to the exp2python/python directory:
+`$ cd src/exp2python/python`
 And then run the install script with:
 `$ python setup.py install``
 To check that everything was fine, try to import the SCL package from a python prompt:
@@ -121,15 +114,15 @@ END_SCHEMA;
 
 This schema was chosen because of its simplicity. The purpose is now to create data, from this definition, using the SCL python generator.
 
-## 5.1. Process fedex_python over the EXPRESS schema
+## 5.1. Process exp2python over the EXPRESS schema
 This is simply done by running:
 <pre>
-$ fedex_python simple_schema.exp
- Running fedex_python
+$ exp2python simple_schema.exp
+ Running exp2python
 Resolution successful.
 Writing python module...Done.
 </pre>
-fedex_python parsed the express file and generated a python module named test_simple_geometry.py (pattern is the_schema_name.py):
+exp2python parsed the express file and generated a python module named test_simple_geometry.py (pattern is the_schema_name.py):
 <pre>
 $ ls -l
 $ ls -l
@@ -137,7 +130,7 @@ total 24
 -rw-r--r--@ 1 thomas  staff   366 10 jan 10:01 simple_schema.exp
 -rw-r--r--  1 thomas  staff  4703 10 jan 10:01 test_simple_geometry.py
 </pre>
-We'll see later the contents of this file and the way fedex_python mapped EXPRESS to python semantics. But now, let's play witht the generated module:
+We'll see later the contents of this file and the way exp2python mapped EXPRESS to python semantics. But now, let's play with the generated module:
 <pre>
 $ python
 >>> from test_simple_geometry import *
