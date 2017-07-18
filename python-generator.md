@@ -13,6 +13,7 @@ So far, SCL is known to provide a program named `fedex_plus`. fedex_plus parses 
 The python generator aims at providing the same functionality for the python programming language: parsing any EXPRESS schema, and generating a python module giving access to all entities defined in the schema. This development branch then provides a binary named `fedex_python`, as well as a `SCL` python package, both enabling access to EXPRESS data represented in a schema (e.g. entities, local or/and global rules, db population etc).
 
 # 2. Design Guidelines
+
 ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI), for C++ (Part 23), C (Part 24) and java (Part 27) programming languages. This gives a strong reference frame for the development of `fedex_plus`. Regarding other programming languages (e.g. ruby, scheme, lisp, python etc.), the ISO did not standardize any implementation. The following rules lead to the first public release of the python generator:
 
 - 100% pure python: output of fedex_python should be 100% pure python code, that is to say that only a basic python installation is required to use the generated python module, without any additional dependency to SCL C or C++ code;
@@ -20,6 +21,7 @@ ISO 10303 Part 22 defines a STEP API, named Standard Data Access Interface (SDAI
 - strongly typed: EXPRESS is strongly typed, whereas python is not. It appears necessary to implemented strong type checking of the arguments and parameters passed to the entity constructors, in order to check the quality of a set of instance or db population. 
 
 # 3. How to get it
+
 The python generator was previously in a development stage, and had to be cloned from a separate branch from main.  It has been renamed from fedex_python to exp2python.
 
 Related code is available from the src/exp2python directory.
@@ -37,7 +39,9 @@ exp2python
 -----> src: C/C++ code of the exp2python program
 
 # 4. How to build
+
 ## 4.1. Build exp2python
+
 By default, the build system will compile both fedex_plus and fedex_python.
 First create a directory named `cmake-build` at the root StepClassLibrary directory:
 <pre>
@@ -45,6 +49,7 @@ $ cd StepClassLibrary
 $ mkdir cmake-build
 $ cd cmake-build
 </pre>
+
 Then run cmake:
 <pre>
 $ cmake ..
@@ -66,11 +71,12 @@ http://github.com/stepcode/stepcode and scl-dev on google groups
 </pre>
 
 ## 4.2. Install the SCL python package
+
 The generated modules need the SCL package to be installed.
 cd to the exp2python/python directory:
 `$ cd src/exp2python/python`
 And then run the install script with:
-`$ python setup.py install``
+`$ python setup.py install`
 To check that everything was fine, try to import the SCL package from a python prompt:
 <pre>
 $ python
@@ -83,6 +89,7 @@ $ python
 Everything is now ready for a first test.
 
 # 5. Getting started
+
 The following experiments are conducted with one simple example: the `test_simple_geometry` schema, defining three entities (point, vector and circle). Let's consider the file name for this schema is a_simple_schema.exp (if you want to run the following, copy/paste the content below and save it as `simple_schema.exp`.
 <pre>
 SCHEMA test_simple_geometry;
@@ -115,6 +122,7 @@ END_SCHEMA;
 This schema was chosen because of its simplicity. The purpose is now to create data, from this definition, using the SCL python generator.
 
 ## 5.1. Process exp2python over the EXPRESS schema
+
 This is simply done by running:
 <pre>
 $ exp2python simple_schema.exp
@@ -138,7 +146,9 @@ $ python
 ['ABS', 'ACOS', 'ARRAY', 'ASIN', 'ATAN', 'Aggregate', 'Algorithm', 'BAG', 'BINARY', 'BLENGTH', 'BOOLEAN', 'BaseAggregate', 'BaseEntityClass', 'BaseType', 'CONST_E', 'COS', 'ENUMERATION', 'EXISTS', 'EXP', 'EnumerationId', 'FALSE', 'FORMAT', 'FUNCTION', 'HIBOUND', 'HIINDEX', 'INTEGER', 'LENGTH', 'LIST', 'LOBOUND', 'LOG', 'LOG10', 'LOG2', 'LOGICAL', 'LOINDEX', 'NUMBER', 'NVL', 'ODD', 'PI', 'PROCEDURE', 'REAL', 'ROLESOF', 'Rule', 'SCL_float_epsilon', 'SELECT', 'SET', 'SIN', 'SIZEOF', 'STRING', 'TAN', 'TRUE', 'TYPEOF', 'USEDIN', 'Unknown', 'VALUE', 'VALUE_IN', 'VALUE_UNIQUE', '__builtins__', '__doc__', '__name__', '__package__', 'check_type', 'circle', 'math', 'point', 'schema_name', 'schema_scope', 'sys', 'vector']
 >>>
 </pre>
+
 ## 5.2. Let's create a point instance
+
 In order to create an instance, you *must* pass all arguments, including optional arguments. point_A is the point of coordinates (1,2.5,3), with name "A":
 <pre>
 >>> point_A = point(REAL(1),REAL(2.5),REAL(3),STRING("A"))
@@ -214,19 +224,22 @@ Entity point definition.
 </pre>
 
 ## 5.3 Create a vector
+
 <pre>
 >>> vector_v = vector(REAL(1),REAL(0),STRING("V"))
 </pre>
 
 ## 5.4 Create a circle
+
 It's now possible to create circle, of radius 3.
 * create a circle
 <pre>
 >>> c = circle(point_A,REAL(3),vector_v)
 </pre>
 
-## 5.5 Playing with DERIVE attributes
-`area``and `perimeter` are known to be DERIVE attributes, that means they can't be set or initialized, but they are infered.
+## 5.5 Playing with DERIVED attributes
+
+`area` and `perimeter` are known to be DERIVED attributes, that means they can't be set or initialized, but they are inferred.
 <pre>
 >>> c.area = REAL(5)
 Traceback (most recent call last):
@@ -241,14 +254,13 @@ AssertionError: Argument area is DERIVED. It is computed and can not be set to a
 </pre>
 `area` and `perimeter` were computed according to the mathematical expression defined in the EXPRESS schema. You can change the radius to check that the new values of area and parameter are up-to-date with this change (note that these values are computed when the attribute is called, according to a kind of 'pull' pipe):
 <pre>
->>> c.radius = REAL(4)
->>> c.area
->>> c.area
-50.26548245743669
->>> c.perimeter
-25.132741228718345
+    >>> c.radius = REAL(4)
+    >>> c.area
+    >>> c.area
+    50.26548245743669
+    >>> c.perimeter
+    25.132741228718345
 </pre>
-
 # 6. Implemented features
 
 - entities are mapped to python classes
@@ -267,11 +279,13 @@ Note: these features still need to be unit tested to check specific use cases th
 - move the current implementation of expression evaluation from eval() (which is known to be unsafe) to python functions
 - Part21 importer: a draft for a Part21 reader is available in the SCL package. It has not been tested for a while and has to be modified.
 - enums take strings parameters. They should rather take instances.
-- run fedex_python on STEP IS schema files (ap203, ap214 etc.)
+- run exp2python on STEP IS schema files (ap203, ap214 etc.)
  
 ## 7.2. Planned
+
 - extend the set of supported unitary schemas
 - Part28 importer
 - Part21/28 exporter
 - local rules checking
-[Please add your suggestions here]
+- port to Python 3
+- [Please add your suggestions here]
