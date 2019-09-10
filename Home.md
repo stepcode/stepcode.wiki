@@ -7,7 +7,7 @@ The [NIST SCL page](http://www.nist.gov/el/msid/scl.cfm) has information on the 
 
 * **[What is STEPcode?](http://github.com/stepcode/stepcode/wiki/About-STEPcode)**
 
-* **[How to compile STEPcode](https://github.com/stepcode/stepcode/blob/master/INSTALL)** Used to be [here](http://github.com/stepcode/stepcode/wiki/Compiling-SCL)** 
+* **[How to compile STEPcode](https://github.com/stepcode/stepcode/blob/master/INSTALL)** Used to be [here](http://github.com/stepcode/stepcode/wiki/Compiling-SCL)
 
 * **[Schema build status](http://github.com/stepcode/stepcode/wiki/Schema-build-matrix)**
 
