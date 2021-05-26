@@ -40,6 +40,10 @@ http://github.com/mvaerle/python-ifc
 
 http://www.ifcgears.com/extender.php
 
+[STP2OWL](https://github.com/usnistgov/STP2OWL)
+
+[STP2X3D](https://github.com/usnistgov/STP2X3D)
+
 ## Commercial
 
 [ST-Developer](http://www.steptools.com/products/stdev/)
